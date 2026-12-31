@@ -1,0 +1,730 @@
+[
+ {
+  "id": "p1u02-001",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "label": "Meaning",
+  "q": "Which best describes research?",
+  "options": [
+   "Copying facts from several sources",
+   "Proving that one's own opinion is right",
+   "A systematic search for new knowledge about a question",
+   "Collecting as many books as possible"
+  ],
+  "answer": "C",
+  "why": "Key words are systematic, objective, based on evidence and open to checking."
+ },
+ {
+  "id": "p1u02-002",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "label": "Types by purpose",
+  "q": "Match each type with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Fundamental | **I** | Studying how memory works, without a use in mind |\n| **B** | Applied | **II** | A teacher improves her own class |\n| **C** | Action | **III** | Has the scholarship scheme reached its aims? |\n| **D** | Evaluative | **IV** | Finding a better way to teach reading |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "D",
+  "why": "Fundamental research builds theory. Applied research uses it."
+ },
+ {
+  "id": "p1u02-003",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "label": "Positivism",
+  "q": "Which fit positivism?\n\n- **A.** There is one reality that can be measured\n- **B.** The researcher should stay neutral\n- **C.** Meaning is made by each person, so numbers are of no use\n- **D.** Hypotheses are tested with data",
+  "options": [
+   "A, B and D only",
+   "A and D only",
+   "B and D only",
+   "A and B only"
+  ],
+  "answer": "A",
+  "why": "The third sentence fits an interpretive (constructivist) view."
+ },
+ {
+  "id": "p1u02-004",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "label": "Two directions",
+  "q": "Going from many observations to a general rule is",
+  "options": [
+   "induction",
+   "deduction",
+   "reduction",
+   "replication"
+  ],
+  "answer": "A",
+  "why": "Deduction goes the other way, from a theory to a prediction that is tested."
+ },
+ {
+  "id": "p1u02-018",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "q": "A teacher studies why students in her own class miss deadlines, tries a reminder system and reflects on the result. This is",
+  "options": [
+   "Fundamental research",
+   "Ethnographic research",
+   "Historical research",
+   "Action research"
+  ],
+  "answer": "D",
+  "why": "She is improving local practice through a cycle of action and reflection. Fundamental research seeks general theory.",
+  "test": true
+ },
+ {
+  "id": "p1u02-036",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "q": "Karl Popper is associated with the idea that scientific statements should be",
+  "options": [
+   "Free from testing",
+   "Falsifiable",
+   "Based on authority",
+   "Unquestionable"
+  ],
+  "answer": "B",
+  "why": "Popper used falsifiability to separate science from non-science. The other options oppose critical testing.",
+  "test": true
+ },
+ {
+  "id": "p1u02-037",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "q": "Studying the same group of students every year for ten years is",
+  "options": [
+   "A historical study",
+   "A longitudinal study",
+   "A content analysis",
+   "A cross-sectional study"
+  ],
+  "answer": "B",
+  "why": "Repeated observation over time is longitudinal. A cross-sectional study collects data at one time.",
+  "test": true
+ },
+ {
+  "id": "p1u02-042",
+  "topic": "paper-1/unit-02/01-research-meaning-and-types",
+  "q": "Post-positivism differs from positivism mainly because it holds that",
+  "options": [
+   "Reality does not exist at all",
+   "Only numbers are real",
+   "Researchers never have bias",
+   "Reality exists, but can be known only imperfectly"
+  ],
+  "answer": "D",
+  "why": "Post-positivists retain an objective reality but accept fallible observation. Denying researcher bias is closer to naive positivism.",
+  "test": true
+ },
+ {
+  "id": "p1u02-005",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "label": "Methods",
+  "q": "Match each method with its key phrase.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Experimental | **I** | The researcher changes one variable |\n| **B** | Descriptive | **II** | One unit studied in depth |\n| **C** | Historical | **III** | Shows how things are now |\n| **D** | Case study | **IV** | Judges sources from the past |",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "answer": "D",
+  "why": "Only an experiment with control can show cause and effect with confidence."
+ },
+ {
+  "id": "p1u02-006",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "label": "Internal validity",
+  "q": "A class improves in maths, but in the same months a new TV programme on maths began. Which threat to internal validity is this?",
+  "options": [
+   "Mortality",
+   "Instrumentation",
+   "History",
+   "Maturation"
+  ],
+  "answer": "C",
+  "why": "An outside event at the same time may be the real cause. Maturation would be natural growing up."
+ },
+ {
+  "id": "p1u02-007",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "label": "Control group",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** An experiment often uses a control group.\n- **Reason R:** The control group shows what happens without the treatment.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The difference between the two groups can then be put down to the treatment."
+ },
+ {
+  "id": "p1u02-008",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "label": "Qualitative",
+  "q": "Which tool fits **qualitative** research best?",
+  "options": [
+   "Fixed rating from 1 to 5",
+   "Open interview",
+   "Weighing scale",
+   "Multiple-choice test"
+  ],
+  "answer": "B",
+  "why": "Open questions give words and meanings, not numbers."
+ },
+ {
+  "id": "p1u02-023",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "**Assertion (A):** Correlation alone cannot establish causation.<br>\n**Reason (R):** A third variable may influence both correlated variables.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A possible confounder is a direct reason why association is not proof of cause.",
+  "test": true
+ },
+ {
+  "id": "p1u02-028",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "Building a theory directly from systematically collected data is the aim of",
+  "options": [
+   "Census survey",
+   "Ex post facto design",
+   "Experimental design",
+   "Grounded theory"
+  ],
+  "answer": "D",
+  "why": "Glaser and Strauss proposed grounded theory. The other designs do not primarily generate theory from coded data.",
+  "test": true
+ },
+ {
+  "id": "p1u02-029",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "Checking whether an old manuscript is genuine is called",
+  "options": [
+   "Triangulation",
+   "Peer review",
+   "External criticism",
+   "Internal criticism"
+  ],
+  "answer": "C",
+  "why": "External criticism checks authenticity. Internal criticism checks whether the content is trustworthy.",
+  "test": true
+ },
+ {
+  "id": "p1u02-038",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "In an experiment on the effect of sleep on memory score, the memory score is the",
+  "options": [
+   "Extraneous variable",
+   "Moderator variable",
+   "Dependent variable",
+   "Independent variable"
+  ],
+  "answer": "C",
+  "why": "It is the measured outcome. Sleep is the manipulated independent variable.",
+  "test": true
+ },
+ {
+  "id": "p1u02-040",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "In which study is the independent variable NOT manipulated because it has already occurred?",
+  "options": [
+   "Factorial experiment",
+   "Ex post facto study",
+   "True experiment",
+   "Laboratory experiment"
+  ],
+  "answer": "B",
+  "why": "\"Ex post facto\" means after the fact. All the other designs manipulate the variable.",
+  "test": true
+ },
+ {
+  "id": "p1u02-043",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "A study manipulates the teaching method but uses existing classes without random assignment. The design is",
+  "options": [
+   "Ex post facto",
+   "True experimental",
+   "Historical",
+   "Quasi-experimental"
+  ],
+  "answer": "D",
+  "why": "The treatment is manipulated, so it is not ex post facto, but the lack of randomisation makes it quasi-experimental.",
+  "test": true
+ },
+ {
+  "id": "p1u02-048",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "A study that describes the daily life of a tribal community through long participation is",
+  "options": [
+   "A census",
+   "Ethnography",
+   "A true experiment",
+   "Phenomenology"
+  ],
+  "answer": "B",
+  "why": "Phenomenology examines the lived experience of a phenomenon, not a culture.",
+  "test": true
+ },
+ {
+  "id": "p1u02-051",
+  "topic": "paper-1/unit-02/02-research-methods",
+  "q": "Internal validity of an experiment means that",
+  "options": [
+   "The sample is very large",
+   "The report is well written",
+   "The observed effect is due to the treatment",
+   "The result applies to all countries"
+  ],
+  "answer": "C",
+  "why": "Generalising is external validity.",
+  "test": true
+ },
+ {
+  "id": "p1u02-009",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "label": "Steps",
+  "q": "Put these steps in order.\n\n- **A.** Collect data\n- **B.** Find the problem\n- **C.** Study earlier work\n- **D.** Draw conclusions\n- **E.** Form a hypothesis",
+  "options": [
+   "D, E, B, A, C",
+   "B, C, D, E, A",
+   "C, D, E, B, A",
+   "B, C, E, A, D"
+  ],
+  "answer": "D",
+  "why": "Analysis comes between collecting data and drawing conclusions."
+ },
+ {
+  "id": "p1u02-010",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "label": "Sampling",
+  "q": "Match each kind with its rule.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Simple random | **I** | Everyone has the same chance |\n| **B** | Stratified | **II** | Divide into groups, then draw from each |\n| **C** | Cluster | **III** | Fill fixed numbers without chance |\n| **D** | Quota | **IV** | Choose whole groups, such as schools |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "B",
+  "why": "The first three are probability methods. Quota sampling is not."
+ },
+ {
+  "id": "p1u02-011",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "label": "Scales",
+  "q": "Temperature in °C is measured on which scale?",
+  "options": [
+   "Interval",
+   "Ratio",
+   "Nominal",
+   "Ordinal"
+  ],
+  "answer": "A",
+  "why": "The steps are equal, but 0 °C does not mean \"no temperature\". Weight has a true zero, so it is on a ratio scale."
+ },
+ {
+  "id": "p1u02-012",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "label": "Z-score",
+  "q": "The mean is 60 and the standard deviation 8. What is the z-score of 76?",
+  "options": [
+   "16",
+   "1.5",
+   "2",
+   "0.5"
+  ],
+  "answer": "C",
+  "why": "(76 − 60)/8 = 2: two standard deviations above the mean."
+ },
+ {
+  "id": "p1u02-013",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "label": "Errors in testing",
+  "q": "Which are true?\n\n- **A.** Type I: rejecting a true null hypothesis\n- **B.** Type II: keeping a false null hypothesis\n- **C.** A smaller significance level makes Type I errors more likely\n- **D.** The power of a test is 1 − β",
+  "options": [
+   "A and B only",
+   "B, C and D only",
+   "B only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "A smaller α makes Type I errors **rarer**, but Type II errors more likely."
+ },
+ {
+  "id": "p1u02-019",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Rejecting a null hypothesis that is actually true is",
+  "options": [
+   "Type II error",
+   "Sampling error",
+   "Type I error",
+   "Standard error"
+  ],
+  "answer": "C",
+  "why": "Type I is a false positive with probability alpha. Type II is failing to reject a false null.",
+  "test": true
+ },
+ {
+  "id": "p1u02-020",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "A researcher asks members of a hidden group to refer others they know. The technique is",
+  "options": [
+   "Quota sampling",
+   "Snowball sampling",
+   "Systematic sampling",
+   "Cluster sampling"
+  ],
+  "answer": "B",
+  "why": "Referral chains define snowball sampling. Cluster and systematic sampling need a known frame; quota fixes category counts.",
+  "test": true
+ },
+ {
+  "id": "p1u02-021",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Match the scale with the example.<br>\nI. Nominal, II. Ordinal, III. Interval, IV. Ratio<br>\na. Temperature in Celsius, b. Weight, c. Religion, d. Position in a race",
+  "options": [
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-d, III-a, IV-b",
+   "I-c, II-d, III-b, IV-a",
+   "I-c, II-a, III-d, IV-b"
+  ],
+  "answer": "B",
+  "why": "Celsius has no true zero, so it is interval; weight has one, so it is ratio.",
+  "test": true
+ },
+ {
+  "id": "p1u02-022",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Arrange the steps of research.<br>\nA. Data collection, B. Literature review, C. Formulating hypothesis, D. Identifying problem, E. Data analysis",
+  "options": [
+   "D, C, B, A, E",
+   "D, B, A, C, E",
+   "D, B, C, A, E",
+   "B, D, C, A, E"
+  ],
+  "answer": "C",
+  "why": "The hypothesis follows the review and must precede data collection.",
+  "test": true
+ },
+ {
+  "id": "p1u02-024",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "**Assertion (A):** Stratified sampling is a non-probability technique.<br>\n**Reason (R):** Stratified sampling divides the population into homogeneous groups.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "It is a probability technique because units are randomly drawn in each stratum. R is true.",
+  "test": true
+ },
+ {
+  "id": "p1u02-025",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "A population of 900 is sampled systematically to get 45 units. The sampling interval is",
+  "options": [
+   "20",
+   "18",
+   "45",
+   "25"
+  ],
+  "answer": "A",
+  "why": "k = 900/45 = 20. The number 45 is the sample size, not the interval.",
+  "test": true
+ },
+ {
+  "id": "p1u02-027",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Which test compares the means of three independent, normally distributed groups?",
+  "options": [
+   "Mann-Whitney U test",
+   "Chi-square test",
+   "One-way ANOVA",
+   "Paired t-test"
+  ],
+  "answer": "C",
+  "why": "ANOVA handles three or more means. The paired t-test and Mann-Whitney U compare two sets; chi-square handles counts.",
+  "test": true
+ },
+ {
+  "id": "p1u02-030",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Which statements are correct?<br>\nI. A parameter describes a population.<br>\nII. A statistic describes a sample.<br>\nIII. Non-sampling error always disappears with a larger sample.",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answer": "C",
+  "why": "Mistakes in questions or recording can continue in large samples, so III is false.",
+  "test": true
+ },
+ {
+  "id": "p1u02-035",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "The population SD is 20 and the sample size is 100. The standard error of the mean is",
+  "options": [
+   "0.2",
+   "20",
+   "5",
+   "2"
+  ],
+  "answer": "D",
+  "why": "20/√100 = 2. Dividing by 100 instead of its square root gives the wrong 0.2.",
+  "test": true
+ },
+ {
+  "id": "p1u02-039",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Which one is a probability sampling technique?",
+  "options": [
+   "Convenience sampling",
+   "Cluster sampling",
+   "Quota sampling",
+   "Purposive sampling"
+  ],
+  "answer": "B",
+  "why": "Clusters are selected at random. The other three depend on judgement or availability.",
+  "test": true
+ },
+ {
+  "id": "p1u02-041",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Degrees of freedom for a chi-square test on a 4 × 5 table are",
+  "options": [
+   "19",
+   "12",
+   "20",
+   "9"
+  ],
+  "answer": "B",
+  "why": "(4-1)(5-1) = 12. The value 20 counts cells.",
+  "test": true
+ },
+ {
+  "id": "p1u02-044",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Lowering the significance level from 0.05 to 0.01, with all else unchanged,",
+  "options": [
+   "Raises Type I error risk only",
+   "Reduces both risks",
+   "Raises both risks",
+   "Reduces Type I error risk and raises Type II error risk"
+  ],
+  "answer": "D",
+  "why": "A stricter criterion makes false rejections rarer and missed effects more likely.",
+  "test": true
+ },
+ {
+  "id": "p1u02-045",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "A researcher randomly selects 10 schools and studies every teacher in them. This is",
+  "options": [
+   "Cluster sampling",
+   "Stratified sampling",
+   "Purposive sampling",
+   "Quota sampling"
+  ],
+  "answer": "A",
+  "why": "Whole natural groups are chosen at random. Stratified sampling would take some units from every group.",
+  "test": true
+ },
+ {
+  "id": "p1u02-049",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "In a normal distribution with mean 50 and SD 10, about 95% of values lie between",
+  "options": [
+   "20 and 80",
+   "40 and 60",
+   "30 and 70",
+   "45 and 55"
+  ],
+  "answer": "C",
+  "why": "This is mean ± 2 SD. One SD covers about 68%.",
+  "test": true
+ },
+ {
+  "id": "p1u02-050",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "Which pair of statistics is suitable for ordinal data?",
+  "options": [
+   "Median and Spearman's correlation",
+   "Mean and Pearson's correlation",
+   "Geometric mean and ANOVA",
+   "Mean and t-test"
+  ],
+  "answer": "A",
+  "why": "Ordinal data give order but not equal distances.",
+  "test": true
+ },
+ {
+  "id": "p1u02-052",
+  "topic": "paper-1/unit-02/03-steps-sampling-statistics",
+  "q": "A null hypothesis states that",
+  "options": [
+   "The sample is biased",
+   "The researcher is right",
+   "There is a positive difference",
+   "There is no difference between the groups"
+  ],
+  "answer": "D",
+  "why": "It is the statement of no effect that is tested.",
+  "test": true
+ },
+ {
+  "id": "p1u02-014",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "label": "Parts of a thesis",
+  "q": "Put the chapters in the usual order.\n\n- **A.** Results\n- **B.** Method\n- **C.** Review of literature\n- **D.** Conclusion\n- **E.** Introduction",
+  "options": [
+   "E, A, D, C, B",
+   "E, C, B, A, D",
+   "E, B, C, D, A",
+   "B, D, C, A, E"
+  ],
+  "answer": "B",
+  "why": "References and appendices follow at the end."
+ },
+ {
+  "id": "p1u02-015",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "label": "Software and tools",
+  "q": "Match each tool with its use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | SPSS | **I** | Searching for papers |\n| **B** | Zotero | **II** | Managing references |\n| **C** | Shodhganga | **III** | Statistics |\n| **D** | Google Scholar | **IV** | Indian theses |",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "Mendeley and EndNote also manage references."
+ },
+ {
+  "id": "p1u02-016",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "label": "Reference style",
+  "q": "Which style uses the author and year in the text, such as (Rao, 2020), and is common in psychology and education?",
+  "options": [
+   "Vancouver",
+   "IEEE",
+   "APA",
+   "A footnote-only style"
+  ],
+  "answer": "C",
+  "why": "IEEE and Vancouver use numbers."
+ },
+ {
+  "id": "p1u02-017",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "label": "Ethics",
+  "q": "Which are against research ethics?\n\n- **A.** Making up data\n- **B.** Leaving out a co-author who did much of the work\n- **C.** Telling participants that they may stop at any time\n- **D.** Sending the same paper to two journals at once",
+  "options": [
+   "A and B only",
+   "A, B and D only",
+   "B, C and D only",
+   "A only"
+  ],
+  "answer": "B",
+  "why": "The right to stop belongs to **informed consent**."
+ },
+ {
+  "id": "p1u02-026",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "An author's papers have 22, 14, 8, 7, 5, 5 and 2 citations. The h-index is",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": "C",
+  "why": "Five papers have at least 5 citations. The sixth has only 5, which is below 6.",
+  "test": true
+ },
+ {
+  "id": "p1u02-031",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "Changing some observed values so that the result becomes significant is",
+  "options": [
+   "Falsification",
+   "Triangulation",
+   "Salami slicing",
+   "Fabrication"
+  ],
+  "answer": "A",
+  "why": "Falsification alters real data. Fabrication invents data from nothing.",
+  "test": true
+ },
+ {
+  "id": "p1u02-032",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "In the UGC 2018 regulations, a thesis with 35% similarity falls under",
+  "options": [
+   "Level 0",
+   "Level 2",
+   "Level 3",
+   "Level 1"
+  ],
+  "answer": "D",
+  "why": "Level 1 covers above 10% to 40%. Level 2 starts above 40%.",
+  "test": true
+ },
+ {
+  "id": "p1u02-033",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "The in-text form \"(Sharma, 2021)\" is typical of",
+  "options": [
+   "MLA style",
+   "IEEE style",
+   "Vancouver style",
+   "APA style"
+  ],
+  "answer": "D",
+  "why": "APA uses author and year. MLA uses author and page; IEEE and Vancouver use numbers.",
+  "test": true
+ },
+ {
+  "id": "p1u02-034",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "Which platform stores synopses of approved or ongoing doctoral research in India?",
+  "options": [
+   "Shodhganga",
+   "SWAYAM",
+   "e-ShodhSindhu",
+   "Shodhgangotri"
+  ],
+  "answer": "D",
+  "why": "Shodhganga stores completed theses. e-ShodhSindhu provides journal access and SWAYAM hosts courses.",
+  "test": true
+ },
+ {
+  "id": "p1u02-046",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "Which reference style uses numbered citations such as [3]?",
+  "options": [
+   "APA",
+   "MLA",
+   "IEEE",
+   "Harvard"
+  ],
+  "answer": "C",
+  "why": "APA and Harvard use author and year; MLA uses author and page.",
+  "test": true
+ },
+ {
+  "id": "p1u02-047",
+  "topic": "paper-1/unit-02/04-writing-ict-ethics",
+  "q": "Presenting the same data in several small papers to increase the publication count is",
+  "options": [
+   "Peer review",
+   "Meta-analysis",
+   "Salami slicing",
+   "Triangulation"
+  ],
+  "answer": "C",
+  "why": "Meta-analysis combines results of many studies, which is legitimate.",
+  "test": true
+ }
+]

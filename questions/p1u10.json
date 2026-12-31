@@ -1,0 +1,716 @@
+[
+ {
+  "id": "p1u10-001",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "label": "Ancient centres",
+  "q": "Match each centre with its present region.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Takshashila | **I** | Bihar |\n| **B** | Nalanda | **II** | Pakistan |\n| **C** | Valabhi | **III** | Bihar, founded by a Pala king |\n| **D** | Odantapuri | **IV** | Gujarat |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "B",
+  "why": "Takshashila lies near Rawalpindi. Nalanda and Vikramashila were also in today's Bihar."
+ },
+ {
+  "id": "p1u10-002",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "label": "British period",
+  "q": "Put these in the order of their years.\n\n- **A.** Hunter Commission\n- **B.** Wood's Despatch\n- **C.** Sargent Report\n- **D.** Macaulay's Minute",
+  "options": [
+   "D, C, B, A",
+   "B, D, A, C",
+   "B, C, A, D",
+   "D, B, A, C"
+  ],
+  "answer": "D",
+  "why": "The years are 1835, 1854, 1882 and 1944."
+ },
+ {
+  "id": "p1u10-003",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "label": "Macaulay",
+  "q": "Macaulay's Minute of 1835 supported",
+  "options": [
+   "only Sanskrit and Arabic learning",
+   "a ban on universities",
+   "English as the language of higher education",
+   "free schools for all children"
+  ],
+  "answer": "C",
+  "why": "His \"downward filtration\" idea hoped that a small educated group would pass on knowledge."
+ },
+ {
+  "id": "p1u10-004",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "label": "Calcutta",
+  "q": "The Sadler Commission (1917 to 1919) studied the problems of",
+  "options": [
+   "Calcutta University",
+   "Banaras Hindu University",
+   "Aligarh Muslim University",
+   "Madras University"
+  ],
+  "answer": "A",
+  "why": "It suggested moving the intermediate classes out of the universities."
+ },
+ {
+  "id": "p1u10-017",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "The ancient university of Vikramashila was founded by",
+  "options": [
+   "Kumaragupta I",
+   "Dharmapala",
+   "Kanishka",
+   "Harshavardhana"
+  ],
+  "answer": "B",
+  "why": "Dharmapala of the Pala dynasty founded it. Kumaragupta I is linked with Nalanda.",
+  "test": true
+ },
+ {
+  "id": "p1u10-023",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "The document called the \"Magna Carta of Indian education\" is",
+  "options": [
+   "The Charter Act, 1813",
+   "Wood's Despatch, 1854",
+   "The Sargent Plan, 1944",
+   "Macaulay's Minute, 1835"
+  ],
+  "answer": "B",
+  "why": "Wood's Despatch proposed a system from primary to university. Macaulay's Minute supported English education.",
+  "test": true
+ },
+ {
+  "id": "p1u10-028",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "Valabhi, an ancient centre of learning, was located in present-day",
+  "options": [
+   "Kashmir",
+   "Gujarat",
+   "Tamil Nadu",
+   "Bihar"
+  ],
+  "answer": "B",
+  "why": "Nalanda and Vikramashila were in Bihar and Kanchi in Tamil Nadu.",
+  "test": true
+ },
+ {
+  "id": "p1u10-034",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "The first three modern universities in India (1857) were at",
+  "options": [
+   "Bombay, Lahore and Allahabad",
+   "Calcutta, Bombay and Madras",
+   "Calcutta, Delhi and Madras",
+   "Delhi, Banaras and Aligarh"
+  ],
+  "answer": "B",
+  "why": "They were set up following Wood's Despatch.",
+  "test": true
+ },
+ {
+  "id": "p1u10-040",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "In the Buddhist system, the ceremony of first admission to monastic education was",
+  "options": [
+   "Pabbajja",
+   "Samavartana",
+   "Upasampada",
+   "Upanayana"
+  ],
+  "answer": "A",
+  "why": "Upasampada was full ordination later. Upanayana and Samavartana belong to the Vedic system.",
+  "test": true
+ },
+ {
+  "id": "p1u10-042",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "Xuanzang is particularly associated with study at",
+  "options": [
+   "Vikramashila",
+   "Nalanda",
+   "Jagaddala",
+   "Takshashila"
+  ],
+  "answer": "B",
+  "why": "He studied at Nalanda in the 7th century. Vikramashila was founded after his time.",
+  "test": true
+ },
+ {
+  "id": "p1u10-047",
+  "topic": "paper-1/unit-10/01-ancient-to-british",
+  "q": "The six Vedangas include",
+  "options": [
+   "Pabbajja and Upasampada",
+   "Pratyaksha and Anumana",
+   "Vyakarana and Nirukta",
+   "Shravana and Manana"
+  ],
+  "answer": "C",
+  "why": "Pabbajja is a Buddhist ceremony, shravana a method and pratyaksha a pramana.",
+  "test": true
+ },
+ {
+  "id": "p1u10-005",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "label": "Commissions",
+  "q": "Match each commission with its main field.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Radhakrishnan (1948–49) | **I** | University education |\n| **B** | Mudaliar (1952–53) | **II** | Renewal of higher education |\n| **C** | Kothari (1964–66) | **III** | All levels of education |\n| **D** | Yashpal Committee (2009) | **IV** | Secondary education |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-II, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "The report of the Kothari Commission is called \"Education and National Development\"."
+ },
+ {
+  "id": "p1u10-006",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "label": "Education policies",
+  "q": "Put the national policies in order.\n\n- **A.** National Policy on Education under Rajiv Gandhi\n- **B.** Programme of Action\n- **C.** National Education Policy with a four-year degree\n- **D.** First National Policy on Education",
+  "options": [
+   "D, A, B, C",
+   "C, A, B, D",
+   "B, A, C, D",
+   "A, C, B, D"
+  ],
+  "answer": "A",
+  "why": "The years are 1968, 1986, 1992 and 2020."
+ },
+ {
+  "id": "p1u10-007",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "label": "NEP 2020: leaving points",
+  "q": "Match the years of study with the award.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | 1 year | **I** | Bachelor's degree |\n| **B** | 2 years | **II** | Certificate |\n| **C** | 3 years | **III** | Diploma |\n| **D** | 4 years | **IV** | Bachelor's degree with honours or research |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "C",
+  "why": "The Academic Bank of Credits keeps the earned credits."
+ },
+ {
+  "id": "p1u10-008",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "label": "NEP 2020",
+  "q": "Which belong to the NEP 2020?\n\n- **A.** Multidisciplinary institutions\n- **B.** Several points of entry and exit\n- **C.** Separate streams that can never be mixed\n- **D.** The new school structure 5 + 3 + 3 + 4",
+  "options": [
+   "B, C and D only",
+   "A and B only",
+   "B only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The policy wants to remove hard walls between arts and sciences."
+ },
+ {
+  "id": "p1u10-018",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "Arrange the commissions in chronological order.<br>\nA. Kothari, B. Radhakrishnan, C. Mudaliar, D. Hunter",
+  "options": [
+   "D, B, A, C",
+   "D, B, C, A",
+   "D, C, B, A",
+   "B, D, C, A"
+  ],
+  "answer": "B",
+  "why": "Hunter 1882, Radhakrishnan 1948, Mudaliar 1952, Kothari 1964.",
+  "test": true
+ },
+ {
+  "id": "p1u10-020",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "Under NEP 2020, a student who leaves a 4-year UG programme after successfully completing two years receives",
+  "options": [
+   "An honours degree",
+   "A certificate",
+   "A bachelor's degree",
+   "A diploma"
+  ],
+  "answer": "D",
+  "why": "One year gives a certificate, two a diploma, three a bachelor's degree and four honours/research.",
+  "test": true
+ },
+ {
+  "id": "p1u10-024",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "NEP 2020 aims to raise the GER in higher education by 2035 to",
+  "options": [
+   "35%",
+   "100%",
+   "26.3%",
+   "50%"
+  ],
+  "answer": "D",
+  "why": "26.3% was the 2018 level. The 100% target concerns school education by 2030.",
+  "test": true
+ },
+ {
+  "id": "p1u10-031",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "\"The destiny of India is now being shaped in her classrooms\" opens the report of the",
+  "options": [
+   "National Knowledge Commission",
+   "Yash Pal Committee",
+   "Kothari Commission",
+   "Radhakrishnan Commission"
+  ],
+  "answer": "C",
+  "why": "The 1964-66 report begins with this idea. Yash Pal is linked with \"Learning without burden\".",
+  "test": true
+ },
+ {
+  "id": "p1u10-032",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "A state has 60 lakh persons aged 18-23 and 21 lakh students in higher education. Its GER is",
+  "options": [
+   "21%",
+   "35%",
+   "39%",
+   "28.6%"
+  ],
+  "answer": "B",
+  "why": "21/60×100 = 35. Inverting the ratio is a common error.",
+  "test": true
+ },
+ {
+  "id": "p1u10-039",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "Which is NOT a vertical of HECI proposed in NEP 2020?",
+  "options": [
+   "National Testing Agency",
+   "Higher Education Grants Council",
+   "General Education Council",
+   "National Accreditation Council"
+  ],
+  "answer": "A",
+  "why": "NTA is a separate testing body. The fourth vertical is the National Higher Education Regulatory Council.",
+  "test": true
+ },
+ {
+  "id": "p1u10-044",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "The multiple entry and exit system in NEP 2020 depends on digital storage of credits in the",
+  "options": [
+   "National Digital Library",
+   "Academic Bank of Credits",
+   "Shodhganga",
+   "NIRF"
+  ],
+  "answer": "B",
+  "why": "Stored credits can be redeemed when the student returns.",
+  "test": true
+ },
+ {
+  "id": "p1u10-046",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "The slogan \"learning to be\" belongs to the report of the commission headed by",
+  "options": [
+   "Jacques Delors",
+   "D. S. Kothari",
+   "Yash Pal",
+   "S. Radhakrishnan"
+  ],
+  "answer": "A",
+  "why": "It is one of four pillars in the UNESCO report of 1996.",
+  "test": true
+ },
+ {
+  "id": "p1u10-048",
+  "topic": "paper-1/unit-10/02-after-independence-nep",
+  "q": "Which commission recommended the 10+2+3 pattern?",
+  "options": [
+   "Sadler Commission",
+   "Hunter Commission",
+   "Radhakrishnan Commission",
+   "Kothari Commission"
+  ],
+  "answer": "D",
+  "why": "It covered all levels of education (1964-66).",
+  "test": true
+ },
+ {
+  "id": "p1u10-009",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "label": "Learning programmes",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Oriental | **I** | Course for electricians |\n| **B** | Professional | **II** | Law |\n| **C** | Technical | **III** | Classical Sanskrit studies |\n| **D** | Skill-based | **IV** | Engineering |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "Conventional programmes are the usual BA, BSc and BCom."
+ },
+ {
+  "id": "p1u10-010",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "label": "Distance learning",
+  "q": "India's national open university, set up by an Act of Parliament, is",
+  "options": [
+   "University of Delhi",
+   "JNU",
+   "IGNOU",
+   "BHU"
+  ],
+  "answer": "C",
+  "why": "It was set up by an Act of Parliament in 1985."
+ },
+ {
+  "id": "p1u10-011",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "label": "Value education",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Values are learned best by example and practice.\n- **Reason R:** Students notice what teachers do more than what they say.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Lessons on values stay empty if the daily behaviour contradicts them."
+ },
+ {
+  "id": "p1u10-012",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "label": "Environmental education",
+  "q": "Environmental studies for all undergraduate courses were made compulsory in India mainly after",
+  "options": [
+   "directions of the Supreme Court",
+   "a request by the World Bank",
+   "the Sargent Report",
+   "a decision of the Olympic Committee"
+  ],
+  "answer": "A",
+  "why": "The case of M. C. Mehta led to these directions."
+ },
+ {
+  "id": "p1u10-027",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "Which are pillars of education in the Delors Report?<br>\nI. Learning to know<br>\nII. Learning to do<br>\nIII. Learning to live together<br>\nIV. Learning to be",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I and II only"
+  ],
+  "answer": "C",
+  "why": "All four are named in \"Learning: The Treasure Within\" (UNESCO, 1996).",
+  "test": true
+ },
+ {
+  "id": "p1u10-029",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "**Assertion (A):** The gross enrolment ratio may be higher than 100%.<br>\n**Reason (R):** The numerator may include students outside the official age group.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Over-age and under-age students are counted above the line but not below it, so the ratio can exceed 100%.",
+  "test": true
+ },
+ {
+  "id": "p1u10-030",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "**Assertion (A):** NAAC publishes the annual NIRF ranking.<br>\n**Reason (R):** NAAC assesses and accredits institutions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "NIRF is a separate framework of the Ministry of Education. R states NAAC's role.",
+  "test": true
+ },
+ {
+  "id": "p1u10-035",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "IGNOU was established in",
+  "options": [
+   "1956",
+   "1994",
+   "1985",
+   "1982"
+  ],
+  "answer": "C",
+  "why": "1982 is Dr B. R. Ambedkar Open University, the first open university, and 1994 is NAAC.",
+  "test": true
+ },
+ {
+  "id": "p1u10-036",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "A course in classical Sanskrit grammar at a traditional pathshala is best described as",
+  "options": [
+   "Technical learning",
+   "Skill certification",
+   "Oriental learning",
+   "Online learning"
+  ],
+  "answer": "C",
+  "why": "Oriental learning covers classical languages and traditional knowledge.",
+  "test": true
+ },
+ {
+  "id": "p1u10-038",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "Inviting students to discuss a real ethical dilemma and justify a position is mainly",
+  "options": [
+   "Value education",
+   "Physical education",
+   "Rote learning",
+   "Vocational training"
+  ],
+  "answer": "A",
+  "why": "It develops moral reasoning. Values cannot be formed by memorisation alone.",
+  "test": true
+ },
+ {
+  "id": "p1u10-050",
+  "topic": "paper-1/unit-10/03-programmes-values",
+  "q": "IGNOU courses for working people are an example of",
+  "options": [
+   "Conventional face-to-face learning",
+   "Gurukul learning",
+   "Non-conventional learning",
+   "Oriental learning"
+  ],
+  "answer": "C",
+  "why": "Distance education is a non-conventional mode.",
+  "test": true
+ },
+ {
+  "id": "p1u10-013",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "label": "Bodies",
+  "q": "Match each body with its task.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | UGC | **I** | Grading of whole institutions |\n| **B** | AICTE | **II** | Teacher education |\n| **C** | NCTE | **III** | Technical education |\n| **D** | NAAC | **IV** | Grants and standards of universities |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "D",
+  "why": "NBA accredits single technical programmes. NIRF ranks institutions."
+ },
+ {
+  "id": "p1u10-014",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "label": "Kinds of universities",
+  "q": "Match each kind with how it is set up.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Central university | **I** | Named so in an Act of Parliament |\n| **B** | State university | **II** | Act of a state legislature |\n| **C** | Deemed university | **III** | Act of Parliament |\n| **D** | Institute of national importance | **IV** | Declared by the central government on the advice of the UGC |",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-II, C-IV, D-III",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "C",
+  "why": "The IITs and AIIMS are institutes of national importance."
+ },
+ {
+  "id": "p1u10-015",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "label": "Lists of the Constitution",
+  "q": "Education is today a subject of the",
+  "options": [
+   "Concurrent List",
+   "Union List only",
+   "State List only",
+   "Residuary powers"
+  ],
+  "answer": "A",
+  "why": "It was moved there in 1976 by the 42nd Amendment. (Some parts, such as standards in higher education, are on the Union List.)"
+ },
+ {
+  "id": "p1u10-016",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "label": "Autonomy",
+  "q": "What can an autonomous college usually do by itself?\n\n- **A.** Design its courses\n- **B.** Hold its examinations\n- **C.** Award degrees in its own name as a university\n- **D.** Set its own methods of evaluation",
+  "options": [
+   "A, C and D only",
+   "A, B and D only",
+   "A and D only",
+   "B and D only"
+  ],
+  "answer": "B",
+  "why": "The degree is still given by the parent university, with the name of the college on it."
+ },
+ {
+  "id": "p1u10-019",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "The UGC became a statutory body in",
+  "options": [
+   "1953",
+   "1948",
+   "1961",
+   "1956"
+  ],
+  "answer": "D",
+  "why": "It was inaugurated in 1953 but made statutory by the Act of 1956. NCERT dates from 1961.",
+  "test": true
+ },
+ {
+  "id": "p1u10-021",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Which body accredits programmes of technical education rather than whole institutions?",
+  "options": [
+   "AIU",
+   "NAAC",
+   "NBA",
+   "NIRF"
+  ],
+  "answer": "C",
+  "why": "NAAC accredits institutions and NIRF ranks them. AIU is an association of universities.",
+  "test": true
+ },
+ {
+  "id": "p1u10-022",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Match the body with its field.<br>\nI. NCTE, II. BCI, III. AICTE, IV. ICSSR<br>\na. Legal education, b. Social science research, c. Teacher education, d. Technical education",
+  "options": [
+   "I-d, II-a, III-c, IV-b",
+   "I-c, II-a, III-d, IV-b",
+   "I-c, II-b, III-d, IV-a",
+   "I-a, II-c, III-d, IV-b"
+  ],
+  "answer": "B",
+  "why": "NCTE teacher, BCI law, AICTE technical and ICSSR social science.",
+  "test": true
+ },
+ {
+  "id": "p1u10-025",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Education moved from the State List to the Concurrent List through the",
+  "options": [
+   "42nd Amendment",
+   "73rd Amendment",
+   "86th Amendment",
+   "44th Amendment"
+  ],
+  "answer": "A",
+  "why": "The 42nd was in 1976. The 86th added the right to education.",
+  "test": true
+ },
+ {
+  "id": "p1u10-026",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "The Visitor of a central university is normally",
+  "options": [
+   "The Governor",
+   "The Chairperson of UGC",
+   "The Education Minister",
+   "The President of India"
+  ],
+  "answer": "D",
+  "why": "Governors are Chancellors of many state universities.",
+  "test": true
+ },
+ {
+  "id": "p1u10-033",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Institutions are declared \"deemed to be university\" under which section of the UGC Act, 1956?",
+  "options": [
+   "Section 22",
+   "Section 12(B)",
+   "Section 3",
+   "Section 2(f)"
+  ],
+  "answer": "C",
+  "why": "2(f) concerns recognition, 12(B) fitness for grants and 22 the right to confer degrees.",
+  "test": true
+ },
+ {
+  "id": "p1u10-037",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Which constitutional article provides for free and compulsory education for ages 6 to 14?",
+  "options": [
+   "Article 45",
+   "Article 30",
+   "Article 51A",
+   "Article 21A"
+  ],
+  "answer": "D",
+  "why": "Article 30 concerns minority institutions, Article 45 early childhood care and Article 51A duties.",
+  "test": true
+ },
+ {
+  "id": "p1u10-041",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "The university authority mainly responsible for academic standards and courses is the",
+  "options": [
+   "Building Committee",
+   "Planning Board",
+   "Academic Council",
+   "Finance Committee"
+  ],
+  "answer": "C",
+  "why": "The Academic Council handles academic policy; the Executive Council handles administration.",
+  "test": true
+ },
+ {
+  "id": "p1u10-043",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "The body that conducts UGC NET at present is",
+  "options": [
+   "NTA",
+   "AICTE",
+   "NAAC",
+   "NCERT"
+  ],
+  "answer": "A",
+  "why": "The NTA conducts it for the UGC. NAAC accredits institutions.",
+  "test": true
+ },
+ {
+  "id": "p1u10-045",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Who normally acts as Chancellor of a state university where the Act follows the traditional pattern?",
+  "options": [
+   "The President",
+   "The UGC Chairperson",
+   "The Chief Justice",
+   "The Governor"
+  ],
+  "answer": "D",
+  "why": "The President is Visitor of central universities. Some states have changed their Acts.",
+  "test": true
+ },
+ {
+  "id": "p1u10-049",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Which is the correct pair?",
+  "options": [
+   "NTA - accreditation of institutions",
+   "NBA - accreditation of programmes",
+   "NIRF - funding of colleges",
+   "NAAC - conduct of entrance tests"
+  ],
+  "answer": "B",
+  "why": "NTA conducts tests, NAAC accredits institutions and NIRF ranks.",
+  "test": true
+ },
+ {
+  "id": "p1u10-051",
+  "topic": "paper-1/unit-10/04-governance-administration",
+  "q": "Which constitutional provision lists protection of the environment as a duty of citizens?",
+  "options": [
+   "Article 45",
+   "Article 21A",
+   "Article 30",
+   "Article 51A(g)"
+  ],
+  "answer": "D",
+  "why": "21A concerns education, 30 minority institutions and 45 early childhood care.",
+  "test": true
+ }
+]

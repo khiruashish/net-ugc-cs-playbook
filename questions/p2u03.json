@@ -1,0 +1,1484 @@
+[
+ {
+  "id": "p2u03-001",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "Paradigms",
+  "q": "Match each paradigm with a language.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Imperative | **I** | Haskell |\n| **B** | Object-oriented | **II** | Prolog |\n| **C** | Functional | **III** | C |\n| **D** | Logic | **IV** | Smalltalk |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-IV, C-I, D-III"
+  ],
+  "answer": "B",
+  "why": "Many modern languages, such as Python, mix several paradigms."
+ },
+ {
+  "id": "p2u03-002",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "Binding times",
+  "q": "Order these from early to late binding.\n\n- **A.** Value of a variable while running\n- **B.** Type of a C variable at compile time\n- **C.** Meaning of + is fixed when the language is designed\n- **D.** Address of a library function at link time",
+  "options": [
+   "C, B, D, A",
+   "A, C, D, B",
+   "A, B, D, C",
+   "C, D, A, B"
+  ],
+  "answer": "A",
+  "why": "Early binding is quick. Late binding is flexible."
+ },
+ {
+  "id": "p2u03-003",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "BNF",
+  "q": "⟨n⟩ ::= ⟨d⟩ ∣ ⟨n⟩⟨d⟩ and ⟨d⟩ ::= 0 ∣ 1. What does ⟨n⟩ describe?",
+  "options": [
+   "All binary words, including the empty one",
+   "Only 0 and 1",
+   "Only words of even length",
+   "All binary words with at least one digit"
+  ],
+  "answer": "D",
+  "why": "The rule can be repeated, but it always starts with one digit."
+ },
+ {
+  "id": "p2u03-004",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "Interpreter",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** An interpreter is handy for trying out a program.\n- **Reason R:** An interpreted program is usually faster than a compiled one.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "It starts at once, but it translates again while running, so it is usually slower."
+ },
+ {
+  "id": "p2u03-005",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "Syntax and associativity",
+  "q": "A grammar has the rule `<exp> ::= <num> - <exp> | <num>`. The value it gives to 8 - 3 - 2 is",
+  "options": [
+   "1",
+   "7",
+   "9",
+   "3"
+  ],
+  "answer": "B",
+  "why": "The rule is right-recursive, so − is right-associative: 8 − (3 − 2) = 7. Left recursion would give 3.\n\n"
+ },
+ {
+  "id": "p2u03-006",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "label": "Semantics",
+  "q": "The notation {P} S {Q}, with a precondition and a postcondition, belongs to",
+  "options": [
+   "Operational semantics",
+   "Lexical analysis",
+   "Axiomatic semantics",
+   "Denotational semantics"
+  ],
+  "answer": "C",
+  "why": "It is a Hoare triple. Operational semantics describes execution on a machine, and denotational semantics maps programs to mathematical functions.\n\n"
+ },
+ {
+  "id": "p2u03-075",
+  "topic": "paper-2/unit-03/01-language-design-and-translation",
+  "q": "Which language is primarily associated with the logic paradigm?",
+  "options": [
+   "Haskell",
+   "Smalltalk",
+   "C",
+   "Prolog"
+  ],
+  "answer": "D",
+  "why": "Haskell is functional, C procedural and Smalltalk object-oriented.",
+  "test": true
+ },
+ {
+  "id": "p2u03-007",
+  "topic": "paper-2/unit-03/02-data-types-and-control",
+  "label": "Scope",
+  "q": "x is 1 globally. p() prints x. q() declares its own x = 2 and calls p(). What is printed with static and with dynamic scope?",
+  "options": [
+   "1 and 1",
+   "2 and 2",
+   "2 and 1",
+   "1 and 2"
+  ],
+  "answer": "D",
+  "why": "Static scope looks at the place where p is written. Dynamic scope looks at who called p."
+ },
+ {
+  "id": "p2u03-008",
+  "topic": "paper-2/unit-03/02-data-types-and-control",
+  "label": "Parameter passing",
+  "q": "void f(x, y) { x = x + 1; y = y + x; } is called as f(a, a) with a = 2. What is a afterwards if both are passed **by reference**?",
+  "options": [
+   "6",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": "A",
+  "why": "x and y are both a: a becomes 3, then 3 + 3 = 6."
+ },
+ {
+  "id": "p2u03-009",
+  "topic": "paper-2/unit-03/02-data-types-and-control",
+  "label": "Typing",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Static typing | **I** | The programmer asks for the change |\n| **B** | Dynamic typing | **II** | Types are checked while running |\n| **C** | Coercion | **III** | The language changes a type by itself |\n| **D** | Cast | **IV** | Types are checked before running |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "Java is static, Python is dynamic."
+ },
+ {
+  "id": "p2u03-010",
+  "topic": "paper-2/unit-03/02-data-types-and-control",
+  "label": "Types",
+  "q": "Which are composite (structured) types?\n\n- **A.** Array\n- **B.** Record (struct)\n- **C.** Character\n- **D.** List",
+  "options": [
+   "B and D only",
+   "A, B and C only",
+   "A, B and D only",
+   "A only"
+  ],
+  "answer": "C",
+  "why": "A scalar type holds a single value."
+ },
+ {
+  "id": "p2u03-059",
+  "topic": "paper-2/unit-03/02-data-types-and-control",
+  "q": "In call by name, an argument is",
+  "options": [
+   "Copied back at the end",
+   "Evaluated once before the call",
+   "Passed as an address only",
+   "Re-evaluated each time the parameter is used"
+  ],
+  "answer": "D",
+  "why": "Evaluation before the call is by value, copying back is value-result and an address is by reference.",
+  "test": true
+ },
+ {
+  "id": "p2u03-011",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Loop and ++",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nint main(void) {\n    int i = 0, s = 0;\n    while (i++ < 4)\n        s += i;\n    printf(\"%d %d\", i, s);\n    return 0;\n}\n```",
+  "options": [
+   "4 6",
+   "4 10",
+   "5 15",
+   "5 10"
+  ],
+  "answer": "D",
+  "why": "The test uses the old i and then adds 1, so the body sees i = 1, 2, 3, 4: the sum is 10. The last, failed test still adds 1, so i ends at 5."
+ },
+ {
+  "id": "p2u03-012",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Array and pointer",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nint main(void) {\n    int a[] = {5, 10, 15, 20, 25};\n    int *p = a + 1;\n    printf(\"%d %d\", *(p + 2), p[-1]);\n    return 0;\n}\n```",
+  "options": [
+   "15 5",
+   "20 10",
+   "20 5",
+   "25 5"
+  ],
+  "answer": "C",
+  "why": "p points at 10. Two places further is 20. p[−1] means one place before p, which is 5."
+ },
+ {
+  "id": "p2u03-013",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Macro",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\n#define DOUBLE(x) x + x\nint main(void) {\n    printf(\"%d\", 3 * DOUBLE(4));\n    return 0;\n}\n```",
+  "options": [
+   "12",
+   "16",
+   "24",
+   "28"
+  ],
+  "answer": "B",
+  "why": "The macro is pasted as text: 3 \\* 4 + 4 = 16. With brackets, ((x) + (x)), the answer would be 24."
+ },
+ {
+  "id": "p2u03-014",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Static",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nint f(void) {\n    static int n = 2;\n    n = n * 2;\n    return n;\n}\nint main(void) {\n    f(); f();\n    printf(\"%d\", f());\n    return 0;\n}\n```",
+  "options": [
+   "16",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": "A",
+  "why": "A static variable is set only once and keeps its value: 4, 8, 16."
+ },
+ {
+  "id": "p2u03-015",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "sizeof",
+  "q": "On a machine where int has 4 bytes, what does this program print?\n\n```c\n#include <stdio.h>\nint main(void) {\n    char s[] = \"exam\";\n    int b[3][5];\n    printf(\"%zu %zu\", sizeof(s), sizeof(b) / sizeof(b[0]));\n    return 0;\n}\n```",
+  "options": [
+   "4 3",
+   "4 15",
+   "5 3",
+   "5 15"
+  ],
+  "answer": "C",
+  "why": "The string has 4 letters and the hidden \\0. b has 3 rows, and dividing by the size of one row gives 3."
+ },
+ {
+  "id": "p2u03-016",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Declarations",
+  "q": "Match each declaration with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | `int *p[4];` | **I** | Function that returns a pointer to int |\n| **B** | `int (*p)[4];` | **II** | Pointer to a function that returns int |\n| **C** | `int *p(int);` | **III** | Array of 4 pointers to int |\n| **D** | `int (*p)(int);` | **IV** | Pointer to an array of 4 ints |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "D",
+  "why": "Brackets bind first. Without them, [ ] and ( ) are stronger than the star."
+ },
+ {
+  "id": "p2u03-017",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Pointers",
+  "q": "Which operations are allowed on two pointers p and q into the same int array?\n\n- **A.** p − q\n- **B.** p + q\n- **C.** p &lt; q\n- **D.** p + 3",
+  "options": [
+   "A, C and D only",
+   "A and C only",
+   "C and D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "Subtracting gives the number of items between them, and comparing is allowed. Adding two pointers has no meaning."
+ },
+ {
+  "id": "p2u03-018",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "label": "Call by value",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** In C, a function can change the caller's int variable even if only the variable's value is passed.\n- **Reason R:** C passes copies of the arguments to a function.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "The function gets a copy, so the original is safe. To change it, pass its address. A is false and R is true."
+ },
+ {
+  "id": "p2u03-051",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What is the output?\n\n```c\nint x = 5;\nint f(int *p, int q) { *p = *p + 2; q = q * 2; return q; }\nint main(void) { int y = f(&x, x); printf(\"%d %d\", x, y); }\n```",
+  "options": [
+   "7 14",
+   "7 10",
+   "5 10",
+   "5 14"
+  ],
+  "answer": "B",
+  "why": "x is changed through the pointer to 7. The copy q was 5 before the call body, so 10 is returned.",
+  "test": true
+ },
+ {
+  "id": "p2u03-052",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "With #define CUBE(a) a\\*a\\*a, the value of CUBE(1+2) is",
+  "options": [
+   "11",
+   "27",
+   "7",
+   "9"
+  ],
+  "answer": "C",
+  "why": "It expands to 1+2\\*1+2\\*1+2 = 1+2+2+2 = 7. Brackets would be needed for 27.",
+  "test": true
+ },
+ {
+  "id": "p2u03-053",
+  "q": "The declaration int (\\*p)[10]; means that p is",
+  "options": [
+   "An array of 10 pointers to integers",
+   "A pointer to an array of 10 integers",
+   "A pointer to a function with 10 parameters",
+   "A function returning a pointer"
+  ],
+  "answer": "B",
+  "why": "The brackets bind \\* to p first. Without them, p would be an array of pointers.",
+  "topic": "paper-2/unit-03/03-programming-in-c"
+ },
+ {
+  "id": "p2u03-060",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "A variable of storage class static declared in a function has",
+  "options": [
+   "Block scope and block lifetime",
+   "Program scope and block lifetime",
+   "File scope and block lifetime",
+   "Block scope and program lifetime"
+  ],
+  "answer": "D",
+  "why": "It is visible only in the block but keeps its value between calls.",
+  "test": true
+ },
+ {
+  "id": "p2u03-061",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "The union { int i; double d; char c[10]; } on a machine with 4-byte int and 8-byte, 8-aligned double normally has size",
+  "options": [
+   "16",
+   "8",
+   "10",
+   "22"
+  ],
+  "answer": "A",
+  "why": "The largest member needs 10 bytes, and alignment to 8 rounds this up to 16. The value 22 adds the members, as in an unpadded struct.",
+  "test": true
+ },
+ {
+  "id": "p2u03-069",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "Which statement about the C expression a && b is correct?",
+  "options": [
+   "The result is the value of b",
+   "b is not evaluated if a is zero",
+   "Both are always evaluated",
+   "b is evaluated first"
+  ],
+  "answer": "B",
+  "why": "It short-circuits, and its result is 0 or 1.",
+  "test": true
+ },
+ {
+  "id": "p2u03-074",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "In a row-major array int A[8][6] with base address 200 and 4-byte integers, the address of A[3][2] is",
+  "options": [
+   "280",
+   "220",
+   "304",
+   "276"
+  ],
+  "answer": "A",
+  "why": "200 + (3×6+2)×4 = 280. Column-major gives 200+(2×8+3)×4 = 276.",
+  "test": true
+ },
+ {
+  "id": "p2u03-076",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What does this print?\n\n```c\nint a[5] = {1, 2, 3, 4, 5};\nint *p = a;\nprintf(\"%d\", *(p + 3) - p[1]);\n```",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": "A",
+  "why": "\\*(p+3) is 4 and p[1] is 2.",
+  "test": true
+ },
+ {
+  "id": "p2u03-077",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "In C, the value of 7 / 2 \\* 2.0 is",
+  "options": [
+   "6.5",
+   "6.0",
+   "3.5",
+   "7.0"
+  ],
+  "answer": "B",
+  "why": "7/2 is an integer division giving 3, then 3×2.0 = 6.0.",
+  "test": true
+ },
+ {
+  "id": "p2u03-078",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What does f(4) return?\n\n```c\nint f(int n) { return n <= 1 ? 1 : n + f(n - 2); }\n```",
+  "options": [
+   "10",
+   "24",
+   "7",
+   "6"
+  ],
+  "answer": "C",
+  "why": "4 + f(2) = 4 + (2 + f(0)) = 4+2+1 = 7.",
+  "test": true
+ },
+ {
+  "id": "p2u03-086",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What is printed?\n\n```c\nint i = 3;\nwhile (i-- > 0) printf(\"%d \", i);\n```",
+  "options": [
+   "3 2 1 0",
+   "2 1 0",
+   "2 1",
+   "3 2 1"
+  ],
+  "answer": "B",
+  "why": "The test uses the old value and then i decreases before printing.",
+  "test": true
+ },
+ {
+  "id": "p2u03-087",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What is printed?\n\n```c\nchar s[] = \"EXAM\";\nprintf(\"%zu %zu\", sizeof(s), strlen(s));\n```",
+  "options": [
+   "5 5",
+   "4 4",
+   "4 5",
+   "5 4"
+  ],
+  "answer": "D",
+  "why": "sizeof includes the terminating null character.",
+  "test": true
+ },
+ {
+  "id": "p2u03-088",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What is printed?\n\n```c\nint a = 5, b = 9;\na = a ^ b; b = a ^ b; a = a ^ b;\nprintf(\"%d %d\", a, b);\n```",
+  "options": [
+   "12 12",
+   "14 9",
+   "5 9",
+   "9 5"
+  ],
+  "answer": "D",
+  "why": "The three XOR operations exchange the values.",
+  "test": true
+ },
+ {
+  "id": "p2u03-089",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "Dynamic memory that is no longer reachable but was not freed is",
+  "options": [
+   "A stack overflow",
+   "A dangling pointer",
+   "A null pointer",
+   "A memory leak"
+  ],
+  "answer": "D",
+  "why": "A dangling pointer points to memory that has already been freed.",
+  "test": true
+ },
+ {
+  "id": "p2u03-096",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nvoid f(int n) {\n    if (n > 0) {\n        printf(\"%d \", n);\n        f(n / 2);\n        printf(\"%d \", n);\n    }\n}\nint main(void) { f(5); return 0; }\n```",
+  "options": [
+   "1 2 5 5 2 1",
+   "5 2 1",
+   "5 2 1 1 2 5",
+   "5 2 1 5 2 1"
+  ],
+  "answer": "C",
+  "why": "The first printf runs on the way in: 5 2 1. The second runs on the way back: 1 2 5.",
+  "test": true
+ },
+ {
+  "id": "p2u03-097",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nint main(void) {\n    char *s = \"network\";\n    printf(\"%s %c\", s + 3, *(s + 1) + 1);\n    return 0;\n}\n```",
+  "options": [
+   "work e",
+   "work f",
+   "twork f",
+   "work t"
+  ],
+  "answer": "B",
+  "why": "s + 3 starts at the fourth letter: \"work\". \\*(s + 1) is 'e', and 'e' + 1 is 'f'.",
+  "test": true
+ },
+ {
+  "id": "p2u03-106",
+  "topic": "paper-2/unit-03/03-programming-in-c",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\nint main() {\n    int i;\n    for (i = 0; i++ < 10; )\n        printf(\"%d\", i++);\n    return 0;\n}\n```",
+  "options": [
+   "0123456789",
+   "12345678",
+   "13579",
+   "2468"
+  ],
+  "answer": "C",
+  "why": "1. Test 0 < 10, then i becomes 1. It prints 1, then i becomes 2.\n2. Test 2 < 10, then i becomes 3. It prints 3, then i becomes 4.\n3. In the same way it prints 5, 7 and 9.\n4. Then i is 10, and 10 < 10 is false. The loop ends.\n\nThe value i goes up twice in each round."
+ },
+ {
+  "id": "p2u03-019",
+  "topic": "paper-2/unit-03/04-object-oriented-programming",
+  "label": "Ideas",
+  "q": "Match each idea with its example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Class | **I** | Opening the door |\n| **B** | Object | **II** | One finished house |\n| **C** | Method | **III** | A plan too general to build from |\n| **D** | Abstract class | **IV** | The plan of a house |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-IV, B-II, C-I, D-III",
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "B",
+  "why": "Making an object from a class is called instantiation."
+ },
+ {
+  "id": "p2u03-020",
+  "topic": "paper-2/unit-03/04-object-oriented-programming",
+  "label": "Inheritance",
+  "q": "Which are true?\n\n- **A.** Multilevel: C inherits from B, and B from A\n- **B.** Multiple: one class has two parents\n- **C.** Java classes can have several parent **classes**\n- **D.** A Java class can implement several interfaces",
+  "options": [
+   "All of them",
+   "D only",
+   "A only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Java avoids the diamond problem in this way."
+ },
+ {
+  "id": "p2u03-021",
+  "topic": "paper-2/unit-03/04-object-oriented-programming",
+  "label": "Has-a or is-a",
+  "q": "Which pair should use composition and not inheritance?",
+  "options": [
+   "Car and Engine",
+   "Dog and Animal",
+   "Circle and Shape",
+   "Car and Vehicle"
+  ],
+  "answer": "A",
+  "why": "A car **has** an engine. It is not a kind of engine."
+ },
+ {
+  "id": "p2u03-022",
+  "topic": "paper-2/unit-03/04-object-oriented-programming",
+  "label": "Data hiding",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Data members are usually private.\n- **Reason R:** Other code can then change them only through checked methods.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A method can refuse a wrong value, such as a negative age."
+ },
+ {
+  "id": "p2u03-099",
+  "topic": "paper-2/unit-03/04-object-oriented-programming",
+  "q": "Match each idea with its example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Encapsulation | **I** | add(int, int) and add(double, double) |\n| **B** | Inheritance | **II** | SavingsAccount gets everything Account has |\n| **C** | Overriding | **III** | The child class writes its own version of interest() |\n| **D** | Overloading | **IV** | The balance changes only through deposit() |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "Overriding is decided while running, overloading while compiling.",
+  "test": true
+ },
+ {
+  "id": "p2u03-023",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "label": "Virtual call",
+  "q": "What does this program print?\n\n```cpp\n#include <iostream>\nusing namespace std;\nclass A { public:\n    virtual void f() { cout << \"A\"; }\n    void g() { cout << \"a\"; }\n};\nclass B : public A { public:\n    void f() { cout << \"B\"; }\n    void g() { cout << \"b\"; }\n};\nint main() {\n    A *p = new B;\n    p->f(); p->g();\n}\n```",
+  "options": [
+   "Bb",
+   "Ba",
+   "Aa",
+   "Ab"
+  ],
+  "answer": "B",
+  "why": "f is virtual, so the real object decides. g is not, so the type of the pointer decides."
+ },
+ {
+  "id": "p2u03-024",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "label": "Reference",
+  "q": "What does this program print?\n\n```cpp\n#include <iostream>\nusing namespace std;\nvoid change(int &x, int y) {\n    x = x + y;\n    y = 0;\n}\nint main() {\n    int a = 4, b = 3;\n    change(a, b);\n    cout << a << b;\n}\n```",
+  "options": [
+   "40",
+   "43",
+   "73",
+   "70"
+  ],
+  "answer": "C",
+  "why": "a is passed by reference and becomes 7. b is copied and stays 3."
+ },
+ {
+  "id": "p2u03-025",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "label": "Operators",
+  "q": "Which operators can **not** be overloaded in C++?\n\n- **A.** :: (scope)\n- **B.** . (member access)\n- **C.** + (plus)\n- **D.** ?: (conditional)",
+  "options": [
+   "A only",
+   "A, B and D only",
+   "B and D only",
+   "A, C and D only"
+  ],
+  "answer": "B",
+  "why": "sizeof and .\\* cannot be overloaded either."
+ },
+ {
+  "id": "p2u03-026",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "label": "Exceptions",
+  "q": "What happens if an exception is thrown and no catch fits?",
+  "options": [
+   "The compiler reports an error",
+   "The exception is ignored",
+   "The program is ended by terminate()",
+   "The function is started again"
+  ],
+  "answer": "C",
+  "why": "catch(…) at the end would accept every exception."
+ },
+ {
+  "id": "p2u03-027",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "label": "C++ streams",
+  "q": "A C++ program must keep the old contents of a text file and write new lines only at its end. Which mode of `ofstream` suits this directly?",
+  "options": [
+   "`ios::trunc`",
+   "`ios::binary`",
+   "`ios::app`",
+   "`ios::in`"
+  ],
+  "answer": "C",
+  "why": "With `ios::app` every write goes to the end of the file. `ios::trunc` removes the old contents.\n\n"
+ },
+ {
+  "id": "p2u03-054",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "Which operator cannot be overloaded in C++?",
+  "options": [
+   "[]",
+   "<<",
+   "->",
+   "::"
+  ],
+  "answer": "D",
+  "why": "Scope resolution cannot be overloaded, nor can ., .\\*, ?: and sizeof.",
+  "test": true
+ },
+ {
+  "id": "p2u03-055",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "A class in C++ becomes abstract when it has",
+  "options": [
+   "A private data member",
+   "Only static members",
+   "At least one pure virtual function",
+   "A virtual destructor with a body"
+  ],
+  "answer": "C",
+  "why": "Such a class cannot be instantiated. An ordinary virtual function does not make it abstract.",
+  "test": true
+ },
+ {
+  "id": "p2u03-056",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "B is a base class and D derives from it. When a D object is created and destroyed, the order is",
+  "options": [
+   "D constructor, B constructor, B destructor, D destructor",
+   "B constructor, D constructor, B destructor, D destructor",
+   "D constructor, B constructor, D destructor, B destructor",
+   "B constructor, D constructor, D destructor, B destructor"
+  ],
+  "answer": "D",
+  "why": "The base must exist before the derived part; destruction reverses the order.",
+  "test": true
+ },
+ {
+  "id": "p2u03-057",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "**Assertion (A):** A base class used through base pointers should have a virtual destructor.<br>\n**Reason (R):** Deleting a derived object through a base pointer without one gives undefined behaviour and usually skips the derived destructor.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The risk in R is exactly why the destructor is declared virtual.",
+  "test": true
+ },
+ {
+  "id": "p2u03-073",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "Which statements are correct?<br>\nI. Friendship in C++ is inherited.<br>\nII. A static member function has no this pointer.<br>\nIII. A constructor cannot be virtual.",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "I and III only",
+   "II and III only"
+  ],
+  "answer": "D",
+  "why": "Friendship is neither inherited nor transitive, so I is false.",
+  "test": true
+ },
+ {
+  "id": "p2u03-079",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "Run-time polymorphism in C++ is achieved by",
+  "options": [
+   "Operator overloading",
+   "Function overloading",
+   "Virtual functions",
+   "Templates"
+  ],
+  "answer": "C",
+  "why": "The other three are resolved at compile time.",
+  "test": true
+ },
+ {
+  "id": "p2u03-080",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "A private member of a base class in a publicly derived class is",
+  "options": [
+   "Protected",
+   "Inherited but not directly accessible",
+   "Not present in the object",
+   "Public"
+  ],
+  "answer": "B",
+  "why": "It exists in the object but only base members or friends can use it.",
+  "test": true
+ },
+ {
+  "id": "p2u03-090",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "Which C++ feature allows one function definition to work with many types at compile time?",
+  "options": [
+   "Virtual function",
+   "Template",
+   "Friend function",
+   "Exception"
+  ],
+  "answer": "B",
+  "why": "Virtual functions decide at run time.",
+  "test": true
+ },
+ {
+  "id": "p2u03-091",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "The diamond problem in multiple inheritance is solved with",
+  "options": [
+   "Static members",
+   "Virtual base classes",
+   "Private constructors",
+   "Inline functions"
+  ],
+  "answer": "B",
+  "why": "They ensure that one shared copy of the common base exists.",
+  "test": true
+ },
+ {
+  "id": "p2u03-098",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "Which statements about C++ are true?\n\n- **A.** A static member function cannot be virtual\n- **B.** A constructor can be virtual\n- **C.** An abstract class can have data members\n- **D.** A destructor can be virtual",
+  "options": [
+   "All of them",
+   "A and C only",
+   "A and D only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "A constructor cannot be virtual, because the exact type must already be known when an object is made.",
+  "test": true
+ },
+ {
+  "id": "p2u03-100",
+  "topic": "paper-2/unit-03/05-programming-in-cpp",
+  "q": "B is a child class of A. An object of B is made and later destroyed. Put the calls in order.\n\n- **A.** Constructor of B\n- **B.** Destructor of A\n- **C.** Destructor of B\n- **D.** Constructor of A",
+  "options": [
+   "B, A, D, C",
+   "D, C, B, A",
+   "D, A, C, B",
+   "A, B, C, D"
+  ],
+  "answer": "C",
+  "why": "Building goes from parent to child. Taking down goes the other way.",
+  "test": true
+ },
+ {
+  "id": "p2u03-028",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "label": "HTML",
+  "q": "Match each tag with its use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | `<a>` | **I** | Rows and columns |\n| **B** | `<img>` | **II** | Link |\n| **C** | `<form>` | **III** | Picture |\n| **D** | `<table>` | **IV** | Input for the user |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "D",
+  "why": "&lt;img> has no closing tag."
+ },
+ {
+  "id": "p2u03-029",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "label": "GET and POST",
+  "q": "Which is true?",
+  "options": [
+   "GET shows the form data in the address, POST sends them in the body",
+   "Both hide the data in the same way",
+   "POST shows the form data in the address",
+   "GET can be used only for pictures"
+  ],
+  "answer": "A",
+  "why": "So a password should never be sent with GET."
+ },
+ {
+  "id": "p2u03-030",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "label": "XML",
+  "q": "Which rules must a well-formed XML document obey?\n\n- **A.** There is exactly one root element\n- **B.** Every opened tag is closed\n- **C.** Tags may overlap\n- **D.** Names in capital and small letters are different",
+  "options": [
+   "A, B and D only",
+   "B, C and D only",
+   "D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "If it also follows its DTD or schema, it is **valid**."
+ },
+ {
+  "id": "p2u03-031",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "label": "Servlet life",
+  "q": "Put the calls in the life of a servlet in order.\n\n- **A.** service()\n- **B.** init()\n- **C.** destroy()\n- **D.** doGet() or doPost()",
+  "options": [
+   "D, A, B, C",
+   "B, D, A, C",
+   "B, A, D, C",
+   "B, C, A, D"
+  ],
+  "answer": "C",
+  "why": "init and destroy happen only once. service runs for each request."
+ },
+ {
+  "id": "p2u03-032",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "label": "Event handling",
+  "q": "A button lies inside a div, and both have ordinary click listeners added with `addEventListener`. When the button is clicked, which runs first?",
+  "options": [
+   "Only the div's listener",
+   "The one that was added first",
+   "The div's listener, then the button's",
+   "The button's listener, then the div's"
+  ],
+  "answer": "D",
+  "why": "By default the event bubbles from the inner element to the outer one.\n\n"
+ },
+ {
+  "id": "p2u03-058",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "q": "**Assertion (A):** Every well-formed XML document is valid.<br>\n**Reason (R):** A valid XML document must follow its DTD or schema as well as being well-formed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Validity needs more than well-formedness, so A is false.",
+  "test": true
+ },
+ {
+  "id": "p2u03-072",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "q": "The servlet life-cycle method called once when the servlet is loaded is",
+  "options": [
+   "service()",
+   "doGet()",
+   "init()",
+   "destroy()"
+  ],
+  "answer": "C",
+  "why": "service() is called for each request, and it calls doGet() or doPost().",
+  "test": true
+ },
+ {
+  "id": "p2u03-081",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "q": "Which protocol method is normally used to send a password form to a server?",
+  "options": [
+   "TRACE",
+   "POST",
+   "GET",
+   "HEAD"
+  ],
+  "answer": "B",
+  "why": "GET places data in the URL, where it may be logged.",
+  "test": true
+ },
+ {
+  "id": "p2u03-092",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "q": "In CSS, which selector has the highest specificity?",
+  "options": [
+   "\\*",
+   "div",
+   ".menu",
+   "#menu"
+  ],
+  "answer": "D",
+  "why": "An id is more specific than a class, a class than an element.",
+  "test": true
+ },
+ {
+  "id": "p2u03-101",
+  "topic": "paper-2/unit-03/06-web-programming",
+  "q": "Match each one with its job.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | HTML | **I** | Gives a page its structure |\n| **B** | CSS | **II** | Lets the page react in the browser |\n| **C** | JavaScript | **III** | Carries data with your own tag names |\n| **D** | XML | **IV** | Decides how the page looks |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-IV, C-III, D-I",
+   "A-I, B-III, C-II, D-IV"
+  ],
+  "answer": "A",
+  "why": "A servlet, in contrast, runs on the server.",
+  "test": true
+ },
+ {
+  "id": "p2u03-033",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Frame buffer",
+  "q": "How much memory does a screen of 1024 × 1024 pixels with 256 colours need?",
+  "options": [
+   "8 MB",
+   "1 MB",
+   "3 MB",
+   "256 KB"
+  ],
+  "answer": "B",
+  "why": "256 colours need 8 bits = 1 byte. 1024 × 1024 bytes = 1 MB."
+ },
+ {
+  "id": "p2u03-034",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Bresenham start",
+  "q": "A line goes from (1, 1) to (8, 5). What is the first decision value 2Δy − Δx?",
+  "options": [
+   "−1",
+   "8",
+   "3",
+   "1"
+  ],
+  "answer": "D",
+  "why": "Δx = 7 and Δy = 4: 8 − 7 = 1."
+ },
+ {
+  "id": "p2u03-035",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Display words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Raster scan | **I** | The beam draws only the lines of the picture |\n| **B** | Random scan | **II** | The beam goes over all rows |\n| **C** | Resolution | **III** | Number of pixels |\n| **D** | Refresh rate | **IV** | Pictures drawn in a second |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-III, D-I",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": "A",
+  "why": "Random scan is also called vector scan."
+ },
+ {
+  "id": "p2u03-036",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Filling",
+  "q": "Which filling method starts from one inside point and paints until it meets a given **border colour**?",
+  "options": [
+   "Edge fill",
+   "Boundary fill",
+   "Flood fill",
+   "Scan-line fill"
+  ],
+  "answer": "B",
+  "why": "Flood fill instead replaces one **old colour** by a new one."
+ },
+ {
+  "id": "p2u03-037",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Midpoint ellipse",
+  "q": "For an ellipse with rx = 8 and ry = 6, centred at the origin, the initial decision parameter of region 1 in the midpoint algorithm is",
+  "options": [
+   "52",
+   "−400",
+   "−348",
+   "−332"
+  ],
+  "answer": "D",
+  "why": "p₀ = ry² − rx²·ry + rx²/4 = 36 − 384 + 16 = −332.\n\n"
+ },
+ {
+  "id": "p2u03-038",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "label": "Logical input devices",
+  "q": "Which logical input device is used to select an existing part of a picture?",
+  "options": [
+   "Valuator",
+   "Stroke",
+   "Pick",
+   "Locator"
+  ],
+  "answer": "C",
+  "why": "A locator gives one position, a stroke gives a series of positions and a valuator gives a number.\n\n"
+ },
+ {
+  "id": "p2u03-062",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "q": "For the line from (1, 1) to (9, 5), the initial decision parameter in Bresenham's algorithm is",
+  "options": [
+   "-4",
+   "4",
+   "8",
+   "0"
+  ],
+  "answer": "D",
+  "why": "2Δy - Δx = 8 - 8 = 0.",
+  "test": true
+ },
+ {
+  "id": "p2u03-068",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "q": "The frame buffer for a 1024 × 512 display with 16 bits per pixel needs",
+  "options": [
+   "512 KB",
+   "1 MB",
+   "8 MB",
+   "2 MB"
+  ],
+  "answer": "B",
+  "why": "2¹⁰×2⁹×2 bytes = 2²⁰ bytes. The value 8 MB confuses bits with bytes.",
+  "test": true
+ },
+ {
+  "id": "p2u03-084",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "q": "The initial decision parameter of the midpoint circle algorithm for radius 10 (integer form) is",
+  "options": [
+   "1",
+   "-9",
+   "10",
+   "-10"
+  ],
+  "answer": "B",
+  "why": "p₀ = 1 - r.",
+  "test": true
+ },
+ {
+  "id": "p2u03-102",
+  "topic": "paper-2/unit-03/07-graphics-basics",
+  "q": "A DDA line goes from (2, 3) to (8, 6). What is the exact point after 3 steps, before rounding?",
+  "options": [
+   "(5, 6)",
+   "(5, 4.5)",
+   "(3.5, 6)",
+   "(5, 4)"
+  ],
+  "answer": "B",
+  "why": "dx = 6 and dy = 3, so there are 6 steps of (1, 0.5). 3 steps: (2 + 3, 3 + 1.5).",
+  "test": true
+ },
+ {
+  "id": "p2u03-039",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "label": "Matrices",
+  "q": "Match each change with its effect on (x, y).\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Translation | **I** | (x + a, y + b) |\n| **B** | Scaling | **II** | (ax, by) |\n| **C** | Shear in x | **III** | (y, x) |\n| **D** | Reflection in y = x | **IV** | (x + ay, y) |",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-II, C-IV, D-III",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "C",
+  "why": "With homogeneous coordinates all of them become a 3 × 3 matrix."
+ },
+ {
+  "id": "p2u03-040",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "label": "Order matters",
+  "q": "The point (1, 0) is first moved by (2, 0) and then turned by 90° anticlockwise about the origin. Where is it?",
+  "options": [
+   "(3, 0)",
+   "(−3, 0)",
+   "(2, 1)",
+   "(0, 3)"
+  ],
+  "answer": "D",
+  "why": "After the move it is at (3, 0). The turn gives (0, 3). In the other order it would be (2, 1)."
+ },
+ {
+  "id": "p2u03-041",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "label": "Window to viewport",
+  "q": "The window goes from 0 to 10 and the viewport from 100 to 300 in x. Where does x = 4 land?",
+  "options": [
+   "180",
+   "220",
+   "80",
+   "140"
+  ],
+  "answer": "A",
+  "why": "100 + 4 × 200/10 = 180."
+ },
+ {
+  "id": "p2u03-042",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "label": "Homogeneous coordinates",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** In graphics, points are often written with three numbers (x, y, 1).\n- **Reason R:** Then translation, too, can be written as a matrix product.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "So a whole chain of changes becomes one single matrix."
+ },
+ {
+  "id": "p2u03-043",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "label": "Window to viewport",
+  "q": "A window from (0, 0) to (50, 50) is mapped to a viewport from (100, 100) to (300, 200). The point (20, 30) goes to",
+  "options": [
+   "(140, 160)",
+   "(180, 160)",
+   "(180, 130)",
+   "(80, 60)"
+  ],
+  "answer": "B",
+  "why": "The scale factors are 200/50 = 4 and 100/50 = 2. So x = 100 + 20 × 4 = 180 and y = 100 + 30 × 2 = 160.\n\n"
+ },
+ {
+  "id": "p2u03-063",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "The point (2, 5) is rotated by 90° anticlockwise about the origin. The result is",
+  "options": [
+   "(-2, -5)",
+   "(-2, 5)",
+   "(-5, 2)",
+   "(5, -2)"
+  ],
+  "answer": "C",
+  "why": "(x, y) goes to (-y, x). The clockwise result is (5, -2).",
+  "test": true
+ },
+ {
+  "id": "p2u03-064",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "Which pair of 2D transformations does NOT commute in general?",
+  "options": [
+   "Two translations",
+   "Two rotations about the origin",
+   "Uniform scaling and rotation about the origin",
+   "Translation and rotation about the origin"
+  ],
+  "answer": "D",
+  "why": "Rotating after a shift also rotates the shift. The other pairs always commute.",
+  "test": true
+ },
+ {
+  "id": "p2u03-066",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "A line's endpoint codes are 0001 and 0100 in Cohen-Sutherland clipping. The line",
+  "options": [
+   "Needs further testing",
+   "Is trivially rejected",
+   "Is a single point",
+   "Is trivially accepted"
+  ],
+  "answer": "A",
+  "why": "The codes are not both 0000 and their AND is 0000, so neither trivial case applies.",
+  "test": true
+ },
+ {
+  "id": "p2u03-070",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "Scaling a shape by factors (2, 3) about the origin multiplies its area by",
+  "options": [
+   "6",
+   "5",
+   "2.5",
+   "36"
+  ],
+  "answer": "A",
+  "why": "The area is multiplied by the determinant, 2×3 = 6.",
+  "test": true
+ },
+ {
+  "id": "p2u03-082",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "A square of side 2 is scaled by (3, 3) and then rotated by 45°. Its area becomes",
+  "options": [
+   "12",
+   "72",
+   "36",
+   "18"
+  ],
+  "answer": "C",
+  "why": "Side 6, area 36. Rotation does not change area.",
+  "test": true
+ },
+ {
+  "id": "p2u03-093",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "The matrix for reflection in the line y = x changes (7, -2) to",
+  "options": [
+   "(-7, 2)",
+   "(2, -7)",
+   "(7, 2)",
+   "(-2, 7)"
+  ],
+  "answer": "D",
+  "why": "The coordinates are exchanged.",
+  "test": true
+ },
+ {
+  "id": "p2u03-094",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "The Sutherland-Hodgman algorithm is used for",
+  "options": [
+   "Polygon clipping",
+   "Curve generation",
+   "Shading",
+   "Line drawing"
+  ],
+  "answer": "A",
+  "why": "It clips a polygon against each window edge in turn.",
+  "test": true
+ },
+ {
+  "id": "p2u03-103",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "The window goes from (10, 10) to (50, 40). In Cohen-Sutherland the bits mean top, bottom, right, left. What is the code of the point (60, 5)?",
+  "options": [
+   "0110",
+   "1010",
+   "0101",
+   "1001"
+  ],
+  "answer": "A",
+  "why": "The point is below the window (bottom = 1) and to its right (right = 1).",
+  "test": true
+ },
+ {
+  "id": "p2u03-104",
+  "topic": "paper-2/unit-03/08-2-d-geometry-and-viewing",
+  "q": "The point (4, 2) is turned by 90° anticlockwise about (1, 1). Where does it land?",
+  "options": [
+   "(−2, 4)",
+   "(0, 2)",
+   "(0, 4)",
+   "(2, −2)"
+  ],
+  "answer": "C",
+  "why": "Move: (3, 1). Turn: (x, y) → (−y, x) gives (−1, 3). Move back: (0, 4).",
+  "test": true
+ },
+ {
+  "id": "p2u03-044",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Projections",
+  "q": "Match each kind with its rule.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Orthographic | **I** | Parallel rays that meet the plane at a slant |\n| **B** | Oblique | **II** | Rays meet the plane at a right angle |\n| **C** | Perspective | **III** | All rays meet in one point |\n| **D** | Isometric | **IV** | All three axes are shortened equally |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "D",
+  "why": "The first two and the isometric view are parallel projections."
+ },
+ {
+  "id": "p2u03-045",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Bézier curves",
+  "q": "Which are true?\n\n- **A.** The curve starts at the first control point\n- **B.** It stays inside the convex hull of its points\n- **C.** It always goes through all control points\n- **D.** Moving one point changes the whole curve",
+  "options": [
+   "A, B and C only",
+   "A, B and D only",
+   "A, C and D only",
+   "All of them"
+  ],
+  "answer": "B",
+  "why": "With B-splines, moving one point changes only a part of the curve."
+ },
+ {
+  "id": "p2u03-046",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Light",
+  "q": "Match each part of the light with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Ambient | **I** | Same everywhere, from all sides |\n| **B** | Diffuse | **II** | Bright spot that depends on the viewer |\n| **C** | Specular | **III** | Light gets weaker with distance |\n| **D** | Attenuation | **IV** | Depends on the angle of the light only |",
+  "options": [
+   "A-IV, B-II, C-I, D-III",
+   "A-I, B-III, C-IV, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "The Phong model adds the first three."
+ },
+ {
+  "id": "p2u03-047",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Shading quality",
+  "q": "Order these from the simplest to the best looking.\n\n- **A.** Gouraud shading\n- **B.** Phong shading\n- **C.** Flat shading",
+  "options": [
+   "C, A, B",
+   "B, A, C",
+   "B, C, A",
+   "C, B, A"
+  ],
+  "answer": "A",
+  "why": "Flat uses one colour for each face, Gouraud blends colours, and Phong blends the normals."
+ },
+ {
+  "id": "p2u03-048",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Bezier surface",
+  "q": "A Bezier surface patch uses a 4 × 5 grid of control points. Its degrees in the two directions are",
+  "options": [
+   "4 and 5",
+   "2 and 3",
+   "3 and 4",
+   "5 and 6"
+  ],
+  "answer": "C",
+  "why": "A direction with n + 1 control points gives degree n.\n\n"
+ },
+ {
+  "id": "p2u03-049",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "3D clipping",
+  "q": "How many bits does a region code need when the Cohen-Sutherland method is extended to three dimensions?",
+  "options": [
+   "8",
+   "6",
+   "4",
+   "9"
+  ],
+  "answer": "B",
+  "why": "Four bits cover left, right, bottom and top. Two more are needed for near and far.\n\n"
+ },
+ {
+  "id": "p2u03-050",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "label": "Spline continuity",
+  "q": "Two curve sections meet at a point. Their tangent vectors there have the same direction but different lengths. The strongest continuity that must hold is",
+  "options": [
+   "C¹",
+   "C²",
+   "C⁰ only",
+   "G¹"
+  ],
+  "answer": "D",
+  "why": "G¹ needs only the same tangent direction. C¹ needs equal first derivatives, including length.\n\n"
+ },
+ {
+  "id": "p2u03-065",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "A Bezier curve defined by 5 control points has degree",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "D",
+  "why": "Degree is one less than the number of control points.",
+  "test": true
+ },
+ {
+  "id": "p2u03-067",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "Match the method with its description.<br>\nI. Z-buffer, II. Painter's algorithm, III. Gouraud, IV. Phong shading<br>\na. Interpolates intensity, b. Stores depth per pixel, c. Interpolates normals, d. Draws from back to front",
+  "options": [
+   "I-b, II-a, III-d, IV-c",
+   "I-d, II-b, III-a, IV-c",
+   "I-b, II-d, III-a, IV-c",
+   "I-b, II-d, III-c, IV-a"
+  ],
+  "answer": "C",
+  "why": "Z-buffer and painter's find visible surfaces; Gouraud and Phong shade polygons.",
+  "test": true
+ },
+ {
+  "id": "p2u03-071",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "In a cabinet projection, lines perpendicular to the projection plane are drawn at",
+  "options": [
+   "Full length",
+   "Half their length",
+   "Zero length",
+   "Double length"
+  ],
+  "answer": "B",
+  "why": "Full length is used in a cavalier projection. Zero occurs in an orthographic view.",
+  "test": true
+ },
+ {
+  "id": "p2u03-083",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "A Bezier curve always lies inside",
+  "options": [
+   "The convex hull of its control points",
+   "A circle through its end points",
+   "The first quadrant",
+   "The viewport"
+  ],
+  "answer": "A",
+  "why": "The blending functions are non-negative and add up to 1.",
+  "test": true
+ },
+ {
+  "id": "p2u03-085",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "The number of vanishing points in a perspective projection can be",
+  "options": [
+   "0 only",
+   "Exactly 4",
+   "1, 2 or 3",
+   "Unlimited principal ones"
+  ],
+  "answer": "C",
+  "why": "They correspond to the principal axes cut by the projection plane.",
+  "test": true
+ },
+ {
+  "id": "p2u03-095",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "Z-buffer algorithm stores for each pixel",
+  "options": [
+   "The surface normal only",
+   "The light position",
+   "The number of polygons",
+   "The depth of the nearest surface found so far"
+  ],
+  "answer": "D",
+  "why": "A new fragment is drawn only if it is nearer.",
+  "test": true
+ },
+ {
+  "id": "p2u03-105",
+  "topic": "paper-2/unit-03/09-3-d-graphics",
+  "q": "Match each method with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Z-buffer | **I** | Skips faces that look away from the viewer |\n| **B** | Painter's method | **II** | Draws from far to near |\n| **C** | Back-face removal | **III** | Keeps the nearest depth for each pixel |\n| **D** | Scan-line method | **IV** | Works on one row of pixels at a time |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "D",
+  "why": "The Z-buffer needs extra memory, but the faces may come in any order.",
+  "test": true
+ }
+]

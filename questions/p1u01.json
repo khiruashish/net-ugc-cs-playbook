@@ -1,0 +1,758 @@
+[
+ {
+  "id": "p1u01-001",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "label": "Nature of teaching",
+  "q": "Teaching is called a **tripolar** process because it links",
+  "options": [
+   "planning, action and evaluation",
+   "memory, understanding and reflection",
+   "the teacher, the learner and the subject matter",
+   "the teacher, the parent and the learner"
+  ],
+  "answer": "C",
+  "why": "John Dewey and others saw the subject matter as the third pole beside teacher and learner."
+ },
+ {
+  "id": "p1u01-002",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "label": "Levels of teaching",
+  "q": "Match each level with what the learner mainly does.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Memory level | **I** | Learns freely by own interest |\n| **B** | Understanding level | **II** | Solves an open problem |\n| **C** | Reflective level | **III** | Sees links and explains with examples |\n| **D** | Autonomous development level | **IV** | Repeats facts |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "A",
+  "why": "The first three are linked with Herbart, Morrison and Hunt."
+ },
+ {
+  "id": "p1u01-003",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "label": "Revised Bloom",
+  "q": "Put these verbs in order from the lowest to the highest level of the revised taxonomy.\n\n- **A.** Design\n- **B.** Compare\n- **C.** Explain\n- **D.** List",
+  "options": [
+   "B, C, D, A",
+   "D, C, A, B",
+   "D, A, B, C",
+   "D, C, B, A"
+  ],
+  "answer": "D",
+  "why": "They stand for remember, understand, analyse and create."
+ },
+ {
+  "id": "p1u01-004",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "label": "Domains of learning",
+  "q": "\"The student handles the microscope without damaging the slide.\" Which domain is this?",
+  "options": [
+   "Cognitive",
+   "Psychomotor",
+   "Affective",
+   "Social"
+  ],
+  "answer": "B",
+  "why": "It is a skill of the hands. Knowledge is cognitive, and feelings and values are affective."
+ },
+ {
+  "id": "p1u01-005",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "label": "Teaching and learning",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Teaching can take place without learning.\n- **Reason R:** Learning depends also on the readiness and effort of the learner.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A lesson can be given and still not be understood, because the learner also has to do a part."
+ },
+ {
+  "id": "p1u01-020",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "In a study of teaching, which one is usually treated as the dependent variable?",
+  "options": [
+   "The teacher",
+   "The teaching method",
+   "The subject content",
+   "The student"
+  ],
+  "answer": "D",
+  "why": "The student changes as a result of teaching. The teacher is the independent variable; method and content are intervening variables.",
+  "test": true
+ },
+ {
+  "id": "p1u01-021",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "Which level of teaching requires the greatest intellectual activity from learners?",
+  "options": [
+   "Reflective level",
+   "Memory level",
+   "Conditioning level",
+   "Understanding level"
+  ],
+  "answer": "A",
+  "why": "Reflective teaching asks learners to solve problems. Memory needs recall only, understanding sits between them, and conditioning is not one of the three levels.",
+  "test": true
+ },
+ {
+  "id": "p1u01-022",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "Match the level of teaching with the associated name.<br>\nI. Memory, II. Understanding, III. Reflective<br>\na. Hunt, b. Herbart, c. Morrison",
+  "options": [
+   "I-c, II-a, III-b",
+   "I-b, II-c, III-a",
+   "I-b, II-a, III-c",
+   "I-a, II-b, III-c"
+  ],
+  "answer": "B",
+  "why": "Herbart goes with memory, Morrison with understanding and Hunt with reflection..",
+  "test": true
+ },
+ {
+  "id": "p1u01-023",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "Arrange these revised Bloom categories from lower to higher.<br>\nA. Evaluate, B. Apply, C. Understand, D. Create, E. Analyse",
+  "options": [
+   "C, B, E, A, D",
+   "C, E, B, A, D",
+   "C, B, A, E, D",
+   "B, C, E, D, A"
+  ],
+  "answer": "A",
+  "why": "The order is Remember, Understand, Apply, Analyse, Evaluate, Create. Putting Create before Evaluate confuses the revised with the original taxonomy.",
+  "test": true
+ },
+ {
+  "id": "p1u01-037",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "\"The learner will appreciate the importance of academic honesty.\" This objective belongs to the",
+  "options": [
+   "Cognitive domain",
+   "Conative-motor domain",
+   "Psychomotor domain",
+   "Affective domain"
+  ],
+  "answer": "D",
+  "why": "Appreciation concerns values and feelings. Cognitive is thinking and psychomotor is physical skill.",
+  "test": true
+ },
+ {
+  "id": "p1u01-040",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "According to Philip Jackson, choosing teaching aids before entering the class belongs to the",
+  "options": [
+   "Pre-active phase",
+   "Reactive phase",
+   "Post-active phase",
+   "Interactive phase"
+  ],
+  "answer": "A",
+  "why": "Planning happens in the pre-active phase. Interactive is in the class and post-active is after it.",
+  "test": true
+ },
+ {
+  "id": "p1u01-045",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "Which behaviour best shows teaching at the understanding level?",
+  "options": [
+   "Rewarding students for silence",
+   "Asking students to explain a rule in their own words with an example",
+   "Asking students to repeat a rule exactly",
+   "Asking students to investigate an unsolved local problem independently"
+  ],
+  "answer": "B",
+  "why": "Explaining shows grasp of relationships. Exact repetition is memory level and independent investigation is reflective.",
+  "test": true
+ },
+ {
+  "id": "p1u01-049",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "In Bloom's original taxonomy, the highest cognitive level was",
+  "options": [
+   "Synthesis",
+   "Evaluation",
+   "Creation",
+   "Analysis"
+  ],
+  "answer": "B",
+  "why": "Creating became highest only in the 2001 revision; synthesis was fifth in the original.",
+  "test": true
+ },
+ {
+  "id": "p1u01-050",
+  "topic": "paper-1/unit-01/01-teaching-levels-and-objectives",
+  "q": "The intervening variables in a teaching process include",
+  "options": [
+   "The final marks only",
+   "The student only",
+   "The teacher only",
+   "Content and method"
+  ],
+  "answer": "D",
+  "why": "They lie between teacher (independent) and student (dependent).",
+  "test": true
+ },
+ {
+  "id": "p1u01-006",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "label": "Kinds of learners",
+  "q": "Match each kind of learner with a helpful step.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Visual | **I** | Large print and audio files |\n| **B** | Auditory | **II** | Models and doing things by hand |\n| **C** | Kinaesthetic | **III** | Diagrams and charts |\n| **D** | Learner with low vision | **IV** | Discussion and spoken explanation |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "C",
+  "why": "A mix of ways helps the whole class. Fixed \"learning styles\" have weak support in research, but exams still ask these pairs."
+ },
+ {
+  "id": "p1u01-007",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "label": "Prior knowledge",
+  "q": "David Ausubel said that the most important single factor in learning is",
+  "options": [
+   "the size of the class",
+   "what the learner already knows",
+   "the voice of the teacher",
+   "the age of the learner"
+  ],
+  "answer": "B",
+  "why": "His idea of **advance organisers** builds a bridge from old to new knowledge."
+ },
+ {
+  "id": "p1u01-008",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "label": "Adolescent learners",
+  "q": "Which are typical of adolescent learners?\n\n- **A.** Strong influence of friends of the same age\n- **B.** Search for an own identity\n- **C.** No interest in independence\n- **D.** Growing ability to think in abstract terms",
+  "options": [
+   "B and D only",
+   "All of them",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Erikson calls the main task of this age identity against role confusion."
+ },
+ {
+  "id": "p1u01-009",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "label": "Factors",
+  "q": "Which of these is a factor of the **institution** and not of the teacher or the learner?",
+  "options": [
+   "The library and laboratory",
+   "Family background of the student",
+   "Knowledge of the subject",
+   "Motivation to learn"
+  ],
+  "answer": "A",
+  "why": "Buildings, equipment, rules and leadership belong to the institution."
+ },
+ {
+  "id": "p1u01-031",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "q": "The gap between what a learner can do independently and what the learner can do with guidance is called",
+  "options": [
+   "Formal operational stage",
+   "Zone of Proximal Development",
+   "Advance organiser",
+   "Law of effect"
+  ],
+  "answer": "B",
+  "why": "This is Vygotsky's ZPD. Formal operations is Piaget, the law of effect Thorndike, and the advance organiser Ausubel.",
+  "test": true
+ },
+ {
+  "id": "p1u01-032",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "q": "Consider the statements about adult learners.<br>\nI. They bring prior experience to learning.<br>\nII. They generally prefer learning relevant to their life or work.<br>\nIII. They always need extrinsic rewards.",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I only"
+  ],
+  "answer": "B",
+  "why": "Knowles emphasised experience, relevance and largely internal motivation. \"Always need extrinsic rewards\" makes III false.",
+  "test": true
+ },
+ {
+  "id": "p1u01-051",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "q": "Which statement fits an adult learner best?",
+  "options": [
+   "Depends completely on the teacher",
+   "Has no relevant prior experience",
+   "Wants to know why a topic is useful before learning it",
+   "Learns only for marks"
+  ],
+  "answer": "C",
+  "why": "Relevance and experience are central in andragogy.",
+  "test": true
+ },
+ {
+  "id": "p1u01-054",
+  "topic": "paper-1/unit-01/02-learners-and-factors",
+  "q": "Which is the best way to respond to individual differences?",
+  "options": [
+   "Avoid assessing students",
+   "Teach only the fastest students",
+   "Give everybody the same task at the same speed",
+   "Offer varied tasks and support according to need"
+  ],
+  "answer": "D",
+  "why": "Differentiation supports all learners. Uniform treatment ignores differences.",
+  "test": true
+ },
+ {
+  "id": "p1u01-010",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "label": "Methods",
+  "q": "Match each method with its strength.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Lecture | **I** | Personal help in a small group |\n| **B** | Project | **II** | Solving a real task over several weeks |\n| **C** | Role play | **III** | Much content for many students in a short time |\n| **D** | Tutorial | **IV** | Practising feelings and social situations |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-II, C-IV, D-I",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "The best method depends on the aim, the learners and the time."
+ },
+ {
+  "id": "p1u01-011",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "label": "Learner-centred",
+  "q": "Which one is mainly **teacher**-centred?",
+  "options": [
+   "Demonstration",
+   "Project work",
+   "Brainstorming",
+   "Problem solving in groups"
+  ],
+  "answer": "A",
+  "why": "In a demonstration the teacher acts and the students watch."
+ },
+ {
+  "id": "p1u01-012",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "label": "Online learning",
+  "q": "Which are true?\n\n- **A.** SWAYAM offers MOOCs\n- **B.** SWAYAM PRABHA uses TV channels by satellite\n- **C.** A MOOC can be joined only by students of one college\n- **D.** In blended learning, classroom and online work are combined",
+  "options": [
+   "A only",
+   "All of them",
+   "A and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The first O in MOOC stands for **open**."
+ },
+ {
+  "id": "p1u01-013",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "label": "Teaching aids",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A good teaching aid saves time and makes an idea clear.\n- **Reason R:** The more teaching aids are used in one lesson, the more students always learn.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "Too many aids distract. An aid must fit the aim of the lesson."
+ },
+ {
+  "id": "p1u01-014",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "label": "Support systems",
+  "q": "Which of these is a **non-ICT**, traditional support system?",
+  "options": [
+   "Podcast",
+   "Chalkboard",
+   "Smart board",
+   "Learning management system"
+  ],
+  "answer": "B",
+  "why": "Models, charts and textbooks are further examples."
+ },
+ {
+  "id": "p1u01-028",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which service can deliver educational programmes to homes that have a television but no internet connection?",
+  "options": [
+   "e-PG Pathshala",
+   "SWAYAM",
+   "SWAYAM Prabha",
+   "National Digital Library of India"
+  ],
+  "answer": "C",
+  "why": "SWAYAM Prabha is a group of satellite TV channels. The other three are internet services.",
+  "test": true
+ },
+ {
+  "id": "p1u01-029",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which of the following are the four quadrants of a SWAYAM course?",
+  "options": [
+   "e-tutorial, e-content, self-assessment, discussion forum",
+   "e-tutorial, laboratory, internship, viva",
+   "Lecture, seminar, thesis, examination",
+   "Radio, television, print, web"
+  ],
+  "answer": "A",
+  "why": "The quadrants are video, reading material, assessment and discussion. The others mix teaching formats or media.",
+  "test": true
+ },
+ {
+  "id": "p1u01-033",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which pair is correctly matched?",
+  "options": [
+   "Andragogy - Piaget",
+   "Programmed instruction - Armstrong",
+   "Project method - Kilpatrick",
+   "Heuristic method - Skinner"
+  ],
+  "answer": "C",
+  "why": "Kilpatrick developed the project method. The heuristic method is Armstrong's, programmed instruction Skinner's, and andragogy is linked to Knowles.",
+  "test": true
+ },
+ {
+  "id": "p1u01-034",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Arrange the steps of a microteaching cycle.<br>\nA. Feedback, B. Plan, C. Teach, D. Re-teach, E. Re-plan",
+  "options": [
+   "B, C, A, E, D",
+   "B, A, C, E, D",
+   "B, C, D, A, E",
+   "C, B, A, D, E"
+  ],
+  "answer": "A",
+  "why": "Plan, teach, receive feedback, re-plan, re-teach. Feedback must come after teaching and before re-planning.",
+  "test": true
+ },
+ {
+  "id": "p1u01-035",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "A class watches recorded lectures at home and solves problems in the classroom. This is best described as",
+  "options": [
+   "Televised instruction",
+   "Team teaching",
+   "Flipped classroom",
+   "Microteaching"
+  ],
+  "answer": "C",
+  "why": "Flipping exchanges the usual places of content delivery and practice. Team teaching concerns several teachers; microteaching trains teachers.",
+  "test": true
+ },
+ {
+  "id": "p1u01-036",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which is an example of asynchronous learning?",
+  "options": [
+   "Attending a live webinar",
+   "Asking questions in a live chat",
+   "Posting replies in a discussion forum over a week",
+   "Taking part in a video conference"
+  ],
+  "answer": "C",
+  "why": "A forum does not need everyone present together. The other three happen in real time.",
+  "test": true
+ },
+ {
+  "id": "p1u01-039",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which question best encourages higher-order thinking?",
+  "options": [
+   "Who introduced programmed instruction?",
+   "What is the full form of LMS?",
+   "How would you redesign the library system to reduce waiting time, and why?",
+   "In which year was the taxonomy published?"
+  ],
+  "answer": "C",
+  "why": "Redesign with justification needs creation and evaluation. The rest are recall.",
+  "test": true
+ },
+ {
+  "id": "p1u01-041",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Consider the following.<br>\nI. Lecture is suited to large groups.<br>\nII. Tutorials are suited to small groups.<br>\nIII. Programmed instruction allows self-pacing.",
+  "options": [
+   "I and III only",
+   "I, II and III",
+   "I and II only",
+   "II and III only"
+  ],
+  "answer": "B",
+  "why": "All three statements correctly describe the usual strengths of these methods.",
+  "test": true
+ },
+ {
+  "id": "p1u01-042",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "At the base of Edgar Dale's Cone of Experience is",
+  "options": [
+   "Direct purposeful experience",
+   "Verbal symbols",
+   "Still pictures",
+   "Visual symbols"
+  ],
+  "answer": "A",
+  "why": "The base is the most concrete experience. Verbal symbols are at the abstract top.",
+  "test": true
+ },
+ {
+  "id": "p1u01-044",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "**Assertion (A):** Good teachers begin a new topic by checking what students already know.<br>\n**Reason (R):** Printed textbooks are a traditional teaching aid.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both statements are true, but the reason for checking prior knowledge is that new learning builds on it, not that textbooks are traditional.",
+  "test": true
+ },
+ {
+  "id": "p1u01-047",
+  "topic": "paper-1/unit-01/03-methods-and-support-systems",
+  "q": "Which sequence follows the maxim \"concrete to abstract\"?",
+  "options": [
+   "Writing the formula, drawing blocks, then handling them",
+   "Defining volume, then giving homework",
+   "Handling blocks, drawing them, then writing the formula for volume",
+   "Memorising the formula, then testing it"
+  ],
+  "answer": "C",
+  "why": "It starts with direct experience and ends with a symbol.",
+  "test": true
+ },
+ {
+  "id": "p1u01-015",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "label": "Kinds of evaluation",
+  "q": "Match each kind with its time or purpose.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Placement | **I** | During the course, to improve learning |\n| **B** | Formative | **II** | To find the cause of repeated difficulties |\n| **C** | Diagnostic | **III** | At the end, to give a grade |\n| **D** | Summative | **IV** | Before the course, to find the starting level |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": "C",
+  "why": "Formative evaluation is **for** learning. Summative evaluation is **of** learning."
+ },
+ {
+  "id": "p1u01-016",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "label": "Reference",
+  "q": "Ravi was 5th of 200 students. This statement is",
+  "options": [
+   "self-referenced",
+   "norm-referenced",
+   "diagnostic",
+   "criterion-referenced"
+  ],
+  "answer": "B",
+  "why": "It compares him with other students. \"He solved 80% of the tasks\" would compare him with a fixed standard."
+ },
+ {
+  "id": "p1u01-017",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "label": "CGPA",
+  "q": "A student has an SGPA of 8.0 with 20 credits and 7.0 with 30 credits. What is the CGPA?",
+  "options": [
+   "7.4",
+   "7.0",
+   "7.5",
+   "7.6"
+  ],
+  "answer": "A",
+  "why": "(8 × 20 + 7 × 30)/50 = 370/50 = 7.4. Semesters with more credits count more."
+ },
+ {
+  "id": "p1u01-018",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "label": "CBCS",
+  "q": "In the choice based credit system\n\n- **A.** students can choose some of the courses\n- **B.** credits show the work load of a course\n- **C.** every student must study the same papers\n- **D.** grades are used instead of only marks",
+  "options": [
+   "A, B and C only",
+   "D only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The system makes it easier to move credits between institutions."
+ },
+ {
+  "id": "p1u01-019",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "label": "Good test",
+  "q": "A test gives nearly the same marks when it is repeated after two weeks. The test is",
+  "options": [
+   "objective only",
+   "reliable",
+   "comprehensive",
+   "valid"
+  ],
+  "answer": "B",
+  "why": "Reliability means steady results. Validity asks whether it measures what it should."
+ },
+ {
+  "id": "p1u01-024",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "**Assertion (A):** A formative test is mainly intended to improve learning while teaching is in progress.<br>\n**Reason (R):** Formative evaluation gives feedback that both teacher and student can act upon.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Feedback is exactly the reason it can improve learning during instruction, so R explains A.",
+  "test": true
+ },
+ {
+  "id": "p1u01-025",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "**Assertion (A):** A reliable test is always valid.<br>\n**Reason (R):** Reliability refers to consistency of results.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "A test may consistently measure the wrong thing, so A is false. R is the correct definition.",
+  "test": true
+ },
+ {
+  "id": "p1u01-026",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A student earns grade points 9, 7 and 6 in courses of 4, 4 and 2 credits. What is the SGPA?",
+  "options": [
+   "8.0",
+   "7.33",
+   "7.4",
+   "7.6"
+  ],
+  "answer": "D",
+  "why": "(36 + 28 + 12)/10 = 7.6. The value 7.33 is the unweighted average and ignores credits.",
+  "test": true
+ },
+ {
+  "id": "p1u01-027",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "In a test item, 24 of 30 upper-group students and 9 of 30 lower-group students answer correctly. The discrimination index is",
+  "options": [
+   "0.80",
+   "0.50",
+   "0.25",
+   "0.55"
+  ],
+  "answer": "B",
+  "why": "(24 - 9)/30 = 0.50. The value 0.55 is the difficulty index (33/60), a different measure.",
+  "test": true
+ },
+ {
+  "id": "p1u01-030",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A teacher tests students before a course so that they can be assigned to beginner or advanced sections. This is",
+  "options": [
+   "Summative evaluation",
+   "Formative evaluation",
+   "Placement evaluation",
+   "Norming evaluation"
+  ],
+  "answer": "C",
+  "why": "Placement decides the entry level. Formative occurs during teaching and summative at the end.",
+  "test": true
+ },
+ {
+  "id": "p1u01-038",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A driving test that passes everyone who meets the fixed standard is",
+  "options": [
+   "Norm-referenced",
+   "Criterion-referenced",
+   "Diagnostic only",
+   "Projective"
+  ],
+  "answer": "B",
+  "why": "Each person is compared with a standard, not with others. Norm-referenced tests rank candidates.",
+  "test": true
+ },
+ {
+  "id": "p1u01-043",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "Which term includes a value judgement about a learner's performance?",
+  "options": [
+   "Measurement",
+   "Tabulation",
+   "Scoring",
+   "Evaluation"
+  ],
+  "answer": "D",
+  "why": "Evaluation interprets and judges. Measurement and scoring only assign numbers.",
+  "test": true
+ },
+ {
+  "id": "p1u01-046",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A teacher gives a test after instruction to find the exact cause of repeated errors in subtraction. The test is",
+  "options": [
+   "Placement",
+   "Summative",
+   "Diagnostic",
+   "Aptitude"
+  ],
+  "answer": "C",
+  "why": "Diagnostic tests locate causes of difficulty. Placement is used at entry.",
+  "test": true
+ },
+ {
+  "id": "p1u01-048",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A student gets 9 grade points in a 3-credit course, 8 in a 4-credit course and 6 in a 3-credit course. The SGPA is",
+  "options": [
+   "8.0",
+   "7.67",
+   "7.5",
+   "7.7"
+  ],
+  "answer": "D",
+  "why": "(27+32+18)/10 = 7.7. The plain average is 7.67.",
+  "test": true
+ },
+ {
+  "id": "p1u01-052",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "Assessment that encourages students to judge and regulate their own work is",
+  "options": [
+   "Assessment of learning",
+   "Assessment as learning",
+   "Entrance testing",
+   "Norm-referenced assessment"
+  ],
+  "answer": "B",
+  "why": "Assessment of learning is summative and made by others.",
+  "test": true
+ },
+ {
+  "id": "p1u01-053",
+  "topic": "paper-1/unit-01/04-evaluation-systems",
+  "q": "A test question is answered correctly by 90% of the students. The item is",
+  "options": [
+   "Invalid for certain",
+   "Very difficult",
+   "Very easy",
+   "Highly discriminating for certain"
+  ],
+  "answer": "C",
+  "why": "The difficulty index is 0.9. It says little about validity.",
+  "test": true
+ }
+]

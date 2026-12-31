@@ -1,0 +1,1722 @@
+[
+ {
+  "id": "p2u05-001",
+  "topic": "paper-2/unit-05/01-system-software",
+  "label": "Programs",
+  "q": "Match each program with its result.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Assembler | **I** | Machine code from assembly language |\n| **B** | Compiler | **II** | Translates and runs line by line |\n| **C** | Interpreter | **III** | Translates a whole high-level program |\n| **D** | Linker | **IV** | One program from several object files |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-IV, B-III, C-II, D-I",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "The loader then brings the program into memory."
+ },
+ {
+  "id": "p2u05-002",
+  "topic": "paper-2/unit-05/01-system-software",
+  "label": "Relocation",
+  "q": "A program was linked for address 0 and is loaded at 4000. An address in it says 120. Which address is really used?",
+  "options": [
+   "120",
+   "3880",
+   "4000",
+   "4120"
+  ],
+  "answer": "D",
+  "why": "Relocation adds the start address."
+ },
+ {
+  "id": "p2u05-003",
+  "topic": "paper-2/unit-05/01-system-software",
+  "label": "Macros and subroutines",
+  "q": "Which are true?\n\n- **A.** A macro is expanded before the translation\n- **B.** Many uses of a macro make the program longer\n- **C.** A macro call saves a return address\n- **D.** A subroutine exists only once in memory",
+  "options": [
+   "A and B only",
+   "A, B and D only",
+   "A only",
+   "B, C and D only"
+  ],
+  "answer": "B",
+  "why": "So macros save time and subroutines save space."
+ },
+ {
+  "id": "p2u05-004",
+  "topic": "paper-2/unit-05/01-system-software",
+  "label": "Dynamic linking",
+  "q": "What is an advantage of dynamic linking?",
+  "options": [
+   "The program needs no library at all",
+   "The compiler is no longer needed",
+   "Several programs can share one copy of a library",
+   "The program can never fail because of a missing file"
+  ],
+  "answer": "C",
+  "why": "The price is that the library must be there when the program starts."
+ },
+ {
+  "id": "p2u05-068",
+  "topic": "paper-2/unit-05/01-system-software",
+  "q": "In a two-pass assembler, the first pass mainly",
+  "options": [
+   "Builds the symbol table and assigns addresses",
+   "Generates final machine code",
+   "Executes the program",
+   "Loads the program into memory"
+  ],
+  "answer": "A",
+  "why": "Code generation is in pass 2, once forward references are known. Loading is the loader's job.",
+  "test": true
+ },
+ {
+  "id": "p2u05-093",
+  "topic": "paper-2/unit-05/01-system-software",
+  "q": "A program that combines separately compiled object files and resolves references is",
+  "options": [
+   "A macro processor",
+   "A debugger",
+   "A linker",
+   "An assembler"
+  ],
+  "answer": "C",
+  "why": "An assembler translates one source; a debugger helps to find errors.",
+  "test": true
+ },
+ {
+  "id": "p2u05-104",
+  "topic": "paper-2/unit-05/01-system-software",
+  "q": "A macro differs from a subroutine because a macro is",
+  "options": [
+   "Expanded at each place where it is used",
+   "Stored only once in memory",
+   "Always slower at run time",
+   "Called with a return address"
+  ],
+  "answer": "A",
+  "why": "There is no call overhead, but code size grows.",
+  "test": true
+ },
+ {
+  "id": "p2u05-113",
+  "topic": "paper-2/unit-05/01-system-software",
+  "q": "What is the main job of the **first** pass of a two-pass assembler?",
+  "options": [
+   "Joining several object files",
+   "Finding all labels and their addresses",
+   "Expanding a program into memory and starting it",
+   "Writing the final machine code"
+  ],
+  "answer": "B",
+  "why": "The symbol table made in pass 1 lets pass 2 fill in addresses, even for labels that come later in the text.",
+  "test": true
+ },
+ {
+  "id": "p2u05-005",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "label": "Kinds of systems",
+  "q": "Match each system with its aim.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Batch | **I** | Many users get quick answers |\n| **B** | Time-sharing | **II** | Jobs run one after another without the user |\n| **C** | Real-time | **III** | Several computers appear as one |\n| **D** | Distributed | **IV** | Answers within a fixed time |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "A",
+  "why": "An anti-lock brake needs a **hard** real-time system."
+ },
+ {
+  "id": "p2u05-006",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "label": "System call",
+  "q": "Put the steps in order.\n\n- **A.** A trap switches to kernel mode\n- **B.** The mode bit goes back to user mode\n- **C.** The program calls a library function\n- **D.** The kernel does the work",
+  "options": [
+   "A, C, D, B",
+   "C, D, B, A",
+   "D, A, B, C",
+   "C, A, D, B"
+  ],
+  "answer": "D",
+  "why": "The switch protects the hardware from faulty programs."
+ },
+ {
+  "id": "p2u05-007",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "label": "Kernel structures",
+  "q": "Which are true?\n\n- **A.** A microkernel keeps only the most necessary parts in the kernel\n- **B.** A monolithic kernel has all services in one large program\n- **C.** In a layered system each layer may use every layer above it\n- **D.** Linux loads modules into its kernel while running",
+  "options": [
+   "A, B and C only",
+   "A, B and D only",
+   "B only",
+   "D only"
+  ],
+  "answer": "B",
+  "why": "In a layered system each layer uses only the layers **below**."
+ },
+ {
+  "id": "p2u05-008",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "label": "Privileged",
+  "q": "Which action must be **privileged**?",
+  "options": [
+   "Reading the own variables",
+   "Switching off interrupts",
+   "Calling an own function",
+   "Adding two numbers"
+  ],
+  "answer": "B",
+  "why": "A user program that switches off interrupts could keep the CPU for ever."
+ },
+ {
+  "id": "p2u05-103",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "q": "The part of an operating system that always stays in memory and controls hardware is",
+  "options": [
+   "The compiler",
+   "The shell",
+   "The kernel",
+   "The spool file"
+  ],
+  "answer": "C",
+  "why": "The shell is an interface to it.",
+  "test": true
+ },
+ {
+  "id": "p2u05-119",
+  "topic": "paper-2/unit-05/02-operating-system-basics",
+  "q": "Match each UNIX call with its group.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | fork | **I** | Communication |\n| **B** | open | **II** | Device handling |\n| **C** | ioctl | **III** | Process control |\n| **D** | pipe | **IV** | File handling |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "exec and wait also belong to process control.",
+  "test": true
+ },
+ {
+  "id": "p2u05-009",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Counting semaphore",
+  "q": "A semaphore starts at 6. Then 14 wait and 11 signal operations are done. What is its value?",
+  "options": [
+   "3",
+   "5",
+   "31",
+   "1"
+  ],
+  "answer": "A",
+  "why": "6 − 14 + 11 = 3."
+ },
+ {
+  "id": "p2u05-010",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Waiting processes",
+  "q": "A semaphore has the value −4. What does this mean, if negative values are allowed?",
+  "options": [
+   "4 places are free",
+   "4 processes are inside",
+   "An error has happened",
+   "4 processes are waiting"
+  ],
+  "answer": "D",
+  "why": "The size of a negative value is the number of processes in the queue."
+ },
+ {
+  "id": "p2u05-011",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Child processes",
+  "q": "What does this program print?\n\n```c\n#include <stdio.h>\n#include <unistd.h>\n#include <sys/wait.h>\nint main(void) {\n    int x = 5;\n    if (fork() == 0) { x = x + 3; return 0; }\n    wait(0);\n    printf(\"%d\", x);\n    return 0;\n}\n```",
+  "options": [
+   "8",
+   "13",
+   "5",
+   "58"
+  ],
+  "answer": "C",
+  "why": "The child has its own copy of x. Its change does not reach the parent."
+ },
+ {
+  "id": "p2u05-012",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Life of a process",
+  "q": "Put the states in the order of a process that waits once for the disk.\n\n- **A.** New\n- **B.** Waiting\n- **C.** Running\n- **D.** Ready",
+  "options": [
+   "B, D, A, C",
+   "C, A, D, B",
+   "A, D, C, B",
+   "D, C, A, B"
+  ],
+  "answer": "C",
+  "why": "After waiting it goes back to ready, not directly to running."
+ },
+ {
+  "id": "p2u05-013",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Schedulers",
+  "q": "Match each scheduler with its job.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Long-term | **I** | Swaps processes out and in again |\n| **B** | Medium-term | **II** | Lets jobs into memory |\n| **C** | Short-term | **III** | Gives the CPU to a ready process |\n| **D** | Dispatcher | **IV** | Does the actual switch |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "D",
+  "why": "The short-term scheduler works most often, so it must be quick."
+ },
+ {
+  "id": "p2u05-014",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Ways to talk",
+  "q": "Match each way of communication with its fact.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Shared memory | **I** | Quickest, but needs synchronisation |\n| **B** | Pipe | **II** | A short notice, such as \"stop\" |\n| **C** | Message queue | **III** | One-way stream between related processes |\n| **D** | Signal | **IV** | Messages wait until they are read |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-III, C-II, D-I",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "Shared memory is quick because the kernel helps only at the start."
+ },
+ {
+  "id": "p2u05-015",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Busy waiting",
+  "q": "Which statements are true?\n\n- **A.** A spinlock keeps testing in a loop\n- **B.** A spinlock is useful when the wait is very short\n- **C.** A spinlock is a good choice on a machine with one CPU\n- **D.** A blocked process uses no CPU time",
+  "options": [
+   "B and D only",
+   "A, B and D only",
+   "B only",
+   "B, C and D only"
+  ],
+  "answer": "B",
+  "why": "With one CPU the waiting loop only keeps the owner of the lock from running."
+ },
+ {
+  "id": "p2u05-016",
+  "topic": "paper-2/unit-05/03-process-management",
+  "label": "Context switch",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Very frequent context switches make a system slower.\n- **Reason R:** The PCB stores the program counter of a process.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for A is that no user work is done during a switch, and the caches have to be filled again."
+ },
+ {
+  "id": "p2u05-069",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "How many new processes are created by a program that calls fork() four times in succession, unconditionally?",
+  "options": [
+   "15",
+   "16",
+   "4",
+   "8"
+  ],
+  "answer": "A",
+  "why": "There are 2⁴ = 16 processes in total, one of which is the original.",
+  "test": true
+ },
+ {
+  "id": "p2u05-085",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "A counting semaphore is initialised to 5. After 9 wait operations and 3 signal operations, its value (blocking implementation) is",
+  "options": [
+   "-1",
+   "7",
+   "-4",
+   "1"
+  ],
+  "answer": "A",
+  "why": "5 - 9 + 3 = -1, which means that one process is waiting.",
+  "test": true
+ },
+ {
+  "id": "p2u05-094",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "Which data structure represents a process in the operating system?",
+  "options": [
+   "Superblock",
+   "Translation look-aside buffer",
+   "Process control block",
+   "Inode"
+  ],
+  "answer": "C",
+  "why": "The PCB holds state, registers and scheduling data. An inode describes a file.",
+  "test": true
+ },
+ {
+  "id": "p2u05-096",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "Mutual exclusion with a semaphore requires its initial value to be",
+  "options": [
+   "The number of processes",
+   "1",
+   "0",
+   "-1"
+  ],
+  "answer": "B",
+  "why": "One process may enter. With 0, nobody could enter first.",
+  "test": true
+ },
+ {
+  "id": "p2u05-105",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "A process moves from running to waiting when it",
+  "options": [
+   "Uses up its time quantum",
+   "Is preempted by a higher-priority process",
+   "Finishes",
+   "Requests an input-output operation"
+  ],
+  "answer": "D",
+  "why": "Preemption or the end of the quantum moves it to ready.",
+  "test": true
+ },
+ {
+  "id": "p2u05-112",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "The producer in the bounded buffer problem first waits on",
+  "options": [
+   "The printer",
+   "The consumer's PID",
+   "The semaphore counting empty slots",
+   "The semaphore counting full slots"
+  ],
+  "answer": "C",
+  "why": "It needs a free slot before it enters the critical section.",
+  "test": true
+ },
+ {
+  "id": "p2u05-117",
+  "topic": "paper-2/unit-05/03-process-management",
+  "q": "Which conditions must a good solution of the critical-section problem meet?\n\n- **A.** Only one process is inside at a time\n- **B.** If nobody is inside, the choice of the next one is not put off for ever\n- **C.** All processes run at the same speed\n- **D.** Nobody waits without a limit",
+  "options": [
+   "A, C and D only",
+   "A only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The names are mutual exclusion, progress and bounded waiting. Nothing may be assumed about speed.",
+  "test": true
+ },
+ {
+  "id": "p2u05-017",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "Shared by threads",
+  "q": "Which do the threads of one process share?\n\n- **A.** Global variables\n- **B.** Open files\n- **C.** The stack\n- **D.** The program code",
+  "options": [
+   "D only",
+   "B and D only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Each thread has its own stack, registers and program counter."
+ },
+ {
+  "id": "p2u05-018",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "Models",
+  "q": "Match each model with its weak or strong point.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Many-to-one | **I** | Each user thread needs a kernel thread |\n| **B** | One-to-one | **II** | One blocking call stops all threads |\n| **C** | Many-to-many | **III** | Threads are made beforehand and used again |\n| **D** | Thread pool | **IV** | Flexible, but hard to build |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "C",
+  "why": "Linux and Windows use one-to-one."
+ },
+ {
+  "id": "p2u05-019",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "Speed-up",
+  "q": "A task is 75% parallel. What is the speed-up with 3 cores?",
+  "options": [
+   "2.25",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": "B",
+  "why": "1/(0.25 + 0.75/3) = 1/0.5 = 2."
+ },
+ {
+  "id": "p2u05-020",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "User threads",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Switching between user-level threads is very quick.\n- **Reason R:** The kernel is not involved in the switch.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The library in the program does it alone. The price is that the kernel sees only one thread."
+ },
+ {
+  "id": "p2u05-021",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "Thread cancellation",
+  "q": "In deferred cancellation, the target thread",
+  "options": [
+   "Is stopped at once by the calling thread",
+   "Checks at certain points whether it should stop",
+   "Is never stopped",
+   "Is changed into a process"
+  ],
+  "answer": "B",
+  "why": "This lets the thread release its resources in a safe place. Stopping it at once is asynchronous cancellation.\n\n"
+ },
+ {
+  "id": "p2u05-022",
+  "topic": "paper-2/unit-05/04-threads",
+  "label": "Implicit threading",
+  "q": "Which is an example of implicit threading?",
+  "options": [
+   "A call to `fork()` for each task",
+   "An OpenMP directive that runs a loop in parallel",
+   "A direct call to `pthread_create` for each task",
+   "A signal handler"
+  ],
+  "answer": "B",
+  "why": "In implicit threading the compiler or run-time library creates and manages the threads.\n\n"
+ },
+ {
+  "id": "p2u05-070",
+  "topic": "paper-2/unit-05/04-threads",
+  "q": "Threads of the same process do NOT share",
+  "options": [
+   "Open files",
+   "Heap",
+   "Code",
+   "Stack"
+  ],
+  "answer": "D",
+  "why": "Each thread has its own stack, registers and program counter.",
+  "test": true
+ },
+ {
+  "id": "p2u05-121",
+  "topic": "paper-2/unit-05/04-threads",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Switching between two threads of one process is quicker than switching between two processes.\n- **Reason R:** Each thread has its own stack.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for A is that threads of one process share the same memory, so the memory map does not change.",
+  "test": true
+ },
+ {
+  "id": "p2u05-023",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "SJF",
+  "q": "Four processes arrive at 0 and need 7, 3, 9 and 5 ms. What is the average waiting time with shortest job first?",
+  "options": [
+   "6.5 ms",
+   "8 ms",
+   "6 ms",
+   "12.5 ms"
+  ],
+  "answer": "A",
+  "why": "Order 3, 5, 7, 9. Waits 0, 3, 8, 15: 26/4 = 6.5."
+ },
+ {
+  "id": "p2u05-024",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Methods",
+  "q": "Match each method with its typical problem.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | FCFS | **I** | Short jobs wait behind a long one |\n| **B** | SJF | **II** | The length of the next burst is not known |\n| **C** | Priority | **III** | Too many context switches |\n| **D** | Round robin with a tiny slice | **IV** | Low priorities may starve |",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-I, B-II, C-IV, D-III",
+   "A-IV, B-II, C-III, D-I",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "answer": "B",
+  "why": "The first problem is called the convoy effect."
+ },
+ {
+  "id": "p2u05-025",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Next burst",
+  "q": "The last guess was 10 ms and the last burst 6 ms. With α = 0.5, what is the next guess?",
+  "options": [
+   "16 ms",
+   "10 ms",
+   "8 ms",
+   "6 ms"
+  ],
+  "answer": "C",
+  "why": "0.5 × 6 + 0.5 × 10 = 8."
+ },
+ {
+  "id": "p2u05-026",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Goals",
+  "q": "What should a scheduler make **small**?\n\n- **A.** Waiting time\n- **B.** Response time\n- **C.** CPU use\n- **D.** Turnaround time",
+  "options": [
+   "A and D only",
+   "A only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "CPU use and throughput should be large."
+ },
+ {
+  "id": "p2u05-027",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Real-time scheduling",
+  "q": "Two periodic tasks have (computation, period) = (25, 50) and (35, 80), with deadlines at the end of each period. On one preemptive processor",
+  "options": [
+   "Rate monotonic meets all deadlines but EDF does not",
+   "EDF meets all deadlines but rate monotonic does not",
+   "Neither meets all deadlines",
+   "Both meet all deadlines"
+  ],
+  "answer": "B",
+  "why": "U = 0.5 + 0.4375 = 0.9375, which is at most 1, so EDF works. Under rate monotonic, task 2 gets only 25 + 5 = 30 of its 35 units before time 80.\n\n"
+ },
+ {
+  "id": "p2u05-028",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Priority inversion",
+  "q": "A low-priority task holds a lock needed by a high-priority task and is kept from running by medium-priority tasks. The usual remedy is",
+  "options": [
+   "A larger time quantum",
+   "Load balancing",
+   "Aging of the medium-priority tasks",
+   "Priority inheritance"
+  ],
+  "answer": "D",
+  "why": "The lock holder temporarily takes the priority of the waiting task, finishes its critical section and releases the lock.\n\n"
+ },
+ {
+  "id": "p2u05-029",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "label": "Processor affinity",
+  "q": "A scheduler tries to keep a process on the same CPU mainly to",
+  "options": [
+   "Prevent deadlock",
+   "Balance the load among CPUs",
+   "Reuse data already in that CPU's cache",
+   "Reduce the size of the page table"
+  ],
+  "answer": "C",
+  "why": "Moving a process makes its old cache contents useless. Load balancing is the opposite pressure.\n\n"
+ },
+ {
+  "id": "p2u05-071",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "Processes P1, P2, P3 arrive at time 0 with bursts 6, 2, 4. The average waiting time under SJF is",
+  "options": [
+   "2",
+   "4",
+   "2.67",
+   "4.67"
+  ],
+  "answer": "C",
+  "why": "Order P2, P3, P1: waits 0, 2, 6, average 8/3 = 2.67. FCFS waits are 0, 6, 8, average 4.67.",
+  "test": true
+ },
+ {
+  "id": "p2u05-072",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "Aging is used to",
+  "options": [
+   "Reduce the time quantum",
+   "Prevent starvation in priority scheduling",
+   "Detect deadlock",
+   "Compact memory"
+  ],
+  "answer": "B",
+  "why": "It slowly raises the priority of waiting processes.",
+  "test": true
+ },
+ {
+  "id": "p2u05-092",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "In a time-sharing system, if the round-robin quantum becomes extremely large, the algorithm behaves like",
+  "options": [
+   "SJF",
+   "FCFS",
+   "Priority scheduling",
+   "SRTF"
+  ],
+  "answer": "B",
+  "why": "Every process completes in its first turn, in order of arrival.",
+  "test": true
+ },
+ {
+  "id": "p2u05-095",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "Processes A(0, 5), B(1, 3), C(2, 1) are given as (arrival, burst). With non-preemptive SJF, the average waiting time is",
+  "options": [
+   "2.67",
+   "4",
+   "2",
+   "3.33"
+  ],
+  "answer": "A",
+  "why": "A 0-5, C 5-6, B 6-9: waits 0, 5 (B) and 3 (C), average 8/3 = 2.67. FCFS gives 3.33.",
+  "test": true
+ },
+ {
+  "id": "p2u05-106",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "Jobs of length 10, 4, 2 arrive together in this order. With round robin and quantum 2, the last job (length 2) completes at time",
+  "options": [
+   "6",
+   "2",
+   "12",
+   "16"
+  ],
+  "answer": "A",
+  "why": "J1 0-2, J2 2-4, J3 4-6.",
+  "test": true
+ },
+ {
+  "id": "p2u05-114",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "P1 arrives at 0 and needs 8 ms, P2 arrives at 1 and needs 4 ms, P3 arrives at 2 and needs 2 ms. With shortest remaining time first, what is the average waiting time?",
+  "options": [
+   "2.00 ms",
+   "2.67 ms",
+   "4.00 ms",
+   "3.33 ms"
+  ],
+  "answer": "B",
+  "why": "P1 0–1, P2 1–2, P3 2–4, P2 4–7, P1 7–14. Waits: 6, 2 and 0. The sum 8 divided by 3 is 2.67.",
+  "test": true
+ },
+ {
+  "id": "p2u05-115",
+  "topic": "paper-2/unit-05/05-cpu-scheduling",
+  "q": "Three processes need 5, 3 and 4 ms. All arrive at 0, in this order. The time slice is 3 ms. What is the average turnaround time?",
+  "options": [
+   "5.67 ms",
+   "10.33 ms",
+   "9.67 ms",
+   "8.33 ms"
+  ],
+  "answer": "C",
+  "why": "P1 0–3, P2 3–6, P3 6–9, P1 9–11, P3 11–12. They end at 11, 6 and 12: 29/3 = 9.67.",
+  "test": true
+ },
+ {
+  "id": "p2u05-030",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "label": "Four conditions",
+  "q": "Match each condition of deadlock with a way to break it.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Mutual exclusion | **I** | Ask for everything at the start |\n| **B** | Hold and wait | **II** | Take resources away |\n| **C** | No preemption | **III** | Make the resource shareable |\n| **D** | Circular wait | **IV** | Number the resources and ask in that order |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "A",
+  "why": "If one condition is missing, a deadlock is impossible."
+ },
+ {
+  "id": "p2u05-031",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "label": "Enough resources",
+  "q": "6 processes need at most 4 units each of the same resource. How many units make a deadlock impossible?",
+  "options": [
+   "18",
+   "24",
+   "23",
+   "19"
+  ],
+  "answer": "D",
+  "why": "6 × (4 − 1) + 1 = 19."
+ },
+ {
+  "id": "p2u05-032",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "label": "Resource graph",
+  "q": "Which are true?\n\n- **A.** Without a cycle there is no deadlock\n- **B.** With one unit of each resource, a cycle means deadlock\n- **C.** With several units, a cycle always means deadlock\n- **D.** An arrow from a process to a resource means a request",
+  "options": [
+   "B only",
+   "A, C and D only",
+   "A, B and D only",
+   "A and B only"
+  ],
+  "answer": "C",
+  "why": "With several units, another process may still give one back."
+ },
+ {
+  "id": "p2u05-033",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "label": "Recovery",
+  "q": "Which is a way to **recover** from a deadlock?",
+  "options": [
+   "End one of the processes",
+   "Number the resources",
+   "Use the Banker's algorithm",
+   "Ask for all resources at the start"
+  ],
+  "answer": "A",
+  "why": "The Banker's algorithm avoids and the other two prevent a deadlock."
+ },
+ {
+  "id": "p2u05-073",
+  "q": "**Assertion (A):** Belady's anomaly cannot occur with LRU.<br>\n**Reason (R):** With LRU, the pages held in n frames are always a subset of those held in n+1 frames.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "This inclusion property defines stack algorithms and prevents extra faults with more frames.",
+  "topic": "paper-2/unit-05/06-deadlocks"
+ },
+ {
+  "id": "p2u05-074",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "**Assertion (A):** Every unsafe state is a deadlock state.<br>\n**Reason (R):** In an unsafe state the system cannot guarantee that all processes will finish.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "An unsafe state may still avoid deadlock if processes ask for less than their maximum.",
+  "test": true
+ },
+ {
+  "id": "p2u05-075",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "A system has 3 processes, each needing at most 4 units of the same resource. The minimum number of units that guarantees no deadlock is",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "12"
+  ],
+  "answer": "B",
+  "why": "3×(4-1)+1 = 10. With 9, each could hold 3 and wait.",
+  "test": true
+ },
+ {
+  "id": "p2u05-077",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "Which condition is broken by requiring every process to request resources in increasing numerical order?",
+  "options": [
+   "Mutual exclusion",
+   "No preemption",
+   "Hold and wait",
+   "Circular wait"
+  ],
+  "answer": "D",
+  "why": "With a global order, a cycle of waits cannot form. Processes may still hold and wait.",
+  "test": true
+ },
+ {
+  "id": "p2u05-098",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "A resource-allocation graph with single-instance resources contains a cycle. The system",
+  "options": [
+   "Is safe",
+   "May or may not be deadlocked",
+   "Has no waiting process",
+   "Is deadlocked"
+  ],
+  "answer": "D",
+  "why": "With single instances, a cycle is both necessary and sufficient. Uncertainty exists only with multiple instances.",
+  "test": true
+ },
+ {
+  "id": "p2u05-107",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "Which condition is NOT required for a deadlock?",
+  "options": [
+   "Hold and wait",
+   "Preemption of resources",
+   "Mutual exclusion",
+   "Circular wait"
+  ],
+  "answer": "B",
+  "why": "The required condition is the absence of preemption.",
+  "test": true
+ },
+ {
+  "id": "p2u05-116",
+  "topic": "paper-2/unit-05/06-deadlocks",
+  "q": "There are 12 tape drives. A holds 4 and may need 10 in all, B holds 3 and may need 6, C holds 2 and may need 7. How many different safe orders are there?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "1"
+  ],
+  "answer": "A",
+  "why": "3 drives are free. Only B (needs 3 more) can go first. Then 6 are free, enough for A (6 more) or C (5 more). So B, A, C and B, C, A.",
+  "test": true
+ },
+ {
+  "id": "p2u05-034",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Page number bits",
+  "q": "Logical addresses have 20 bits and a page has 2 KB. How many pages can a process have?",
+  "options": [
+   "256",
+   "512",
+   "2048",
+   "1024"
+  ],
+  "answer": "B",
+  "why": "2 KB = 2¹¹, so 11 bits are the offset. 20 − 11 = 9 bits: 2⁹ = 512 pages."
+ },
+ {
+  "id": "p2u05-035",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Address translation",
+  "q": "Pages have 1000 bytes. Page 3 is in frame 7. Where is logical address 3250?",
+  "options": [
+   "10250",
+   "3725",
+   "7250",
+   "7325"
+  ],
+  "answer": "C",
+  "why": "3250 is page 3, offset 250. Frame 7 starts at 7000."
+ },
+ {
+  "id": "p2u05-036",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "FIFO faults",
+  "q": "References 2, 5, 1, 2, 4, 5, 2 with 3 empty frames and FIFO. How many page faults?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": "B",
+  "why": "2, 5, 1 fault. 2 hits. 4 replaces 2. 5 hits. 2 faults again: 5 faults."
+ },
+ {
+  "id": "p2u05-037",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "TLB time",
+  "q": "TLB search takes 10 ns, memory 100 ns, hit rate 90%, one-level page table. What is the average access time?",
+  "options": [
+   "111 ns",
+   "110 ns",
+   "210 ns",
+   "120 ns"
+  ],
+  "answer": "D",
+  "why": "Hit: 10 + 100 = 110. Miss: 10 + 200 = 210. 0.9 × 110 + 0.1 × 210 = 120."
+ },
+ {
+  "id": "p2u05-038",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Best fit",
+  "q": "Free holes in order: 300, 120, 500, 200 KB. Which hole does best fit give to a 180 KB process?",
+  "options": [
+   "200 KB",
+   "120 KB",
+   "300 KB",
+   "500 KB"
+  ],
+  "answer": "A",
+  "why": "Best fit takes the smallest hole that is large enough. First fit would take 300 and worst fit 500."
+ },
+ {
+  "id": "p2u05-039",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Paging and segmentation",
+  "q": "Which statements are true?\n\n- **A.** Paging has no external gaps\n- **B.** Paging has no internal gaps\n- **C.** Segments can have different sizes\n- **D.** Segmentation can have external gaps",
+  "options": [
+   "A, C and D only",
+   "B, C and D only",
+   "A only",
+   "A, B and C only"
+  ],
+  "answer": "A",
+  "why": "The last page of a process is usually not full, so paging wastes a little space inside."
+ },
+ {
+  "id": "p2u05-040",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Page replacement",
+  "q": "Match each method with its rule for the page to remove.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | FIFO | **I** | The one that came in first |\n| **B** | LRU | **II** | The oldest one whose reference bit is 0 |\n| **C** | Optimal | **III** | The one that will not be needed for the longest time |\n| **D** | Second chance | **IV** | The one not used for the longest time |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "B",
+  "why": "Optimal needs to know the future, so it is used only for comparison."
+ },
+ {
+  "id": "p2u05-041",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Thrashing",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** When a system is thrashing, starting more processes raises CPU use.\n- **Reason R:** With more processes, each one has fewer frames and waits longer for pages.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "CPU use falls further. The cure is to run fewer processes or add memory."
+ },
+ {
+  "id": "p2u05-042",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "label": "Allocation of frames",
+  "q": "60 frames are shared in proportion to size by two processes of 30 and 90 pages. They receive",
+  "options": [
+   "30 and 30 frames",
+   "20 and 40 frames",
+   "15 and 45 frames",
+   "30 and 90 frames"
+  ],
+  "answer": "C",
+  "why": "The total size is 120 pages. 30/120 × 60 = 15 and 90/120 × 60 = 45.\n\n"
+ },
+ {
+  "id": "p2u05-076",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "For the reference string 7 0 1 2 0 3 0 4 with 3 empty frames, FIFO produces how many page faults?",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": "D",
+  "why": "7,0,1 fault; 2 replaces 7; 0 hits; 3 replaces 0; 0 replaces 1; 4 replaces 2. Only one reference is a hit, so 7 of 8 fault.",
+  "test": true
+ },
+ {
+  "id": "p2u05-078",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "TLB hit ratio is 80%, TLB access 20 ns and memory access 100 ns, with a single-level page table. Effective access time is",
+  "options": [
+   "120 ns",
+   "160 ns",
+   "220 ns",
+   "140 ns"
+  ],
+  "answer": "D",
+  "why": "0.8×120 + 0.2×220 = 96+44 = 140. The value 120 is the time for a hit.",
+  "test": true
+ },
+ {
+  "id": "p2u05-079",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "A logical address space has 64 pages of 1 KB and physical memory has 32 frames. The logical and physical addresses have",
+  "options": [
+   "16 and 5 bits",
+   "16 and 15 bits",
+   "15 and 16 bits",
+   "6 and 5 bits"
+  ],
+  "answer": "B",
+  "why": "2⁶×2¹⁰ = 2¹⁶ and 2⁵×2¹⁰ = 2¹⁵. The values 6 and 5 omit the offset.",
+  "test": true
+ },
+ {
+  "id": "p2u05-082",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Thrashing is best reduced by",
+  "options": [
+   "Increasing the degree of multiprogramming",
+   "Decreasing the degree of multiprogramming",
+   "Using a faster printer",
+   "Disabling the TLB"
+  ],
+  "answer": "B",
+  "why": "Fewer processes leave enough frames for each locality. More processes make it worse.",
+  "test": true
+ },
+ {
+  "id": "p2u05-086",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Which statements are correct?<br>\nI. Paging suffers from external fragmentation.<br>\nII. Segmentation supports the user's logical view.<br>\nIII. An inverted page table has one entry per physical frame.",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "I, II and III",
+   "II and III only"
+  ],
+  "answer": "D",
+  "why": "Paging has internal, not external, fragmentation, so I is false.",
+  "test": true
+ },
+ {
+  "id": "p2u05-090",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Arrange the steps in handling a page fault.<br>\nA. Read the page from disk, B. Trap to the OS, C. Restart the instruction, D. Update the page table, E. Find a free frame",
+  "options": [
+   "B, A, E, D, C",
+   "B, E, A, D, C",
+   "B, E, D, A, C",
+   "E, B, A, D, C"
+  ],
+  "answer": "B",
+  "why": "A frame must be available before the read, and the table becomes valid only after the page arrives.",
+  "test": true
+ },
+ {
+  "id": "p2u05-097",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "A 4 KB page size and 32-bit virtual address give a page number of",
+  "options": [
+   "20 bits",
+   "12 bits",
+   "32 bits",
+   "22 bits"
+  ],
+  "answer": "A",
+  "why": "Offset 12 bits, remaining 20.",
+  "test": true
+ },
+ {
+  "id": "p2u05-099",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Memory access takes 200 ns, and servicing a page fault takes 8 ms. If the fault rate is 0.001, the effective access time is about",
+  "options": [
+   "0.82 µs",
+   "8.2 µs",
+   "8 ms",
+   "200 ns"
+  ],
+  "answer": "B",
+  "why": "0.999×200 + 0.001×8,000,000 = 199.8 + 8000 ≈ 8200 ns.",
+  "test": true
+ },
+ {
+  "id": "p2u05-108",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "A process has pages referenced 1, 2, 1, 3, 2, 4 with 3 frames under LRU. How many page faults occur?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": "B",
+  "why": "1, 2, 3 and 4 fault once each; the second references to 1 and 2 are hits.",
+  "test": true
+ },
+ {
+  "id": "p2u05-109",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Internal fragmentation occurs in",
+  "options": [
+   "Variable partitioning with exact sizes",
+   "Linked lists of variable-size holes",
+   "Pure segmentation",
+   "Fixed-size paging"
+  ],
+  "answer": "D",
+  "why": "The last page of a process may be only partly used.",
+  "test": true
+ },
+ {
+  "id": "p2u05-118",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "References 1, 2, 3, 1, 4, 2, 5, 1, 2 with 3 empty frames and LRU. How many page faults?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "answer": "D",
+  "why": "1, 2, 3 fault. 1 hits. 4 replaces 2. 2 replaces 3. 5 replaces 1. 1 replaces 4. 2 hits. That makes 7 faults and 2 hits.",
+  "test": true
+ },
+ {
+  "id": "p2u05-122",
+  "topic": "paper-2/unit-05/07-memory-management",
+  "q": "Put the steps of handling a page fault in order.\n\n- **A.** The hardware traps to the operating system\n- **B.** The page table is corrected\n- **C.** The page is read from the disk\n- **D.** The instruction is started again\n- **E.** The system finds a free frame",
+  "options": [
+   "A, E, C, B, D",
+   "E, D, A, B, C",
+   "A, C, D, B, E",
+   "A, E, C, D, B"
+  ],
+  "answer": "A",
+  "why": "If no frame is free, a page is removed first, and written back if it was changed.",
+  "test": true
+ },
+ {
+  "id": "p2u05-043",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "FCFS",
+  "q": "The head is at track 40. Requests in order: 60, 20, 90. How far does the head move with FCFS?",
+  "options": [
+   "110",
+   "120",
+   "130",
+   "90"
+  ],
+  "answer": "C",
+  "why": "20 + 40 + 70 = 130."
+ },
+ {
+  "id": "p2u05-044",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "SSTF",
+  "q": "The head is at 40. Requests: 60, 25, 90, 10. How far does the head move with SSTF?",
+  "options": [
+   "80",
+   "130",
+   "145",
+   "110"
+  ],
+  "answer": "D",
+  "why": "Nearest first: 25 (15), 10 (15), then 60 (50), 90 (30). Total 110."
+ },
+ {
+  "id": "p2u05-045",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "Rotation",
+  "q": "A disk turns 6000 times a minute. What is the average rotational delay?",
+  "options": [
+   "2.5 ms",
+   "10 ms",
+   "5 ms",
+   "6 ms"
+  ],
+  "answer": "C",
+  "why": "100 turns a second: 10 ms for one turn. On average, half a turn: 5 ms."
+ },
+ {
+  "id": "p2u05-046",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "RAID 5 space",
+  "q": "Five disks of 2 TB form RAID 5. How much data can be stored?",
+  "options": [
+   "6 TB",
+   "10 TB",
+   "5 TB",
+   "8 TB"
+  ],
+  "answer": "D",
+  "why": "One disk's worth of space goes to parity: 4 × 2 = 8 TB."
+ },
+ {
+  "id": "p2u05-047",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "Bitmap",
+  "q": "A disk of 64 GB has blocks of 4 KB. How large is the free-space bitmap?",
+  "options": [
+   "2 MB",
+   "4 MB",
+   "512 KB",
+   "16 MB"
+  ],
+  "answer": "A",
+  "why": "2³⁶/2¹² = 2²⁴ blocks, one bit each. 2²⁴/8 = 2²¹ bytes = 2 MB."
+ },
+ {
+  "id": "p2u05-048",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "File allocation",
+  "q": "Match each method with its main property.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Contiguous | **I** | Very quick, but external gaps appear |\n| **B** | Linked | **II** | No external gaps, but slow jumps |\n| **C** | Indexed | **III** | Linked list kept in one table |\n| **D** | FAT | **IV** | Quick jumps, but needs an index block |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "answer": "B",
+  "why": "FAT makes the jumps of the linked method faster, because the links are together."
+ },
+ {
+  "id": "p2u05-049",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "Disk scheduling",
+  "q": "Which statements are true?\n\n- **A.** SSTF can make a far request wait very long\n- **B.** C-SCAN serves requests in one direction only\n- **C.** LOOK always goes to the last track of the disk\n- **D.** FCFS never starves a request",
+  "options": [
+   "A, C and D only",
+   "A, B and D only",
+   "A, B and C only",
+   "A and B only"
+  ],
+  "answer": "B",
+  "why": "LOOK turns round at the last **request**. SCAN goes to the end of the disk."
+ },
+ {
+  "id": "p2u05-050",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "Tape",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A tape is a poor place for data that must be reached in random order.\n- **Reason R:** Tapes are a cheap way to keep large backups.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The real reason for A is that a tape has to be wound past all the data in between."
+ },
+ {
+  "id": "p2u05-051",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "File sharing",
+  "q": "In session semantics, the writes made to an open file become visible to other users",
+  "options": [
+   "Only after the system restarts",
+   "Immediately",
+   "Never, because shared files cannot be changed",
+   "In sessions opened after the file is closed"
+  ],
+  "answer": "D",
+  "why": "Under UNIX semantics, in contrast, writes are visible at once.\n\n"
+ },
+ {
+  "id": "p2u05-052",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "label": "Buffer and spool",
+  "q": "Read the two statements. **I.** A buffer can be an area of RAM that holds data between a fast part and a slow part. **II.** Spooling lets several programs print to the same printer page by page at the same moment.",
+  "options": [
+   "Both are true",
+   "Only I is true",
+   "Only II is true",
+   "Both are false"
+  ],
+  "answer": "B",
+  "why": "The spool keeps whole jobs in a queue. The printer still prints one job at a time."
+ },
+ {
+  "id": "p2u05-080",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "Match the disk algorithm with its behaviour.<br>\nI. SSTF, II. SCAN, III. C-SCAN, IV. LOOK<br>\na. Goes to the end, then returns to the start and services in one direction only<br>\nb. Reverses at the last request<br>\nc. Serves the nearest request<br>\nd. Goes to the end and reverses, serving both ways",
+  "options": [
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-d, III-b, IV-a",
+   "I-c, II-d, III-a, IV-b",
+   "I-c, II-a, III-d, IV-b"
+  ],
+  "answer": "C",
+  "why": "LOOK differs from SCAN because it does not travel to the physical end.",
+  "test": true
+ },
+ {
+  "id": "p2u05-081",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "Head at cylinder 50; requests 82, 170, 43, 140, 24, 16, 190. The total head movement with SSTF is",
+  "options": [
+   "314",
+   "642",
+   "208",
+   "332"
+  ],
+  "answer": "C",
+  "why": "50→43→24→16 = 34, then 16→190 = 174, total 208. (82 is 32 away from 50 while 43 is only 7.)",
+  "test": true
+ },
+ {
+  "id": "p2u05-083",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "An inode in UNIX does NOT contain",
+  "options": [
+   "Pointers to data blocks",
+   "The file size",
+   "The file name",
+   "Permissions"
+  ],
+  "answer": "C",
+  "why": "Names are kept in directory entries, which allows several hard links to one inode.",
+  "test": true
+ },
+ {
+  "id": "p2u05-084",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "Which RAID level can survive the failure of any two disks?",
+  "options": [
+   "RAID 6",
+   "RAID 4",
+   "RAID 0",
+   "RAID 5"
+  ],
+  "answer": "A",
+  "why": "RAID 6 has two independent parities. Levels 4 and 5 survive one failure and level 0 none.",
+  "test": true
+ },
+ {
+  "id": "p2u05-100",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "The disk algorithm that serves requests in one direction, then jumps back to the first request without going to the disk edge is",
+  "options": [
+   "SSTF",
+   "C-LOOK",
+   "SCAN",
+   "FCFS"
+  ],
+  "answer": "B",
+  "why": "SCAN reverses and goes to the end; C-SCAN also goes to the end.",
+  "test": true
+ },
+ {
+  "id": "p2u05-110",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "RAID 1 with 8 disks of 1 TB, arranged as mirrored pairs, has a usable capacity of",
+  "options": [
+   "4 TB",
+   "6 TB",
+   "8 TB",
+   "7 TB"
+  ],
+  "answer": "A",
+  "why": "Each block is stored twice. RAID 5 would give 7 TB.",
+  "test": true
+ },
+ {
+  "id": "p2u05-111",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "A hard link in UNIX",
+  "options": [
+   "Stores the path of the original file",
+   "Refers to the same inode as the original name",
+   "Breaks when the original name is deleted",
+   "Can normally link across file systems"
+  ],
+  "answer": "B",
+  "why": "The other three describe a symbolic link.",
+  "test": true
+ },
+ {
+  "id": "p2u05-120",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "A disk has tracks 0 to 149. The head is at 70 and moves towards 0. Requests: 20, 90, 60, 120. How far does the head move with SCAN?",
+  "options": [
+   "219",
+   "150",
+   "190",
+   "170"
+  ],
+  "answer": "C",
+  "why": "SCAN goes to the end of the disk: 70 → 0 is 70. Then 0 → 120 is 120. LOOK would turn at 20 and need only 150.",
+  "test": true
+ },
+ {
+  "id": "p2u05-123",
+  "topic": "paper-2/unit-05/08-storage-and-files",
+  "q": "**Statement I.** A buffer is not a part of RAM or of the disk that holds input and output on its way.\n\n**Statement II.** Putting items in a buffer, so that the right device can take them when needed, is called spooling.",
+  "options": [
+   "Both are true, and II explains I",
+   "Both are true, but II does not explain I",
+   "I is true and II is false",
+   "I is false and II is true"
+  ],
+  "answer": "D",
+  "why": "A buffer **is** such an area, so I is false. II is accepted as the meaning of spooling. See [the difference](/content/paper-2/unit-05/08-storage-and-files.md#buffer-and-spooling-the-difference)."
+ },
+ {
+  "id": "p2u05-053",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "Access list",
+  "q": "In an access matrix the rows are users and the columns are files. Storing it by **rows** gives",
+  "options": [
+   "capability lists",
+   "log files",
+   "access control lists",
+   "page tables"
+  ],
+  "answer": "A",
+  "why": "By columns, each file has its access control list."
+ },
+ {
+  "id": "p2u05-054",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "Threats",
+  "q": "Match each threat with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Trapdoor | **I** | A hidden entrance left by the programmer |\n| **B** | Buffer overflow | **II** | Writing beyond the end of an array |\n| **C** | Denial of service | **III** | Asking for a password under a false name |\n| **D** | Phishing | **IV** | Flooding a server with requests |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "D",
+  "why": "A buffer overflow can overwrite the return address."
+ },
+ {
+  "id": "p2u05-055",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "Passwords",
+  "q": "Which are good ideas?\n\n- **A.** Store only a hash with a random salt\n- **B.** Use a second factor, such as a code on the phone\n- **C.** Send forgotten passwords by e-mail as plain text\n- **D.** Slow down after several wrong tries",
+  "options": [
+   "B and D only",
+   "A only",
+   "A, B and D only",
+   "A, C and D only"
+  ],
+  "answer": "C",
+  "why": "The salt makes ready-made tables of hashes useless."
+ },
+ {
+  "id": "p2u05-056",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "Virtual machines",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Type 1 hypervisor | **I** | The operating system inside |\n| **B** | Type 2 hypervisor | **II** | Runs directly on the hardware |\n| **C** | Guest | **III** | Runs as a program on an operating system |\n| **D** | Paravirtualisation | **IV** | The guest knows that it is virtual |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "D",
+  "why": "Containers share the kernel of the host and are lighter."
+ },
+ {
+  "id": "p2u05-057",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "Access rights",
+  "q": "Revoking a right is generally harder with capability lists than with access lists because",
+  "options": [
+   "Capabilities cannot be protected",
+   "Access lists are kept with each user",
+   "Capabilities have no object names",
+   "Capabilities for one object are spread over many domains"
+  ],
+  "answer": "D",
+  "why": "An access list sits with the object, so one search finds the entry. Capabilities must be traced in each domain.\n\n"
+ },
+ {
+  "id": "p2u05-058",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "label": "User authentication",
+  "q": "The main purpose of adding a random salt to each password before hashing is to",
+  "options": [
+   "Remove the need to protect the password file",
+   "Make the hash shorter",
+   "Make equal passwords give different hashes and defeat precomputed tables",
+   "Allow the system to recover a forgotten password"
+  ],
+  "answer": "C",
+  "why": "An attacker must attack each password separately. The salt is not secret and hashes still cannot be reversed.\n\n"
+ },
+ {
+  "id": "p2u05-087",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "q": "A Type 1 hypervisor",
+  "options": [
+   "Shares the kernel among containers",
+   "Is a file system",
+   "Runs as an application on a host OS",
+   "Runs directly on the hardware"
+  ],
+  "answer": "D",
+  "why": "A Type 2 hypervisor runs on a host OS, and sharing a kernel describes containers.",
+  "test": true
+ },
+ {
+  "id": "p2u05-091",
+  "topic": "paper-2/unit-05/09-security-and-virtual-machines",
+  "q": "An access matrix stored column by column with each object is called",
+  "options": [
+   "An access control list",
+   "A page table",
+   "A working set",
+   "A capability list"
+  ],
+  "answer": "A",
+  "why": "A capability list stores rows, one for each subject.",
+  "test": true
+ },
+ {
+  "id": "p2u05-059",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "label": "chmod",
+  "q": "What does chmod 640 file allow?",
+  "options": [
+   "Owner reads, group writes, others run",
+   "Owner reads and writes, group reads, others nothing",
+   "Everyone reads and writes",
+   "Owner does all, group nothing"
+  ],
+  "answer": "B",
+  "why": "6 = rw, 4 = r, 0 = nothing."
+ },
+ {
+  "id": "p2u05-060",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "label": "Commands",
+  "q": "Match each UNIX command with its use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | ls | **I** | Find lines with a pattern |\n| **B** | grep | **II** | Show processes |\n| **C** | ps | **III** | Change permissions |\n| **D** | chmod | **IV** | List files |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "A",
+  "why": "cat shows a file and cp copies one."
+ },
+ {
+  "id": "p2u05-061",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "label": "Pipe",
+  "q": "What does the command line ls ∣ wc -l give?",
+  "options": [
+   "The longest file name",
+   "The size of the folder in bytes",
+   "The number of entries in the folder",
+   "The number of words in all files"
+  ],
+  "answer": "C",
+  "why": "ls writes one name on each line, and wc -l counts lines."
+ },
+ {
+  "id": "p2u05-062",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "label": "Linux",
+  "q": "Which are true?\n\n- **A.** The kernel can load modules while running\n- **B.** Devices appear as files in /dev\n- **C.** fork() starts a new program file by itself\n- **D.** An inode does not hold the file name",
+  "options": [
+   "A, B and D only",
+   "All of them",
+   "A and B only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "fork copies the process. exec loads a new program."
+ },
+ {
+  "id": "p2u05-089",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "q": "Permissions rw-r--r-- correspond to the octal mode",
+  "options": [
+   "644",
+   "755",
+   "466",
+   "622"
+  ],
+  "answer": "A",
+  "why": "rw- = 6, r-- = 4, r-- = 4. The value 755 is rwxr-xr-x.",
+  "test": true
+ },
+ {
+  "id": "p2u05-101",
+  "topic": "paper-2/unit-05/10-linux-and-windows",
+  "q": "In Linux, chmod 750 file gives",
+  "options": [
+   "Write permission to the group",
+   "Read only to the owner",
+   "All rights to everybody",
+   "All rights to the owner, read and execute to the group, none to others"
+  ],
+  "answer": "D",
+  "why": "7 = rwx, 5 = r-x, 0 = ---.",
+  "test": true
+ },
+ {
+  "id": "p2u05-063",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "label": "Distributed words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Location transparency | **I** | The user does not see where a file lies |\n| **B** | Scalability | **II** | Several copies of the data |\n| **C** | Fault tolerance | **III** | It goes on after a failure |\n| **D** | Replication | **IV** | The system can grow |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "B",
+  "why": "Copies help against failures, but they must be kept equal."
+ },
+ {
+  "id": "p2u05-064",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "label": "Lamport clock",
+  "q": "A process has the clock value 7 and receives a message with the time stamp 12. What is its new value?",
+  "options": [
+   "8",
+   "12",
+   "13",
+   "20"
+  ],
+  "answer": "C",
+  "why": "max(7, 12) + 1 = 13."
+ },
+ {
+  "id": "p2u05-065",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "label": "Mutual exclusion",
+  "q": "How many messages does Ricart-Agrawala need for one entry with 8 processes?",
+  "options": [
+   "21",
+   "16",
+   "7",
+   "14"
+  ],
+  "answer": "D",
+  "why": "2 × (8 − 1) = 14: 7 requests and 7 replies."
+ },
+ {
+  "id": "p2u05-066",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "label": "Stateless servers",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A stateless file server recovers easily after a crash.\n- **Reason R:** It keeps no facts about its clients between two requests.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Each request brings everything that is needed. NFS worked in this way for a long time."
+ },
+ {
+  "id": "p2u05-067",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "label": "Distributed file systems",
+  "q": "A file keeps the same name when it is moved to another server. This property is",
+  "options": [
+   "Statelessness",
+   "Location independence",
+   "Location transparency only",
+   "Session semantics"
+  ],
+  "answer": "B",
+  "why": "Transparency means that the name does not *show* where the file is. Independence is stronger: the name does not *change* when the file moves.\n\n"
+ },
+ {
+  "id": "p2u05-088",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "q": "The Ricart-Agrawala algorithm with N processes needs how many messages for each critical section entry?",
+  "options": [
+   "2(N - 1)",
+   "3(N - 1)",
+   "N",
+   "3"
+  ],
+  "answer": "A",
+  "why": "N-1 requests and N-1 replies. Lamport's algorithm needs 3(N-1) and the centralised one 3.",
+  "test": true
+ },
+ {
+  "id": "p2u05-102",
+  "topic": "paper-2/unit-05/11-distributed-systems",
+  "q": "If event a happened before event b, Lamport clocks guarantee",
+  "options": [
+   "C(a) = C(b)",
+   "C(a) > C(b)",
+   "Nothing",
+   "C(a) < C(b)"
+  ],
+  "answer": "D",
+  "why": "The converse, however, is not guaranteed.",
+  "test": true
+ }
+]

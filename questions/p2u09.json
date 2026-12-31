@@ -1,0 +1,1603 @@
+[
+ {
+  "id": "p2u09-001",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "label": "Nyquist",
+  "q": "A noiseless channel has 5 kHz bandwidth and uses 16 levels. What is its largest bit rate?",
+  "options": [
+   "20 kbps",
+   "160 kbps",
+   "40 kbps",
+   "80 kbps"
+  ],
+  "answer": "C",
+  "why": "2 × 5000 × log₂ 16 = 10,000 × 4."
+ },
+ {
+  "id": "p2u09-002",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "label": "Changing the signal",
+  "q": "Match each word with its change.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Line coding | **I** | Analogue data to analogue signal |\n| **B** | PCM | **II** | Digital data to digital signal |\n| **C** | FSK | **III** | Analogue data to digital signal |\n| **D** | AM | **IV** | Digital data to analogue signal |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": "A",
+  "why": "A modem changes between digital and analogue."
+ },
+ {
+  "id": "p2u09-003",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "label": "Decibel",
+  "q": "A signal goes from 10 mW to 0.1 mW. What is the loss?",
+  "options": [
+   "2 dB",
+   "20 dB",
+   "10 dB",
+   "100 dB"
+  ],
+  "answer": "B",
+  "why": "10 × log₁₀(100) = 20."
+ },
+ {
+  "id": "p2u09-004",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "label": "Transfer",
+  "q": "How long does it take to **send out** a file of 2 MB (16 million bits) at 8 Mbps?",
+  "options": [
+   "16 s",
+   "0.25 s",
+   "4 s",
+   "2 s"
+  ],
+  "answer": "D",
+  "why": "16/8 = 2. The travel time of the signal would be added."
+ },
+ {
+  "id": "p2u09-059",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "q": "A noiseless channel of bandwidth 4 kHz uses 8 signal levels. The maximum bit rate is",
+  "options": [
+   "12 kbps",
+   "32 kbps",
+   "64 kbps",
+   "24 kbps"
+  ],
+  "answer": "D",
+  "why": "2×4000×3 = 24000. Using 8 instead of log₂8 gives 64 kbps.",
+  "test": true
+ },
+ {
+  "id": "p2u09-084",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "q": "A signal has 4 bits per signal element and baud rate 1000. The bit rate is",
+  "options": [
+   "4000 bps",
+   "16000 bps",
+   "1000 bps",
+   "250 bps"
+  ],
+  "answer": "A",
+  "why": "Bit rate = baud × bits per signal element.",
+  "test": true
+ },
+ {
+  "id": "p2u09-094",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "q": "The bandwidth is 1 MHz and the signal-to-noise ratio is 15 (not in dB). The Shannon capacity is",
+  "options": [
+   "4 Mbps",
+   "16 Mbps",
+   "15 Mbps",
+   "2 Mbps"
+  ],
+  "answer": "A",
+  "why": "10⁶ × log₂16.",
+  "test": true
+ },
+ {
+  "id": "p2u09-104",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "q": "A noisy channel has a bandwidth of 4000 Hz and a signal-to-noise ratio of 255. What is its highest possible bit rate?",
+  "options": [
+   "16,000 bps",
+   "64,000 bps",
+   "32,000 bps",
+   "8,000 bps"
+  ],
+  "answer": "C",
+  "why": "C = B × log₂(1 + SNR) = 4000 × log₂ 256 = 4000 × 8.",
+  "test": true
+ },
+ {
+  "id": "p2u09-105",
+  "topic": "paper-2/unit-09/01-data-communication",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Attenuation | **I** | Packets arrive with uneven gaps |\n| **B** | Distortion | **II** | Its parts arrive with different delays |\n| **C** | Noise | **III** | Unwanted signals are added |\n| **D** | Jitter | **IV** | The signal gets weaker with distance |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "An amplifier cures attenuation, but it makes the noise stronger too.",
+  "test": true
+ },
+ {
+  "id": "p2u09-005",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "label": "Topologies",
+  "q": "Match each topology with its fact.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Star | **I** | One cable for all |\n| **B** | Ring | **II** | Data pass from neighbour to neighbour |\n| **C** | Bus | **III** | Every pair has its own line |\n| **D** | Full mesh | **IV** | If the centre fails, all stop |",
+  "options": [
+   "A-IV, B-II, C-I, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "A",
+  "why": "A tree joins several stars."
+ },
+ {
+  "id": "p2u09-006",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "label": "Mesh",
+  "q": "How many lines does a full mesh of 8 devices need?",
+  "options": [
+   "64",
+   "8",
+   "28",
+   "56"
+  ],
+  "answer": "C",
+  "why": "8 × 7/2 = 28."
+ },
+ {
+  "id": "p2u09-007",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "label": "Virtual LANs",
+  "q": "Which are true?\n\n- **A.** A VLAN groups devices by software\n- **B.** Devices of one VLAN can sit in different rooms\n- **C.** Broadcasts of one VLAN reach all other VLANs\n- **D.** Two VLANs need a router to talk to each other",
+  "options": [
+   "B and D only",
+   "A, B and D only",
+   "B, C and D only",
+   "A, B and C only"
+  ],
+  "answer": "B",
+  "why": "Fewer broadcasts and more safety are the reasons for VLANs."
+ },
+ {
+  "id": "p2u09-008",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "label": "Ethernet address",
+  "q": "How long is a MAC address?",
+  "options": [
+   "32 bits",
+   "64 bits",
+   "128 bits",
+   "48 bits"
+  ],
+  "answer": "D",
+  "why": "IPv4 has 32 bits and IPv6 has 128 bits."
+ },
+ {
+  "id": "p2u09-009",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "label": "Virtual LAN",
+  "q": "A single switch has 24 ports divided into 3 VLANs. How many broadcast domains are there?",
+  "options": [
+   "24",
+   "1",
+   "3",
+   "8"
+  ],
+  "answer": "C",
+  "why": "Each VLAN is a separate broadcast domain. Each port is a separate collision domain.\n\n"
+ },
+ {
+  "id": "p2u09-060",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "q": "Which device separates broadcast domains?",
+  "options": [
+   "Repeater",
+   "Hub",
+   "Router",
+   "Layer-2 switch"
+  ],
+  "answer": "C",
+  "why": "A switch separates only collision domains, and hubs and repeaters separate neither.",
+  "test": true
+ },
+ {
+  "id": "p2u09-077",
+  "topic": "paper-2/unit-09/02-networks-and-topologies",
+  "q": "The number of links in a fully connected mesh of 10 nodes is",
+  "options": [
+   "45",
+   "100",
+   "10",
+   "90"
+  ],
+  "answer": "A",
+  "why": "10×9/2 = 45. The value 90 is the number of ports.",
+  "test": true
+ },
+ {
+  "id": "p2u09-010",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Layer and unit",
+  "q": "Match each layer with the name of its unit.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Transport | **I** | Frame |\n| **B** | Network | **II** | Bit |\n| **C** | Data link | **III** | Segment |\n| **D** | Physical | **IV** | Packet |",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "On the way down each layer packs the unit of the layer above."
+ },
+ {
+  "id": "p2u09-011",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Layer and device",
+  "q": "Match each device with the highest layer it normally uses.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Repeater | **I** | Physical |\n| **B** | Switch | **II** | Data link |\n| **C** | Router | **III** | Application |\n| **D** | Application gateway | **IV** | Network |",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": "C",
+  "why": "A switch reads MAC addresses, a router reads IP addresses."
+ },
+ {
+  "id": "p2u09-012",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Layer and job",
+  "q": "Match.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Session | **I** | Process-to-process delivery |\n| **B** | Presentation | **II** | Dialogue control and sync points |\n| **C** | Transport | **III** | Encryption and data format |\n| **D** | Network | **IV** | Finding a route |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "D",
+  "why": "Session and presentation do not exist as separate layers in TCP/IP."
+ },
+ {
+  "id": "p2u09-013",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "From the user to the cable",
+  "q": "Order the OSI layers from top to bottom.\n\n- **A.** Session\n- **B.** Physical\n- **C.** Application\n- **D.** Network",
+  "options": [
+   "A, D, C, B",
+   "C, A, D, B",
+   "A, C, D, B",
+   "B, A, C, D"
+  ],
+  "answer": "B",
+  "why": "The full list is application, presentation, session, transport, network, data link, physical."
+ },
+ {
+  "id": "p2u09-014",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Overhead",
+  "q": "Each of 4 layers adds a 25-byte header to a 900-byte message. What share of the sent bytes is header?",
+  "options": [
+   "11%",
+   "10%",
+   "9%",
+   "25%"
+  ],
+  "answer": "B",
+  "why": "100 bytes of header, 1000 bytes in all: 10%."
+ },
+ {
+  "id": "p2u09-015",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Which address",
+  "q": "Which address decides which **program** on a computer gets the data?",
+  "options": [
+   "Port number",
+   "IP address",
+   "MAC address",
+   "Subnet mask"
+  ],
+  "answer": "A",
+  "why": "The IP address finds the computer, the port finds the program."
+ },
+ {
+  "id": "p2u09-016",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Switching",
+  "q": "Which statements are true?\n\n- **A.** Circuit switching reserves the path before data is sent\n- **B.** Packets of a datagram network may arrive in a different order\n- **C.** A virtual circuit network chooses a new route for every packet\n- **D.** Packet switching shares the line better when traffic comes in bursts",
+  "options": [
+   "A, B and C only",
+   "All of them",
+   "A, B and D only",
+   "D only"
+  ],
+  "answer": "C",
+  "why": "In a virtual circuit all packets follow the path that was set up at the start."
+ },
+ {
+  "id": "p2u09-017",
+  "topic": "paper-2/unit-09/03-network-models",
+  "label": "Layers",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A new kind of cable can be used without changing web browsers.\n- **Reason R:** Every layer must know the inner details of all the layers below it.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "Each layer uses only the **service** of the layer below. That is the main gain of building networks in layers."
+ },
+ {
+  "id": "p2u09-074",
+  "topic": "paper-2/unit-09/03-network-models",
+  "q": "Arrange OSI layers from bottom to top.<br>\nA. Session, B. Network, C. Data link, D. Transport, E. Presentation",
+  "options": [
+   "C, B, D, E, A",
+   "B, C, D, A, E",
+   "C, D, B, A, E",
+   "C, B, D, A, E"
+  ],
+  "answer": "D",
+  "why": "Data link 2, network 3, transport 4, session 5, presentation 6.",
+  "test": true
+ },
+ {
+  "id": "p2u09-085",
+  "topic": "paper-2/unit-09/03-network-models",
+  "q": "Which layer of the OSI model provides process-to-process delivery?",
+  "options": [
+   "Data link",
+   "Session",
+   "Network",
+   "Transport"
+  ],
+  "answer": "D",
+  "why": "The network layer is host-to-host and data link is hop-to-hop.",
+  "test": true
+ },
+ {
+  "id": "p2u09-018",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "Utilisation",
+  "q": "A frame takes 2 ms to send and the one-way delay is 9 ms. ACK time is ignored. What is the efficiency of stop-and-wait?",
+  "options": [
+   "22%",
+   "20%",
+   "18%",
+   "10%"
+  ],
+  "answer": "D",
+  "why": "One round lasts 2 + 2 × 9 = 20 ms and only 2 ms of it are used: 2/20 = 10%."
+ },
+ {
+  "id": "p2u09-019",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "Selective repeat window",
+  "q": "Sequence numbers have 4 bits. What is the largest sender window in selective repeat?",
+  "options": [
+   "16",
+   "15",
+   "8",
+   "7"
+  ],
+  "answer": "C",
+  "why": "Selective repeat allows half of the numbers: 2⁴/2 = 8. Go-back-N would allow 15."
+ },
+ {
+  "id": "p2u09-020",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "CSMA/CD frame",
+  "q": "The speed is 100 Mbps and the largest one-way delay is 4 µs. What is the smallest frame?",
+  "options": [
+   "1600 bits",
+   "400 bits",
+   "200 bits",
+   "800 bits"
+  ],
+  "answer": "D",
+  "why": "The sender must still be sending when a clash comes back: 2 × 4 µs × 100 Mbps = 800 bits."
+ },
+ {
+  "id": "p2u09-021",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "CRC",
+  "q": "Data 1011, generator 1001. Which word is sent?",
+  "options": [
+   "1011001",
+   "1011010",
+   "1011011",
+   "1011100"
+  ],
+  "answer": "B",
+  "why": "Add 3 zeros: 1011000. Dividing by 1001 with XOR leaves 010, which replaces the zeros."
+ },
+ {
+  "id": "p2u09-022",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "Hamming distance",
+  "q": "A code has smallest distance 7. How many wrong bits can it always correct?",
+  "options": [
+   "3",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": "A",
+  "why": "Correcting t errors needs distance 2t + 1. 2 × 3 + 1 = 7."
+ },
+ {
+  "id": "p2u09-023",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "CSMA/CD",
+  "q": "Put the actions of a station in order when a clash happens.\n\n- **A.** Listen until the cable is free\n- **B.** Start to send\n- **C.** Wait a random time and try again\n- **D.** Notice the clash and send a jam signal",
+  "options": [
+   "A, B, D, C",
+   "A, D, C, B",
+   "B, D, A, C",
+   "B, C, D, A"
+  ],
+  "answer": "A",
+  "why": "The random wait makes a second clash of the same two stations less likely."
+ },
+ {
+  "id": "p2u09-024",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "Multiple access",
+  "q": "Match each method with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Pure ALOHA | **I** | Try to avoid clashes, used in Wi-Fi |\n| **B** | Token passing | **II** | All send together with different codes |\n| **C** | CSMA/CA | **III** | Send at any moment |\n| **D** | CDMA | **IV** | Send only while holding the token |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-IV, C-III, D-II"
+  ],
+  "answer": "B",
+  "why": "Wi-Fi cannot easily notice a clash while sending, so it avoids clashes instead."
+ },
+ {
+  "id": "p2u09-025",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "Bit stuffing",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** In HDLC the sender adds a 0 after five 1s in the data.\n- **Reason R:** HDLC works on the data link layer.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for the added 0 is different: the flag 01111110 must never appear inside the data."
+ },
+ {
+  "id": "p2u09-026",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "label": "CDMA",
+  "q": "Chip codes are A (1, 1, 1, 1), B (1, −1, 1, −1) and C (1, 1, −1, −1). The channel carries (1, 3, −1, 1). A 0 bit is sent as −1. Station B sent",
+  "options": [
+   "1",
+   "Nothing",
+   "0",
+   "It cannot be decided"
+  ],
+  "answer": "C",
+  "why": "Multiply by B's code: 1 − 3 − 1 − 1 = −4, and −4/4 = −1, which is a 0 bit.\n\n"
+ },
+ {
+  "id": "p2u09-063",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "A 2000-bit frame is sent at 1 Mbps over a link with propagation delay 4 ms. The stop-and-wait efficiency is",
+  "options": [
+   "50%",
+   "33.3%",
+   "20%",
+   "25%"
+  ],
+  "answer": "C",
+  "why": "Tt = 2 ms, a = 2, 1/(1+4) = 0.2. Ignoring the return trip gives 33.3%.",
+  "test": true
+ },
+ {
+  "id": "p2u09-064",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "With 4-bit sequence numbers, the maximum sender windows for Go-back-N and selective repeat are",
+  "options": [
+   "15 and 15",
+   "16 and 8",
+   "15 and 8",
+   "8 and 15"
+  ],
+  "answer": "C",
+  "why": "2⁴-1 and 2³. A window of 16 in Go-back-N would confuse old and new frames.",
+  "test": true
+ },
+ {
+  "id": "p2u09-065",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "The maximum throughput of slotted ALOHA is about",
+  "options": [
+   "50%",
+   "18.4%",
+   "100%",
+   "36.8%"
+  ],
+  "answer": "D",
+  "why": "It is 1/e at G = 1. Pure ALOHA reaches 1/(2e) = 18.4%.",
+  "test": true
+ },
+ {
+  "id": "p2u09-067",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "Count-to-infinity is a problem of",
+  "options": [
+   "Distance vector routing",
+   "Link state routing",
+   "Static routing",
+   "Token bucket shaping"
+  ],
+  "answer": "A",
+  "why": "Routers trust neighbours' outdated distances. Link-state routers know the complete topology.",
+  "test": true
+ },
+ {
+  "id": "p2u09-081",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "A bit-stuffed stream (HDLC) for the data 0111111011111 is",
+  "options": [
+   "011111100111110",
+   "0111111011111",
+   "011111010111110",
+   "01111101011111"
+  ],
+  "answer": "C",
+  "why": "A 0 is inserted after each run of five 1s: 011111 0 10 11111 0.",
+  "test": true
+ },
+ {
+  "id": "p2u09-082",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "Which statements are correct?<br>\nI. A leaky bucket gives output at a constant rate.<br>\nII. A token bucket allows bursts.<br>\nIII. TCP flow control protects routers from overload.",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": "B",
+  "why": "Flow control protects the receiver; congestion control protects the network.",
+  "test": true
+ },
+ {
+  "id": "p2u09-087",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "In CSMA/CD, the minimum frame size exists so that a sender",
+  "options": [
+   "Can avoid using a checksum",
+   "Can encrypt data",
+   "Can detect a collision before it finishes sending",
+   "Can find the receiver's IP address"
+  ],
+  "answer": "C",
+  "why": "Transmission must last at least one round-trip propagation time.",
+  "test": true
+ },
+ {
+  "id": "p2u09-088",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "How long does a 1500-byte packet take to transmit on a 10 Mbps link?",
+  "options": [
+   "1.5 ms",
+   "1.2 ms",
+   "12 ms",
+   "0.15 ms"
+  ],
+  "answer": "B",
+  "why": "12000 bits/10⁷ = 1.2 ms. Forgetting to convert to bits gives 0.15.",
+  "test": true
+ },
+ {
+  "id": "p2u09-091",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "The OSPF protocol uses",
+  "options": [
+   "Link state information and Dijkstra's algorithm",
+   "Path vectors between autonomous systems",
+   "Distance vectors with a 15-hop limit",
+   "Flooding of user data"
+  ],
+  "answer": "A",
+  "why": "The 15-hop limit is RIP and the path vector is BGP.",
+  "test": true
+ },
+ {
+  "id": "p2u09-096",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "Selective repeat with a window of 8 needs at least how many sequence number bits?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "3"
+  ],
+  "answer": "A",
+  "why": "The window can be at most half the sequence space: 2ᵏ ≥ 16.",
+  "test": true
+ },
+ {
+  "id": "p2u09-102",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "RTS and CTS frames in Wi-Fi mainly reduce the",
+  "options": [
+   "Broadcast storm in switches",
+   "Hidden terminal problem",
+   "Count-to-infinity problem",
+   "Silly window syndrome"
+  ],
+  "answer": "B",
+  "why": "Neighbours of the receiver hear the CTS and wait.",
+  "test": true
+ },
+ {
+  "id": "p2u09-106",
+  "topic": "paper-2/unit-09/04-functions-of-the-layers",
+  "q": "The data 0111111011111 is sent with HDLC bit stuffing. What goes on the line, without the flags?",
+  "options": [
+   "011111010111110",
+   "011111100111110",
+   "01111101011111",
+   "0111110101111"
+  ],
+  "answer": "A",
+  "why": "After five 1s in a row a 0 is added, both times: 011111**0**1011111**0**.",
+  "test": true
+ },
+ {
+  "id": "p2u09-027",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Subnet mask",
+  "q": "A class B network must be cut into at least 50 subnets, each as large as possible. Which mask fits?",
+  "options": [
+   "255.255.254.0",
+   "255.255.248.0",
+   "255.255.240.0",
+   "255.255.252.0"
+  ],
+  "answer": "D",
+  "why": "50 subnets need 6 bits, because 2⁵ = 32 is too few and 2⁶ = 64 is enough. 16 + 6 = 22 one-bits, and the third byte is 11111100 = 252."
+ },
+ {
+  "id": "p2u09-028",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Hosts in a block",
+  "q": "How many usable host addresses are in 172.20.96.0/21?",
+  "options": [
+   "4094",
+   "2048",
+   "2046",
+   "1022"
+  ],
+  "answer": "C",
+  "why": "32 − 21 = 11 host bits. 2¹¹ = 2048, minus the network and broadcast addresses."
+ },
+ {
+  "id": "p2u09-029",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Longest prefix",
+  "q": "A router has the lines 192.168.0.0/16 → P, 192.168.32.0/19 → Q, 192.168.48.0/20 → R and default → S. Where does a packet for 192.168.50.7 go?",
+  "options": [
+   "Q",
+   "P",
+   "S",
+   "R"
+  ],
+  "answer": "D",
+  "why": "P, Q and R all match. The router takes the longest mask, /20, which covers 192.168.48.0 to 192.168.63.255."
+ },
+ {
+  "id": "p2u09-030",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Protocol and transport",
+  "q": "Match each protocol with its usual transport and port.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | DNS query | **I** | TCP 25 |\n| **B** | HTTPS | **II** | UDP 53 |\n| **C** | SMTP | **III** | UDP 69 |\n| **D** | TFTP | **IV** | TCP 443 |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "answer": "B",
+  "why": "Short questions such as DNS queries go over UDP. Mail and web need a reliable stream, so they use TCP."
+ },
+ {
+  "id": "p2u09-031",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Fields that change",
+  "q": "Which IPv4 header fields can change at an ordinary router (no address translation)?\n\n- **A.** Time to live\n- **B.** Header checksum\n- **C.** Destination address\n- **D.** Fragment offset",
+  "options": [
+   "B and D only",
+   "All of them",
+   "A, B and D only",
+   "A, C and D only"
+  ],
+  "answer": "C",
+  "why": "TTL falls by 1, so the checksum must be worked out again. If the router fragments the packet, the offset changes too. The destination stays the same."
+ },
+ {
+  "id": "p2u09-032",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "UDP",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** UDP is suitable for live voice calls.\n- **Reason R:** A late packet is of no use in a live call, so waiting for a repeat brings no gain.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "UDP never waits for lost data. For live sound a small gap is better than a delay, so R explains A."
+ },
+ {
+  "id": "p2u09-033",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Opening and closing TCP",
+  "q": "Put the first messages of a TCP connection and its use in order.\n\n- **A.** Client sends ACK\n- **B.** Data is sent\n- **C.** Server sends SYN + ACK\n- **D.** Client sends SYN",
+  "options": [
+   "D, C, A, B",
+   "C, D, A, B",
+   "C, A, D, B",
+   "A, D, C, B"
+  ],
+  "answer": "A",
+  "why": "Three messages set up the connection. Only then does normal data flow."
+ },
+ {
+  "id": "p2u09-034",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Fragment offset",
+  "q": "A datagram carries 3000 bytes of data. The next link has an MTU of 1020 bytes and headers are 20 bytes. What is the offset field of the third fragment?",
+  "options": [
+   "250",
+   "2000",
+   "375",
+   "125"
+  ],
+  "answer": "A",
+  "why": "Each fragment can carry 1000 bytes, which divides by 8. The third one starts at byte 2000, and the field counts in units of 8: 2000/8 = 250."
+ },
+ {
+  "id": "p2u09-035",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "SCTP",
+  "q": "SCTP resists SYN-flood style attacks mainly through",
+  "options": [
+   "A four-way handshake with a cookie",
+   "Checksums on every chunk",
+   "Several streams in one association",
+   "A three-way handshake with a longer time-out"
+  ],
+  "answer": "A",
+  "why": "The server keeps no state until the client returns the cookie. Several streams solve a different problem, head-of-line blocking.\n\n"
+ },
+ {
+  "id": "p2u09-036",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Reverse DNS",
+  "q": "Which DNS record maps an IP address to a name?",
+  "options": [
+   "PTR",
+   "CNAME",
+   "A",
+   "MX"
+  ],
+  "answer": "A",
+  "why": "A maps a name to an IPv4 address, MX gives the mail server and CNAME gives an alias.\n\n"
+ },
+ {
+  "id": "p2u09-037",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "label": "Direct and indirect delivery",
+  "q": "Host H sends a packet through router R to host K on another network, without NAT. In the frame leaving H, the destination addresses are",
+  "options": [
+   "MAC of R and IP of R",
+   "MAC of R and IP of K",
+   "MAC of K and IP of R",
+   "MAC of K and IP of K"
+  ],
+  "answer": "B",
+  "why": "In indirect delivery the frame goes to the next hop, while the IP packet stays addressed to the final host.\n\n"
+ },
+ {
+  "id": "p2u09-061",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "The network address of host 172.16.85.200/20 is",
+  "options": [
+   "172.16.80.0",
+   "172.16.85.0",
+   "172.16.64.0",
+   "172.16.0.0"
+  ],
+  "answer": "A",
+  "why": "The third octet block size is 16; 85 lies in 80-95. /24 would give 85.0.",
+  "test": true
+ },
+ {
+  "id": "p2u09-062",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "How many usable host addresses are in a /26 subnet?",
+  "options": [
+   "64",
+   "62",
+   "30",
+   "126"
+  ],
+  "answer": "B",
+  "why": "2⁶-2 = 62; the network and broadcast addresses are excluded.",
+  "test": true
+ },
+ {
+  "id": "p2u09-066",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "Match the protocol with its function.<br>\nI. ARP, II. DHCP, III. ICMP, IV. DNS<br>\na. Error and control messages, b. Name to IP address, c. IP to MAC address, d. Automatic IP configuration",
+  "options": [
+   "I-c, II-d, III-b, IV-a",
+   "I-d, II-c, III-a, IV-b",
+   "I-b, II-d, III-a, IV-c",
+   "I-c, II-d, III-a, IV-b"
+  ],
+  "answer": "D",
+  "why": "ARP finds the hardware address, DHCP leases an IP address, ICMP reports errors and DNS resolves names.",
+  "test": true
+ },
+ {
+  "id": "p2u09-068",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "**Assertion (A):** UDP is often preferred for live voice traffic.<br>\n**Reason (R):** Retransmission of late voice packets is usually less useful than continuing with low delay.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Low delay matters more than recovery, which explains the choice of UDP.",
+  "test": true
+ },
+ {
+  "id": "p2u09-072",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "A 3000-byte IP datagram with a 20-byte header is sent over a link with MTU 1500. The offset field of the second fragment is",
+  "options": [
+   "1480",
+   "185",
+   "1500",
+   "187"
+  ],
+  "answer": "B",
+  "why": "The first fragment carries 1480 data bytes; 1480/8 = 185.",
+  "test": true
+ },
+ {
+  "id": "p2u09-073",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "After a timeout, TCP Reno sets its congestion window to",
+  "options": [
+   "Zero",
+   "1 MSS",
+   "The receiver window",
+   "Half of its old value"
+  ],
+  "answer": "B",
+  "why": "Half is used after three duplicate ACKs. The threshold is halved in both cases.",
+  "test": true
+ },
+ {
+  "id": "p2u09-076",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "Which is a feature of IPv6 but not of IPv4?",
+  "options": [
+   "No checksum in the header",
+   "Unicast addresses",
+   "Use of routers",
+   "A TTL-like field"
+  ],
+  "answer": "A",
+  "why": "IPv6 drops the header checksum. Hop limit plays the role of TTL.",
+  "test": true
+ },
+ {
+  "id": "p2u09-083",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "A slow start begins with a window of 1 MSS and ssthresh 16. How many RTTs are needed for the window to reach 16?",
+  "options": [
+   "4",
+   "5",
+   "15",
+   "16"
+  ],
+  "answer": "A",
+  "why": "1, 2, 4, 8, 16: four doublings.",
+  "test": true
+ },
+ {
+  "id": "p2u09-086",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "The broadcast address of the network 10.4.32.0/22 is",
+  "options": [
+   "10.4.32.255",
+   "10.4.33.255",
+   "10.4.47.255",
+   "10.4.35.255"
+  ],
+  "answer": "D",
+  "why": "A /22 covers four values of the third octet: 32 to 35.",
+  "test": true
+ },
+ {
+  "id": "p2u09-089",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "Which statement about TCP is correct?",
+  "options": [
+   "It has a fixed header of 8 bytes",
+   "The receiver window limits flow, and the congestion window protects the network",
+   "It supports broadcast",
+   "It has no connection setup"
+  ],
+  "answer": "B",
+  "why": "An 8-byte header and lack of setup describe UDP.",
+  "test": true
+ },
+ {
+  "id": "p2u09-095",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "The number of subnets of size /28 in a /24 network is",
+  "options": [
+   "14",
+   "4",
+   "32",
+   "16"
+  ],
+  "answer": "D",
+  "why": "2^(28-24) = 16.",
+  "test": true
+ },
+ {
+  "id": "p2u09-097",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "Which transport feature is found in SCTP but not in TCP?",
+  "options": [
+   "Congestion control",
+   "Connection orientation",
+   "Multi-streaming",
+   "Reliability"
+  ],
+  "answer": "C",
+  "why": "TCP has the other three features.",
+  "test": true
+ },
+ {
+  "id": "p2u09-098",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "A congestion window is 24 MSS when a timeout occurs. The new threshold and window are",
+  "options": [
+   "12 and 12",
+   "24 and 12",
+   "12 and 1",
+   "1 and 12"
+  ],
+  "answer": "C",
+  "why": "The threshold becomes half. 12 and 12 is Reno's reaction to three duplicate ACKs.",
+  "test": true
+ },
+ {
+  "id": "p2u09-099",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "q": "Which DNS record gives the mail server of a domain?",
+  "options": [
+   "NS",
+   "CNAME",
+   "MX",
+   "A"
+  ],
+  "answer": "C",
+  "why": "A gives an IPv4 address, CNAME an alias and NS a name server.",
+  "test": true
+ },
+ {
+  "id": "p2u09-110",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "passage": "**Planning addresses**\n\nAn institute is given the block 198.51.96.0/20. It cuts the block from the start, in this order, and gives each group the smallest subnet that is large enough:\n\n- **Lab:** 900 devices\n- **Office:** 400 devices\n- **Store:** 100 devices",
+  "q": "How many addresses are in the whole block, counting all of them?",
+  "options": [
+   "2048",
+   "1024",
+   "4096",
+   "8192"
+  ],
+  "answer": "C",
+  "why": "32 − 20 = 12 bits are free: 2¹² = 4096.",
+  "test": true
+ },
+ {
+  "id": "p2u09-111",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "passage": "**Planning addresses**\n\nAn institute is given the block 198.51.96.0/20. It cuts the block from the start, in this order, and gives each group the smallest subnet that is large enough:\n\n- **Lab:** 900 devices\n- **Office:** 400 devices\n- **Store:** 100 devices",
+  "q": "Which prefix does the lab get?",
+  "options": [
+   "/21",
+   "/22",
+   "/23",
+   "/24"
+  ],
+  "answer": "B",
+  "why": "2¹⁰ − 2 = 1022 is enough for 900 devices, and 2⁹ − 2 = 510 is not. 32 − 10 = 22.",
+  "test": true
+ },
+ {
+  "id": "p2u09-112",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "passage": "**Planning addresses**\n\nAn institute is given the block 198.51.96.0/20. It cuts the block from the start, in this order, and gives each group the smallest subnet that is large enough:\n\n- **Lab:** 900 devices\n- **Office:** 400 devices\n- **Store:** 100 devices",
+  "q": "What is the network address of the office?",
+  "options": [
+   "198.51.100.0/24",
+   "198.51.99.0/23",
+   "198.51.100.0/23",
+   "198.51.98.0/23"
+  ],
+  "answer": "C",
+  "why": "The lab takes 198.51.96.0 to 198.51.99.255. The next free address is 198.51.100.0. 400 devices need 9 bits: /23.",
+  "test": true
+ },
+ {
+  "id": "p2u09-113",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "passage": "**Planning addresses**\n\nAn institute is given the block 198.51.96.0/20. It cuts the block from the start, in this order, and gives each group the smallest subnet that is large enough:\n\n- **Lab:** 900 devices\n- **Office:** 400 devices\n- **Store:** 100 devices",
+  "q": "What is the broadcast address of the store?",
+  "options": [
+   "198.51.102.255",
+   "198.51.102.127",
+   "198.51.102.128",
+   "198.51.101.127"
+  ],
+  "answer": "B",
+  "why": "The office ends at 198.51.101.255, so the store starts at 198.51.102.0. 100 devices need 7 bits: /25, which holds 128 addresses.",
+  "test": true
+ },
+ {
+  "id": "p2u09-114",
+  "topic": "paper-2/unit-09/05-protocols-and-addressing",
+  "passage": "**Planning addresses**\n\nAn institute is given the block 198.51.96.0/20. It cuts the block from the start, in this order, and gives each group the smallest subnet that is large enough:\n\n- **Lab:** 900 devices\n- **Office:** 400 devices\n- **Store:** 100 devices",
+  "q": "A device has the address 198.51.101.200. Where is it?",
+  "options": [
+   "In the office",
+   "In the store",
+   "In the part that is still free",
+   "In the lab"
+  ],
+  "answer": "A",
+  "why": "198.51.100.0/23 covers 198.51.100.0 to 198.51.101.255.",
+  "test": true
+ },
+ {
+  "id": "p2u09-038",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "RSA keys",
+  "q": "p = 5, q = 11 and e = 3. What is the private exponent d?",
+  "options": [
+   "37",
+   "7",
+   "13",
+   "27"
+  ],
+  "answer": "D",
+  "why": "φ(n) = 4 × 10 = 40. 3 × 27 = 81 = 2 × 40 + 1, so 3 × 27 leaves the remainder 1."
+ },
+ {
+  "id": "p2u09-039",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "RSA coding",
+  "q": "With n = 55 and e = 3, the message 4 is coded as",
+  "options": [
+   "64",
+   "12",
+   "9",
+   "14"
+  ],
+  "answer": "C",
+  "why": "4³ = 64 and 64 mod 55 = 9."
+ },
+ {
+  "id": "p2u09-040",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Number of keys",
+  "q": "12 people want to talk secretly, each pair with its own secret key. How many keys are needed?",
+  "options": [
+   "132",
+   "66",
+   "24",
+   "12"
+  ],
+  "answer": "B",
+  "why": "12 × 11/2 = 66. With public-key methods 12 pairs of keys would be enough."
+ },
+ {
+  "id": "p2u09-041",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Diffie-Hellman",
+  "q": "p = 13, g = 2. Asha's secret is 3 and Bala's secret is 5. What is their common key?",
+  "options": [
+   "2",
+   "6",
+   "8",
+   "12"
+  ],
+  "answer": "C",
+  "why": "Asha sends 2³ mod 13 = 8. Bala works out 8⁵ mod 13 = 8. The other way: 2⁵ mod 13 = 6 and 6³ mod 13 = 8."
+ },
+ {
+  "id": "p2u09-042",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Goals of security",
+  "q": "Match each goal with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Confidentiality | **I** | Only the right people can read it |\n| **B** | Integrity | **II** | The sender cannot deny it later |\n| **C** | Authentication | **III** | Nobody has changed it on the way |\n| **D** | Non-repudiation | **IV** | The sender is really who he says |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "A",
+  "why": "A digital signature gives the last three, but it does not hide the message."
+ },
+ {
+  "id": "p2u09-043",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Harmful programs",
+  "q": "Match each kind with its behaviour.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Virus | **I** | Hides in another file and spreads when it is run |\n| **B** | Worm | **II** | Looks useful but does harm |\n| **C** | Trojan horse | **III** | Spreads by itself through the network |\n| **D** | Ransomware | **IV** | Locks files and asks for money |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-III, C-II, D-IV"
+  ],
+  "answer": "D",
+  "why": "A worm needs no host file and no click."
+ },
+ {
+  "id": "p2u09-044",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Firewall",
+  "q": "By which of these can a packet-filtering firewall decide?\n\n- **A.** Source address\n- **B.** Destination port\n- **C.** Protocol, such as TCP or UDP\n- **D.** The meaning of an e-mail attachment",
+  "options": [
+   "A only",
+   "A, B and C only",
+   "C only",
+   "A, B and D only"
+  ],
+  "answer": "B",
+  "why": "A packet filter looks only at headers. Looking at the content needs an application gateway."
+ },
+ {
+  "id": "p2u09-045",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Two kinds of keys",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Real systems use public-key methods only to agree on a secret key.\n- **Reason R:** Public-key methods are much slower than secret-key methods.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "After the start, a quick secret-key method such as AES codes the data."
+ },
+ {
+  "id": "p2u09-046",
+  "topic": "paper-2/unit-09/06-network-security",
+  "label": "Steganography",
+  "q": "Hiding a message in the least significant bits of an image so that nobody suspects it is",
+  "options": [
+   "Steganography",
+   "A digital signature",
+   "Hashing",
+   "Symmetric encryption"
+  ],
+  "answer": "A",
+  "why": "Steganography hides that a message exists. Encryption hides only its meaning.\n\n"
+ },
+ {
+  "id": "p2u09-069",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "**Assertion (A):** Encrypting a message with the receiver's public key proves who sent it.<br>\n**Reason (R):** The receiver's public key is available to everyone.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Anybody could have used the public key, so it gives secrecy but not sender authentication. R is true.",
+  "test": true
+ },
+ {
+  "id": "p2u09-070",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "In RSA with p = 5, q = 11 and e = 3, the private exponent d is",
+  "options": [
+   "37",
+   "7",
+   "27",
+   "13"
+  ],
+  "answer": "C",
+  "why": "φ = 40 and 3×27 = 81 = 1 mod 40. The value 37 is wrong because 111 mod 40 = 31.",
+  "test": true
+ },
+ {
+  "id": "p2u09-071",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "To make a digital signature, the hash of a message is encrypted with",
+  "options": [
+   "The sender's private key",
+   "The sender's public key",
+   "The receiver's private key",
+   "The receiver's public key"
+  ],
+  "answer": "A",
+  "why": "Only the sender has this key, and anyone can verify with the sender's public key.",
+  "test": true
+ },
+ {
+  "id": "p2u09-075",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "The size of the block in AES is",
+  "options": [
+   "64 bits",
+   "56 bits",
+   "256 bits",
+   "128 bits"
+  ],
+  "answer": "D",
+  "why": "The key may be 128, 192 or 256, but the block is always 128. DES has a 64-bit block.",
+  "test": true
+ },
+ {
+  "id": "p2u09-090",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "Three users share secret symmetric keys pairwise, then a fourth user joins. How many new keys are needed?",
+  "options": [
+   "4",
+   "1",
+   "6",
+   "3"
+  ],
+  "answer": "D",
+  "why": "From 3 keys to 6 keys: one for each existing user.",
+  "test": true
+ },
+ {
+  "id": "p2u09-100",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "Alice wants to send a secret to Bob using public-key cryptography. She encrypts with",
+  "options": [
+   "Alice's private key",
+   "Alice's public key",
+   "Bob's public key",
+   "Bob's private key"
+  ],
+  "answer": "C",
+  "why": "Only Bob holds the matching private key.",
+  "test": true
+ },
+ {
+  "id": "p2u09-101",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "An attacker records a valid message and sends it again later. This is",
+  "options": [
+   "A brute-force attack",
+   "A replay attack",
+   "Steganography",
+   "Traffic analysis"
+  ],
+  "answer": "B",
+  "why": "Nonces or timestamps are used against it.",
+  "test": true
+ },
+ {
+  "id": "p2u09-107",
+  "topic": "paper-2/unit-09/06-network-security",
+  "q": "Which statements are true?\n\n- **A.** A digital signature is made with the sender's private key\n- **B.** A hash value can be turned back into the message with the right key\n- **C.** Diffie-Hellman alone can be attacked by a man in the middle\n- **D.** A VPN protects data on its way through a public network",
+  "options": [
+   "D only",
+   "C only",
+   "A only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "A hash has no key and no way back. Diffie-Hellman needs signatures or certificates to prove who is at the other end.",
+  "test": true
+ },
+ {
+  "id": "p2u09-047",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "Frequency reuse",
+  "q": "A system has 490 channels and groups of 7 cells. How many channels has one cell?",
+  "options": [
+   "7",
+   "70",
+   "35",
+   "490"
+  ],
+  "answer": "B",
+  "why": "490/7 = 70. The next group uses the same channels again."
+ },
+ {
+  "id": "p2u09-048",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "Mobile IP",
+  "q": "Put the phases of mobile IP in order.\n\n- **A.** The home agent sends packets through a tunnel\n- **B.** The mobile finds an agent\n- **C.** It registers its new address",
+  "options": [
+   "B, C, A",
+   "A, B, C",
+   "A, C, B",
+   "C, B, A"
+  ],
+  "answer": "A",
+  "why": "The care-of address tells where the mobile is now."
+ },
+ {
+  "id": "p2u09-049",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "Handoff",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Hard handoff | **I** | Using the network of another company |\n| **B** | Soft handoff | **II** | New link first, then break |\n| **C** | Roaming | **III** | Break first, then make the new link |\n| **D** | Cell | **IV** | Area of one base station |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "C",
+  "why": "Soft handoff is typical of CDMA."
+ },
+ {
+  "id": "p2u09-050",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "Satellites",
+  "q": "Which are true?\n\n- **A.** A geostationary satellite seems to stand still\n- **B.** A low orbit gives a shorter delay\n- **C.** One low satellite covers a country all day long\n- **D.** GPS uses satellites in a medium orbit",
+  "options": [
+   "A and D only",
+   "B and D only",
+   "A and B only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Low satellites move quickly over the sky, so many are needed."
+ },
+ {
+  "id": "p2u09-051",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "Cellular topology",
+  "q": "A cellular system has 480 channels and uses a cluster with i = 2 and j = 2. The number of channels per cell is",
+  "options": [
+   "40",
+   "120",
+   "80",
+   "60"
+  ],
+  "answer": "A",
+  "why": "N = i² + ij + j² = 4 + 4 + 4 = 12, and 480/12 = 40.\n\n"
+ },
+ {
+  "id": "p2u09-052",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "label": "GPRS",
+  "q": "Which nodes does GPRS add to a GSM network for packet data?",
+  "options": [
+   "HLR and VLR",
+   "SGSN and GGSN",
+   "BTS and BSC",
+   "MSC and SMSC"
+  ],
+  "answer": "B",
+  "why": "SGSN serves the mobile stations of an area and GGSN connects to outside packet networks. The others are already part of a GSM network.\n\n"
+ },
+ {
+  "id": "p2u09-080",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "q": "The GSM database that permanently stores subscriber details is the",
+  "options": [
+   "VLR",
+   "HLR",
+   "BTS",
+   "EIR"
+  ],
+  "answer": "B",
+  "why": "VLR is temporary for visitors, BTS is the radio station and EIR stores equipment identity.",
+  "test": true
+ },
+ {
+  "id": "p2u09-092",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "q": "In mobile IP, the address that identifies the current location of a mobile node is",
+  "options": [
+   "The care-of address",
+   "The home address",
+   "The loopback address",
+   "The MAC address"
+  ],
+  "answer": "A",
+  "why": "The home address stays constant.",
+  "test": true
+ },
+ {
+  "id": "p2u09-108",
+  "topic": "paper-2/unit-09/07-mobile-technology",
+  "q": "Match each part with its job.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | HLR | **I** | Switches the calls |\n| **B** | VLR | **II** | Keeps data of visitors in this area for a while |\n| **C** | MSC | **III** | Radio station of one cell |\n| **D** | BTS | **IV** | Keeps the permanent data of each subscriber |",
+  "options": [
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "A call to a mobile first asks the HLR where the subscriber is now.",
+  "test": true
+ },
+ {
+  "id": "p2u09-053",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Kinds of clouds",
+  "q": "Match each kind with its users.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Public | **I** | One organisation |\n| **B** | Private | **II** | Several organisations with the same needs |\n| **C** | Community | **III** | Everyone who pays |\n| **D** | Hybrid | **IV** | Mix of private and public |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "D",
+  "why": "A bank may keep customer data in a private part."
+ },
+ {
+  "id": "p2u09-054",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Who does what?",
+  "q": "Match each service with what the **customer** looks after.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | IaaS | **I** | Own programs and data |\n| **B** | PaaS | **II** | Operating system, programs and data |\n| **C** | SaaS | **III** | Everything, including the hardware |\n| **D** | Own data centre | **IV** | Only settings and own data |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "C",
+  "why": "The customer has less work, but also less control, further up."
+ },
+ {
+  "id": "p2u09-055",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Internet of Things",
+  "q": "Which fit the Internet of Things?\n\n- **A.** Sensors that send small messages\n- **B.** MQTT with a broker\n- **C.** Devices that always have strong processors\n- **D.** Edge computing near the device",
+  "options": [
+   "A, B and D only",
+   "A and D only",
+   "A only",
+   "B only"
+  ],
+  "answer": "A",
+  "why": "Many devices are weak and run on a battery."
+ },
+ {
+  "id": "p2u09-056",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Elasticity",
+  "q": "A shop needs 10 servers on most days and 80 on a festival day. Which cloud property helps most?",
+  "options": [
+   "A fixed contract for 80 servers",
+   "Quick elasticity",
+   "Measured service only",
+   "Vendor lock-in"
+  ],
+  "answer": "B",
+  "why": "Resources grow and shrink with the need, and only the used time is paid."
+ },
+ {
+  "id": "p2u09-057",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Service level agreement",
+  "q": "An SLA promises 99.95% uptime. The downtime allowed in a 30-day month is",
+  "options": [
+   "21.6 minutes",
+   "4.32 minutes",
+   "216 minutes",
+   "43.2 minutes"
+  ],
+  "answer": "A",
+  "why": "30 days = 43,200 minutes, and 0.05% of this is 21.6 minutes.\n\n"
+ },
+ {
+  "id": "p2u09-058",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "label": "Cloud scaling",
+  "q": "A web service adds more virtual servers of the same size when load rises. This is",
+  "options": [
+   "Server consolidation",
+   "Vertical scaling",
+   "Horizontal scaling",
+   "Live migration"
+  ],
+  "answer": "C",
+  "why": "Vertical scaling would give one server more CPU or memory.\n\n"
+ },
+ {
+  "id": "p2u09-078",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "q": "A developer uploads an application and does not manage the operating system or servers. This cloud service is",
+  "options": [
+   "PaaS",
+   "On-premises",
+   "IaaS",
+   "SaaS"
+  ],
+  "answer": "A",
+  "why": "In IaaS the user manages the OS. In SaaS the user does not deploy an application.",
+  "test": true
+ },
+ {
+  "id": "p2u09-079",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "q": "Which IoT protocol uses a publish-subscribe model through a broker?",
+  "options": [
+   "FTP",
+   "HTTP",
+   "CoAP",
+   "MQTT"
+  ],
+  "answer": "D",
+  "why": "CoAP is mainly request-response over UDP.",
+  "test": true
+ },
+ {
+  "id": "p2u09-093",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "q": "Renting virtual machines and installing your own operating system is",
+  "options": [
+   "SaaS",
+   "IaaS",
+   "FaaS",
+   "PaaS"
+  ],
+  "answer": "B",
+  "why": "PaaS hides the OS, and SaaS provides finished applications.",
+  "test": true
+ },
+ {
+  "id": "p2u09-103",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "q": "Which is a characteristic of cloud computing according to NIST?",
+  "options": [
+   "Measured service",
+   "Fixed capacity",
+   "Manual provisioning only",
+   "Dedicated hardware for every user"
+  ],
+  "answer": "A",
+  "why": "Usage is monitored and may be charged. The others contradict elasticity, pooling and self-service.",
+  "test": true
+ },
+ {
+  "id": "p2u09-109",
+  "topic": "paper-2/unit-09/08-cloud-and-internet-of-things",
+  "q": "Match each service with its example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | SaaS | **I** | Rent a virtual machine |\n| **B** | PaaS | **II** | Webmail in the browser |\n| **C** | IaaS | **III** | Upload your code, the provider runs the servers |\n| **D** | FaaS (serverless) | **IV** | A small function that runs only when it is called |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "C",
+  "why": "From IaaS to SaaS the customer looks after less and less.",
+  "test": true
+ }
+]

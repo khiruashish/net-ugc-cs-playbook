@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NET CS Playbook</title>
+<meta name="description" content="Learn UGC NET Paper 1 and Paper 2 Computer Science from zero: short lesson cards, solved examples, recall cards, practice questions and timed papers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd23f'/%3E%3Crect x='6' y='20' width='20' height='6' rx='1' fill='%231f4ed8'/%3E%3Crect x='8' y='13' width='18' height='6' rx='1' fill='%23c4312b'/%3E%3Crect x='5' y='6' width='19' height='6' rx='1' fill='%2312704f'/%3E%3C/svg%3E">
+<link rel="preload" href="app/fonts/text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app/style.css">
+<script>try { var L = JSON.parse(localStorage.getItem('ugc-cs:look') || '{}'), R = document.documentElement; if (L.theme) R.dataset.theme = L.theme; if (L.size) R.style.setProperty('--size', L.size + 'px'); } catch (e) { }</script>
+</head>
+<body>
+<a class="sr" href="#main" id="skip">Skip to the page</a>
+<header class="bar"><div class="in">
+  <a class="brand" href="#/">NET CS Playbook</a>
+  <nav aria-label="Main"><a href="#/learn">Learn</a><a href="#/practise">Practise</a><a href="#/exam">Exam room</a><a href="#/revise">Revise</a></nav>
+  <button class="tool" id="find">Search</button><button class="tool" id="look">Display</button>
+</div></header>
+<main id="main" tabindex="-1"><div class="slim band"><p>Opening the books…</p></div></main>
+<footer><div class="in"><a href="#/read/guide/how-to-study">How to study here</a> · <a href="#/read/guide/study-plan">Study plan</a> · <a href="#/read/guide/exam-guide">Exam guide</a> · <a href="#/read/guide/syllabus">Syllabus</a><br>Notes and questions are original and are not made by NTA or UGC. Rules and dates change, so check them on <a href="https://ugcnet.nta.nic.in/">ugcnet.nta.nic.in</a>.</div></footer>
+<dialog id="search" aria-label="Search"><form method="dialog" class="row" style="flex-wrap:nowrap"><input id="term" type="search" placeholder="Search a topic, rule or word" aria-label="Search" autocomplete="off"><button class="linkish">Close</button></form><div class="hits" id="hits" aria-live="polite"></div></dialog>
+<dialog id="display" aria-labelledby="dh"><h2 id="dh">Display</h2>
+  <div class="pick" id="themes" role="group" aria-label="Colours"><button class="key plain" data-v="">Day</button><button class="key plain" data-v="paper">Paper</button><button class="key plain" data-v="night">Night</button></div>
+  <h3>Letter size</h3><div class="pick" id="sizes" role="group" aria-label="Letter size"><button class="key plain" data-v="16">Small</button><button class="key plain" data-v="18">Normal</button><button class="key plain" data-v="20">Large</button><button class="key plain" data-v="23">Largest</button></div>
+  <h3>Lessons</h3><div class="pick" id="modes" role="group" aria-label="Lessons"><button class="key plain" data-v="">One card at a time</button><button class="key plain" data-v="all">All on one page</button></div>
+  <form method="dialog"><button class="key">Done</button></form></dialog>
+<noscript>This site needs JavaScript. The same lessons are plain text in the <a href="https://github.com/khiruashish/net-ugc-cs-playbook/tree/main/content">content folder</a>.</noscript>
+<script src="app/vendor/marked.min.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3769 @@
+[
+ {
+  "id": "p2u02-001",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Gates",
+  "q": "Match each gate with its rule.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | AND | **I** | 1 if the two inputs differ |\n| **B** | OR | **II** | 1 if the two inputs are equal |\n| **C** | XOR | **III** | 1 only if all inputs are 1 |\n| **D** | XNOR | **IV** | 0 only if all inputs are 0 |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-IV, C-III, D-II"
+  ],
+  "answer": "B",
+  "why": "NAND and NOR are the opposites of AND and OR."
+ },
+ {
+  "id": "p2u02-002",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "De Morgan",
+  "q": "(A + B′)′ is equal to",
+  "options": [
+   "A′ + B",
+   "A′B",
+   "A′B′",
+   "AB′"
+  ],
+  "answer": "B",
+  "why": "Break the bar, change + into ·, and each letter changes: A′ · B."
+ },
+ {
+  "id": "p2u02-003",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Simplify",
+  "q": "AB + AB′ + A′B simplifies to",
+  "options": [
+   "A",
+   "A′ + B′",
+   "A + B",
+   "AB"
+  ],
+  "answer": "C",
+  "why": "AB + AB′ = A. Then A + A′B = A + B."
+ },
+ {
+  "id": "p2u02-004",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "XOR facts",
+  "q": "Which are true?\n\n- **A.** A ⊕ 0 = A\n- **B.** A ⊕ A = 0\n- **C.** A ⊕ 1 = A′\n- **D.** A ⊕ B = A + B",
+  "options": [
+   "B, C and D only",
+   "A, B and D only",
+   "All of them",
+   "A, B and C only"
+  ],
+  "answer": "D",
+  "why": "When both are 1, XOR gives 0 and OR gives 1."
+ },
+ {
+  "id": "p2u02-005",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Pins",
+  "q": "A 16-pin DIP chip is seen from above with the notch at the top. Where is pin 9?",
+  "options": [
+   "Top left",
+   "Bottom right",
+   "Top right",
+   "Bottom left"
+  ],
+  "answer": "B",
+  "why": "Pins 1 to 8 go down the left side. Pin 9 is opposite pin 8 at the bottom, and the count goes up to 16."
+ },
+ {
+  "id": "p2u02-006",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Microcontroller",
+  "q": "What does a microcontroller have on its chip that a plain microprocessor does not?",
+  "options": [
+   "An ALU",
+   "A program counter",
+   "A control unit",
+   "RAM, ROM and I/O ports"
+  ],
+  "answer": "D",
+  "why": "Both have a CPU. The microcontroller adds memory and ports, so it is a small computer."
+ },
+ {
+  "id": "p2u02-007",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Diode",
+  "q": "Which part lets current pass in one direction only?",
+  "options": [
+   "Diode",
+   "Resistor",
+   "Capacitor",
+   "Crystal"
+  ],
+  "answer": "A",
+  "why": "That is why diodes change AC to DC."
+ },
+ {
+  "id": "p2u02-008",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Match",
+  "q": "Which pair is correct?",
+  "options": [
+   "Oscillator: makes a weak signal larger",
+   "Amplifier: counts pulses",
+   "Oscillator: makes clock pulses",
+   "Counter: changes analog to digital"
+  ],
+  "answer": "C",
+  "why": "An amplifier makes signals larger, a counter counts, and an ADC changes analog to digital."
+ },
+ {
+  "id": "p2u02-009",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "DRAM",
+  "q": "Why must DRAM be refreshed?",
+  "options": [
+   "Its transistors are too slow",
+   "The charge in its capacitors leaks away",
+   "It is made of flip-flops",
+   "It has only 8 pins"
+  ],
+  "answer": "B",
+  "why": "Each bit is a charge on a tiny capacitor. SRAM uses flip-flops and needs no refresh."
+ },
+ {
+  "id": "p2u02-010",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Making a chip",
+  "q": "Put these in order: fabrication, logic design, specification, packaging and testing.",
+  "options": [
+   "Logic design, specification, fabrication, packaging and testing",
+   "Specification, fabrication, logic design, packaging and testing",
+   "Specification, packaging and testing, logic design, fabrication",
+   "Specification, logic design, fabrication, packaging and testing"
+  ],
+  "answer": "D",
+  "why": "First decide what it must do, then design it, make it, and pack and test it."
+ },
+ {
+  "id": "p2u02-011",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Linear IC",
+  "q": "Which of these is a linear integrated circuit?",
+  "options": [
+   "7400 NAND chip",
+   "RAM chip",
+   "8085",
+   "741 op-amp"
+  ],
+  "answer": "D",
+  "why": "Its output is proportional to its input inside its limits. The other three are digital."
+ },
+ {
+  "id": "p2u02-012",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Op-amp gain",
+  "q": "An inverting amplifier has Rf = 50 kΩ and Rin = 10 kΩ. The input is 0.3 V. What is the output?",
+  "options": [
+   "+1.5 V",
+   "−1.5 V",
+   "−6 V",
+   "+1.8 V"
+  ],
+  "answer": "B",
+  "why": "Gain = −50 ÷ 10 = −5, and −5 × 0.3 = −1.5 V."
+ },
+ {
+  "id": "p2u02-013",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Mounting",
+  "q": "Which is an advantage of surface-mount parts over through-hole parts?",
+  "options": [
+   "Easier to solder by hand",
+   "Stronger under force",
+   "Smaller, with no drilled holes",
+   "Fit a breadboard directly"
+  ],
+  "answer": "C",
+  "why": "The other three are good points of through-hole parts."
+ },
+ {
+  "id": "p2u02-014",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Noise",
+  "q": "Why do digital chips suffer less from noise than analog chips?",
+  "options": [
+   "A small change does not turn a 0 into a 1",
+   "They use no transistors",
+   "They have no power supply",
+   "Their signals can take any value"
+  ],
+  "answer": "A",
+  "why": "Only two levels are used, so a small disturbance is ignored."
+ },
+ {
+  "id": "p2u02-015",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Buffer",
+  "q": "Which statement about a buffer is **wrong**?",
+  "options": [
+   "Its output is equal to its input",
+   "It can feed more gate inputs than a normal gate",
+   "Its symbol has a small circle at the output",
+   "Two NOT gates in a row do the same logic"
+  ],
+  "answer": "C",
+  "why": "The circle means NOT. A triangle with a circle is an inverter; a buffer has no circle."
+ },
+ {
+  "id": "p2u02-016",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Waves",
+  "q": "In five equal steps A = 0 1 0 1 1, B = 0 0 1 1 0 and the output is Y = 1 0 0 1 0. Which gate is it?",
+  "options": [
+   "XOR",
+   "XNOR",
+   "NOR",
+   "NAND"
+  ],
+  "answer": "B",
+  "why": "Y is 1 in steps 1 and 4, where A and B are equal. NOR would give 0 in step 4."
+ },
+ {
+  "id": "p2u02-017",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Circuit",
+  "q": "Inputs A and B go through one NOT gate each, and the two results enter a NAND gate. The output is",
+  "options": [
+   "AB",
+   "A + B",
+   "(A + B)′",
+   "A ⊕ B"
+  ],
+  "answer": "B",
+  "why": "(A′·B′)′ = A + B by De Morgan."
+ },
+ {
+  "id": "p2u02-018",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Independent letter",
+  "q": "F = XY + X′Z + XY′ + YZ does not depend on",
+  "options": [
+   "X",
+   "Y",
+   "Z",
+   "It depends on all three"
+  ],
+  "answer": "B",
+  "why": "XY + XY′ = X. X + X′Z = X + Z, and Z swallows YZ. So F = X + Z."
+ },
+ {
+  "id": "p2u02-019",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Hexadecimal XOR",
+  "q": "9C3 ⊕ F0A in hexadecimal is",
+  "options": [
+   "6C9",
+   "18CD",
+   "9CB",
+   "6CB"
+  ],
+  "answer": "A",
+  "why": "9 ⊕ F = 6, C ⊕ 0 = C, and 3 ⊕ A = 0011 ⊕ 1010 = 1001 = 9. There is no carry, so 18CD (the ordinary sum) is wrong."
+ },
+ {
+  "id": "p2u02-020",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Number of functions",
+  "q": "How many different Boolean functions of 2 inputs exist?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": "C",
+  "why": "2 inputs give 4 rows. Each row can be 0 or 1, so there are 2⁴ = 16."
+ },
+ {
+  "id": "p2u02-021",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Applications",
+  "q": "A bank locker opens only when the customer’s key **and** the bank’s key are both used, and it stays shut when a holiday lock H is 1. With keys C and B, the rule is",
+  "options": [
+   "C + B + H",
+   "C·B·H",
+   "C·B·H′",
+   "(C + B)·H′"
+  ],
+  "answer": "C",
+  "why": "Both keys are needed, so C AND B. The holiday lock must be 0, so H goes through a NOT gate."
+ },
+ {
+  "id": "p2u02-022",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "label": "Masking",
+  "q": "A program must flip bits 7 to 4 of an 8-bit word and leave the others unchanged. Which operation does it?",
+  "options": [
+   "AND with 1111 0000",
+   "OR with 1111 0000",
+   "XOR with 0000 1111",
+   "XOR with 1111 0000"
+  ],
+  "answer": "D",
+  "why": "XOR with 1 flips a bit and XOR with 0 leaves it. The 1s must stand where bits should flip."
+ },
+ {
+  "id": "p2u02-199",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "The Boolean expression A + A'B simplifies to",
+  "options": [
+   "AB",
+   "A",
+   "A + B",
+   "A'B"
+  ],
+  "answer": "C",
+  "why": "(A+A')(A+B) = A+B.",
+  "test": true
+ },
+ {
+  "id": "p2u02-208",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "What is the smallest number of 2-input NAND gates that make an XOR gate?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": "A",
+  "why": "Take N = (A NAND B). Then (A NAND N) NAND (B NAND N) is A ⊕ B. That uses 4 gates.",
+  "test": true
+ },
+ {
+  "id": "p2u02-219",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "What is another way to write (A·B)′?",
+  "options": [
+   "A′·B′",
+   "A′ + B′",
+   "A + B",
+   "(A + B)′"
+  ],
+  "answer": "B",
+  "why": "De Morgan: when the bar breaks, the sign changes. AND becomes OR, and each letter is inverted."
+ },
+ {
+  "id": "p2u02-220",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "A circuit has 4 inputs. How many rows does its truth table have?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": "C",
+  "why": "Each input can be 0 or 1, so there are 2⁴ = 16 rows."
+ },
+ {
+  "id": "p2u02-221",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "Four outputs are given for the inputs AB = 00, 01, 10, 11, in this order. Which one belongs to a NAND gate?",
+  "options": [
+   "1, 0, 0, 0",
+   "0, 1, 1, 0",
+   "0, 0, 0, 1",
+   "1, 1, 1, 0"
+  ],
+  "answer": "D",
+  "why": "NAND is 0 only when both inputs are 1. The others are NOR, XOR and AND, in the order given."
+ },
+ {
+  "id": "p2u02-222",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A and B enter an OR gate; its output and C enter an AND gate](/assets/diagrams/class-or-and.svg)\n\nWhich input makes the output F = 1?",
+  "options": [
+   "A = 1, B = 0, C = 0",
+   "A = 1, B = 1, C = 0",
+   "A = 1, B = 0, C = 1",
+   "A = 0, B = 1, C = 0"
+  ],
+  "answer": "C",
+  "why": "1. F = (A + B)·C.\n2. The last gate is AND, so C must be 1. Only this option has C = 1.\n3. Check: (1 + 0)·1 = 1."
+ },
+ {
+  "id": "p2u02-223",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![Two AND gates, each with one inverted input, joined by an OR gate](/assets/diagrams/class-two-and-or.svg)\n\nWhat is F for A = 0, B = 0, and then for A = 1, B = 1?",
+  "options": [
+   "0 and 1",
+   "0 and 0",
+   "1 and 0",
+   "1 and 1"
+  ],
+  "answer": "B",
+  "why": "1. F = AB′ + A′B, which is XOR.\n2. XOR gives 1 only when the inputs differ.\n3. Here they are equal both times, so F = 0 and 0."
+ },
+ {
+  "id": "p2u02-224",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A and B go inverted into one AND gate and direct into another; an OR gate joins the two](/assets/diagrams/class-both-same.svg)\n\nWhich expression does this circuit give?",
+  "options": [
+   "AB′ + A′B",
+   "(AB)′ + AB",
+   "(AB)′ + A′B′",
+   "A′B′ + AB"
+  ],
+  "answer": "D",
+  "why": "1. Upper AND gate: A′B′.\n2. Lower AND gate: AB.\n3. OR gate: A′B′ + AB.\n\n**Trap:** A′B′ is not the same as (AB)′."
+ },
+ {
+  "id": "p2u02-225",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A and B enter an OR gate and an AND gate; both results enter a last AND gate](/assets/diagrams/class-or-and-and.svg)\n\nWhich single gate does the same work?",
+  "options": [
+   "OR",
+   "AND",
+   "NAND",
+   "NOT"
+  ],
+  "answer": "B",
+  "why": "1. F = (A + B)·(AB)\n2. = A·AB + B·AB (distributive)\n3. = AB + AB = **AB** (idempotent)"
+ },
+ {
+  "id": "p2u02-226",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A NAND gate followed by a NAND gate with joined inputs](/assets/diagrams/class-nand-nand.svg)\n\nThe second NAND gate gets the same signal on both inputs. What does the circuit do?",
+  "options": [
+   "AND",
+   "NAND",
+   "OR",
+   "XOR"
+  ],
+  "answer": "A",
+  "why": "A NAND gate with joined inputs is a NOT gate. So Y = ((AB)′)′ = AB."
+ },
+ {
+  "id": "p2u02-227",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![Waves in six equal steps: A = 1 0 0 1 1 0, B = 1 0 1 0 1 0, Y = 0 1 1 1 0 1](/assets/diagrams/class-waves.svg)\n\nA and B are the inputs of one gate and Y is its output. Which gate is it?",
+  "options": [
+   "OR",
+   "AND",
+   "NAND",
+   "NOR"
+  ],
+  "answer": "C",
+  "why": "1. Find where Y is 0: the first and the fifth step.\n2. In both steps A = B = 1. In all other steps Y = 1.\n3. 0 only for 1, 1 is **NAND**.\n\nThe third step rules out NOR: A = 0, B = 1 gives Y = 1, but NOR would give 0."
+ },
+ {
+  "id": "p2u02-228",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A NOR gate followed by a NOR gate with joined inputs](/assets/diagrams/class-nor-nor.svg)\n\nWhat is Y for AB = 00, 01, 10, 11, in this order?",
+  "options": [
+   "0, 0, 0, 1",
+   "1, 1, 1, 0",
+   "1, 0, 0, 1",
+   "0, 1, 1, 1"
+  ],
+  "answer": "D",
+  "why": "1. First gate: (A + B)′.\n2. Second gate, inputs joined, works as NOT: ((A + B)′)′ = A + B.\n3. A + B gives 0, 1, 1, 1."
+ },
+ {
+  "id": "p2u02-229",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![Two AND gates, each with one inverted input, joined by an OR gate](/assets/diagrams/class-two-and-or.svg)\n\nWhich list gives F for AB = 00, 01, 10, 11, in this order?",
+  "options": [
+   "0, 0, 0, 1",
+   "0, 1, 1, 0",
+   "1, 0, 0, 1",
+   "None of these"
+  ],
+  "answer": "B",
+  "why": "F = A′B + AB′ = A ⊕ B. It is 1 when exactly one input is 1."
+ },
+ {
+  "id": "p2u02-230",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A NOR gate followed by a NOR gate with joined inputs](/assets/diagrams/class-nor-nor.svg)\n\nWhich gate has the same output as this circuit?",
+  "options": [
+   "NOR",
+   "OR",
+   "NAND",
+   "AND"
+  ],
+  "answer": "B",
+  "why": "NOR followed by NOT is OR: ((A + B)′)′ = A + B."
+ },
+ {
+  "id": "p2u02-231",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A NOR gate, then a NAND gate with joined inputs, then a NOT gate](/assets/diagrams/class-nor-nand-not.svg)\n\nThis circuit is the same as one",
+  "options": [
+   "AND gate",
+   "NAND gate",
+   "NOR gate",
+   "OR gate"
+  ],
+  "answer": "C",
+  "why": "1. NOR gate: P = (A + B)′.\n2. NAND with joined inputs: P′ = A + B.\n3. NOT gate: (A + B)′, which is **NOR**.\n\n**Quick way:** two inversions after the first gate cancel each other."
+ },
+ {
+  "id": "p2u02-232",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A and B go inverted into one AND gate and direct into another; an OR gate joins the two](/assets/diagrams/class-both-same.svg)\n\nWhat kind of circuit is this?",
+  "options": [
+   "XOR",
+   "XNOR",
+   "AND",
+   "XAND"
+  ],
+  "answer": "B",
+  "why": "F = A′B′ + AB is 1 when the two inputs are equal. That is XNOR, the equality gate. \"XAND\" is not a standard gate name."
+ },
+ {
+  "id": "p2u02-233",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![A NOR gate for X and Y feeds two more NOR gates, one with X and one with Y; an OR gate joins them](/assets/diagrams/class-three-nor.svg)\n\nThree NOR gates and a last OR gate work on X and Y. Which operation is it?",
+  "options": [
+   "XOR",
+   "XNOR",
+   "NAND",
+   "NOR"
+  ],
+  "answer": "A",
+  "why": "1. Middle gate: (X + Y)′ = X′Y′.\n2. Upper gate: (X + X′Y′)′ = (X + Y′)′ = X′Y.\n3. Lower gate: (Y + X′Y′)′ = (Y + X′)′ = XY′.\n4. OR gate: X′Y + XY′ = **X ⊕ Y**.\n\nEvery law is named in [The same circuit, every law explained](/content/paper-2/unit-02/01-logic-gates-and-boolean-algebra.md#the-same-circuit-every-law-explained)."
+ },
+ {
+  "id": "p2u02-234",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "The value of AB + AB′ + A′C + AC does not depend on one letter. Which one?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "It depends on all three"
+  ],
+  "answer": "B",
+  "why": "1. AB + AB′ = A(B + B′) = A\n2. A′C + AC = C(A′ + A) = C\n3. The answer is A + C, and B is gone."
+ },
+ {
+  "id": "p2u02-235",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "A **tautology** is an expression that is always 1. Which of these is a tautology?",
+  "options": [
+   "x",
+   "(x′ + x′)·y",
+   "x + y′ + x′",
+   "xy + x′"
+  ],
+  "answer": "C",
+  "why": "x + x′ = 1, and 1 + y′ = 1. The last option fails for x = 1, y = 0: 0 + 0 = 0."
+ },
+ {
+  "id": "p2u02-236",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "![Five NAND gates; two of them have joined inputs](/assets/diagrams/class-five-nand.svg)\n\nWhat is F?",
+  "options": [
+   "A + B",
+   "A′B′ + AB",
+   "A′B + AB′",
+   "A′B + B′"
+  ],
+  "answer": "C",
+  "why": "1. The two gates with joined inputs give A′ and B′.\n2. The two middle gates give (A′B)′ and (AB′)′.\n3. The last NAND: ((A′B)′·(AB′)′)′ = **A′B + AB′**, by De Morgan."
+ },
+ {
+  "id": "p2u02-237",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "Simplify AB + A(B + C) + B(B + C).",
+  "options": [
+   "A + BC",
+   "AC",
+   "C + AB",
+   "B + AC"
+  ],
+  "answer": "D",
+  "why": "1. Open the brackets: AB + AB + AC + BB + BC\n2. AB + AB = AB and BB = B (idempotent): AB + AC + B + BC\n3. B + AB + BC = B (absorption)\n4. Answer: **B + AC**"
+ },
+ {
+  "id": "p2u02-238",
+  "topic": "paper-2/unit-02/01-logic-gates-and-boolean-algebra",
+  "q": "A function f is 1 only for xyz = 010, 101 and 111. Which expression is it?",
+  "options": [
+   "x′yz′ + xy′z + x′y′z′",
+   "x′y′z′ + xy′z + xyz′",
+   "x′yz′ + xy′z + xyz",
+   "None of these"
+  ],
+  "answer": "C",
+  "why": "1. Write 0 as an inverted letter and 1 as a plain letter.\n2. 010 → x′yz′, 101 → xy′z, 111 → xyz\n3. Join them with OR.\n\nIt can be shortened further: xy′z + xyz = xz, so f = x′yz′ + xz."
+ },
+ {
+  "id": "p2u02-023",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Full adder",
+  "q": "In a full adder the inputs are 1, 1 and 1. What are sum and carry?",
+  "options": [
+   "1 and 1",
+   "0 and 0",
+   "0 and 1",
+   "1 and 0"
+  ],
+  "answer": "A",
+  "why": "1 + 1 + 1 = 3 = 11 in binary."
+ },
+ {
+  "id": "p2u02-024",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Circuits",
+  "q": "Match each circuit with its job.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Multiplexer | **I** | n inputs switch on one of 2ⁿ outputs |\n| **B** | Demultiplexer | **II** | Gives the number of the active input |\n| **C** | Decoder | **III** | One of many inputs goes to one output |\n| **D** | Encoder | **IV** | One input goes to one of many outputs |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "D",
+  "why": "A priority encoder decides when several inputs are active."
+ },
+ {
+  "id": "p2u02-025",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Group size",
+  "q": "In a K-map with 4 variables, a group of 8 ones gives a term with",
+  "options": [
+   "3 letters",
+   "2 letters",
+   "1 letter",
+   "4 letters"
+  ],
+  "answer": "C",
+  "why": "Each doubling of the group removes one letter: 4 − 3 = 1."
+ },
+ {
+  "id": "p2u02-026",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Decoder size",
+  "q": "How many 3-to-8 decoders are needed to build a 6-to-64 decoder out of 3-to-8 decoders only?",
+  "options": [
+   "16",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": "B",
+  "why": "8 for the outputs and 1 to choose among them."
+ },
+ {
+  "id": "p2u02-027",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Definition",
+  "q": "The output of a combinational circuit depends on",
+  "options": [
+   "the present inputs and the clock",
+   "the present inputs only",
+   "the present state only",
+   "the past outputs only"
+  ],
+  "answer": "B",
+  "why": "No memory means that the past cannot matter."
+ },
+ {
+  "id": "p2u02-028",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Odd one out",
+  "q": "Which of these is **not** a combinational circuit?",
+  "options": [
+   "Full adder",
+   "Priority encoder",
+   "Magnitude comparator",
+   "Ring counter"
+  ],
+  "answer": "D",
+  "why": "A counter must remember its present number, so it is sequential."
+ },
+ {
+  "id": "p2u02-029",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Majority",
+  "q": "A circuit has inputs A, B and C. Its output is 1 when at least two inputs are 1. The simplest sum of products is",
+  "options": [
+   "AB + BC + CA",
+   "A + B + C",
+   "ABC",
+   "A ⊕ B ⊕ C"
+  ],
+  "answer": "A",
+  "why": "Each pair of 1s gives one term. The XOR of all three is the sum of a full adder, and this one is its carry."
+ },
+ {
+  "id": "p2u02-030",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Truth table",
+  "q": "A combinational circuit has 5 inputs and 3 outputs. How many rows does its truth table have?",
+  "options": [
+   "8",
+   "15",
+   "32",
+   "256"
+  ],
+  "answer": "C",
+  "why": "Rows depend on the inputs only: 2⁵ = 32."
+ },
+ {
+  "id": "p2u02-031",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Same input",
+  "q": "A circuit gets the input 1 twice. The output is 0 the first time and 1 the second time. No part is faulty and the output is read after it settles. The circuit is",
+  "options": [
+   "a decoder",
+   "a sequential circuit",
+   "a multiplexer",
+   "a half adder"
+  ],
+  "answer": "B",
+  "why": "The same input gave two different outputs, so the circuit remembers something."
+ },
+ {
+  "id": "p2u02-032",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Subtractor",
+  "q": "What is the borrow output of a half subtractor that finds A − B?",
+  "options": [
+   "AB",
+   "A′B",
+   "AB′",
+   "A ⊕ B"
+  ],
+  "answer": "B",
+  "why": "You borrow only when A = 0 and B = 1."
+ },
+ {
+  "id": "p2u02-033",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "BCD",
+  "q": "In a BCD adder, two digits give the sum 1101. What must the circuit do next?",
+  "options": [
+   "Subtract 0110",
+   "Add 1010",
+   "Add 0110",
+   "Nothing"
+  ],
+  "answer": "C",
+  "why": "1101 is 13, which is more than 9. 1101 + 0110 = 1 0011, read as 13."
+ },
+ {
+  "id": "p2u02-034",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Multiplexer",
+  "q": "F(A, B, C) = Σ(1, 2, 6, 7) is built with a 4-to-1 multiplexer. A and B are the selection lines. What goes to the input I₁ (A = 0, B = 1)?",
+  "options": [
+   "C′",
+   "C",
+   "0",
+   "1"
+  ],
+  "answer": "A",
+  "why": "Rows 2 and 3 have A B = 0 1. F is 1 at row 2 (C = 0) and 0 at row 3, so the input is C′."
+ },
+ {
+  "id": "p2u02-035",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Selection lines",
+  "q": "How many selection lines does a 32-to-1 multiplexer need?",
+  "options": [
+   "4",
+   "16",
+   "5",
+   "32"
+  ],
+  "answer": "C",
+  "why": "2⁵ = 32."
+ },
+ {
+  "id": "p2u02-036",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Reading a multiplexer",
+  "q": "In a 4-to-1 multiplexer I₀ I₁ I₂ I₃ = 0 1 1 0 and S₁ S₀ = 1 0. What is Y?",
+  "options": [
+   "1",
+   "0",
+   "It keeps the old value",
+   "It depends on the clock"
+  ],
+  "answer": "A",
+  "why": "10 is 2 in binary, so Y = I₂ = 1. A multiplexer has no memory and no clock."
+ },
+ {
+  "id": "p2u02-037",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Building",
+  "q": "How many 2-to-1 multiplexers are needed to build a 16-to-1 multiplexer?",
+  "options": [
+   "8",
+   "14",
+   "16",
+   "15"
+  ],
+  "answer": "D",
+  "why": "8 + 4 + 2 + 1 = 15, which is 2⁴ − 1."
+ },
+ {
+  "id": "p2u02-038",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "MUX as a gate",
+  "q": "In a 2-to-1 multiplexer I₀ = 0, I₁ = B and S = A. What is Y?",
+  "options": [
+   "A + B",
+   "A·B",
+   "A′",
+   "A ⊕ B"
+  ],
+  "answer": "B",
+  "why": "If A = 0, Y = 0. If A = 1, Y = B. That is AND."
+ },
+ {
+  "id": "p2u02-039",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Common bus",
+  "q": "A common bus joins 8 registers of 16 bits with multiplexers. What is needed?",
+  "options": [
+   "8 multiplexers of size 16-to-1",
+   "16 multiplexers of size 16-to-1",
+   "16 multiplexers of size 8-to-1",
+   "8 multiplexers of size 8-to-1"
+  ],
+  "answer": "C",
+  "why": "One multiplexer for each bit line (16), and each one chooses among 8 registers."
+ },
+ {
+  "id": "p2u02-040",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Full subtractor",
+  "q": "In a full subtractor A = 0, B = 0 and the borrow in is 1. What are the difference and the next borrow?",
+  "options": [
+   "0 and 1",
+   "1 and 0",
+   "1 and 1",
+   "0 and 0"
+  ],
+  "answer": "C",
+  "why": "0 − 0 − 1 = −1. Borrow 2: the difference is 1, and the next column must pay, so the borrow is 1."
+ },
+ {
+  "id": "p2u02-041",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Controlled inverter",
+  "q": "The word 1100 and the control line C = 1 enter a controlled inverter. The output is",
+  "options": [
+   "1100",
+   "0011",
+   "0100",
+   "1101"
+  ],
+  "answer": "B",
+  "why": "Each bit is XORed with 1, so each bit flips. This is the 1’s complement. 0100 is the 2’s complement."
+ },
+ {
+  "id": "p2u02-042",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Comparator",
+  "q": "Two 3-bit numbers A and B are compared. In how many of the input pairs is A > B?",
+  "options": [
+   "8",
+   "28",
+   "32",
+   "36"
+  ],
+  "answer": "B",
+  "why": "There are 2⁶ = 64 pairs. In 8 of them A = B. Half of the other 56 have A > B: 28."
+ },
+ {
+  "id": "p2u02-043",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Encoder",
+  "q": "A simple 4-to-2 encoder has Y₁ = D₂ + D₃ and Y₀ = D₁ + D₃. By mistake D₁ and D₂ are both 1. The output is",
+  "options": [
+   "00",
+   "01",
+   "10",
+   "11"
+  ],
+  "answer": "D",
+  "why": "Y₁ = 1 because of D₂, and Y₀ = 1 because of D₁. It looks like line 3. A priority encoder avoids this."
+ },
+ {
+  "id": "p2u02-044",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Name the device",
+  "q": "A chip has one data pin D, select pins S₁ and S₀, an enable pin and four outputs. It is a",
+  "options": [
+   "4-to-1 multiplexer",
+   "1-to-4 demultiplexer",
+   "4-to-2 encoder",
+   "2-bit comparator"
+  ],
+  "answer": "B",
+  "why": "One data input is sent to one of four outputs. The select pins choose which one."
+ },
+ {
+  "id": "p2u02-045",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Large multiplexer",
+  "q": "A 16-to-1 multiplexer is made from two 8-to-1 multiplexers and one 2-to-1 multiplexer. S₃ drives the 2-to-1. For S₃ S₂ S₁ S₀ = 1 0 1 1, which input goes to Y?",
+  "options": [
+   "I₃",
+   "I₁₁",
+   "I₁₃",
+   "I₁₄"
+  ],
+  "answer": "B",
+  "why": "1011 is 11. The second 8-to-1 is used, and 011 picks its pin 3, which is I₈₊₃."
+ },
+ {
+  "id": "p2u02-046",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Making a wave",
+  "q": "A 2-bit counter drives the selection lines of a 4-to-1 multiplexer and changes every 1 ms. The inputs I₀ to I₃ are 0, 1, 1, 0. After how long does the output wave repeat?",
+  "options": [
+   "1 ms",
+   "2 ms",
+   "4 ms",
+   "8 ms"
+  ],
+  "answer": "C",
+  "why": "The counter needs 4 steps to come back to 0: 4 × 1 ms."
+ },
+ {
+  "id": "p2u02-047",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Seven segments",
+  "q": "The segments are named a (top), b (upper right), c (lower right), d (bottom), e, f and g. In the usual shape, which segments light up for the digit 1?",
+  "options": [
+   "a and b",
+   "b and c",
+   "e and f",
+   "a, b and c"
+  ],
+  "answer": "B",
+  "why": "The digit 1 is the two parts on the right side. Adding a gives 7."
+ },
+ {
+  "id": "p2u02-048",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Choosing a chip",
+  "q": "A 32 KB memory is made from 8 chips of 4 KB. Which decoder picks the chip?",
+  "options": [
+   "2-to-4",
+   "3-to-8",
+   "4-to-16",
+   "8-to-3"
+  ],
+  "answer": "B",
+  "why": "8 = 2³ chips need 3 address bits and 8 output lines."
+ },
+ {
+  "id": "p2u02-049",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "label": "Application",
+  "q": "A bus must take data from one of several registers at a time. Which circuit makes this choice?",
+  "options": [
+   "Half adder",
+   "Comparator",
+   "Multiplexer",
+   "Parity generator"
+  ],
+  "answer": "C",
+  "why": "A multiplexer connects one chosen input to its single output."
+ },
+ {
+  "id": "p2u02-189",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "A 16-to-1 multiplexer needs how many select lines?",
+  "options": [
+   "2",
+   "8",
+   "16",
+   "4"
+  ],
+  "answer": "D",
+  "why": "2⁴ = 16.",
+  "test": true
+ },
+ {
+  "id": "p2u02-198",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "A full adder can be built with",
+  "options": [
+   "Two half adders only",
+   "Two half adders and one OR gate",
+   "Three XOR gates only",
+   "One half adder and one AND gate"
+  ],
+  "answer": "B",
+  "why": "The OR gate combines the two carries.",
+  "test": true
+ },
+ {
+  "id": "p2u02-209",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "F(A, B, C) = Σm(1, 3, 5, 6, 7), where A is the highest bit. What is the simplest form?",
+  "options": [
+   "C + A′B",
+   "C + AB",
+   "AC + B",
+   "A + BC"
+  ],
+  "answer": "B",
+  "why": "1, 3, 5 and 7 make one group: C. 6 joins with 7: AB.",
+  "test": true
+ },
+ {
+  "id": "p2u02-240",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "![A chip with one data input D, select inputs S0 and S1, an enable input with a small circle, and four outputs with small circles](/assets/diagrams/class-device.svg)\n\nWhat is this chip most likely to be?",
+  "options": [
+   "Comparator",
+   "Multiplexer",
+   "Inverter",
+   "Demultiplexer"
+  ],
+  "answer": "D",
+  "why": "One data input goes to one of four outputs, and S₁ S₀ choose which one. A multiplexer would have many data inputs and one output."
+ },
+ {
+  "id": "p2u02-241",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "Match each circuit with its lines.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Decoder | **I** | 1 line to 2ⁿ lines |\n| **B** | Multiplexer | **II** | n lines to 2ⁿ lines |\n| **C** | Demultiplexer | **III** | 2ⁿ lines to 1 line |\n|  |  | **IV** | 2ⁿ lines to 2ⁿ⁻¹ lines |",
+  "options": [
+   "A-II, B-I, C-III",
+   "A-II, B-III, C-I",
+   "A-II, B-I, C-IV",
+   "A-IV, B-II, C-I"
+  ],
+  "answer": "B",
+  "why": "Decoder: n to 2ⁿ. Multiplexer: many to one. Demultiplexer: one to many."
+ },
+ {
+  "id": "p2u02-242",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "Match each circuit with its work.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Controlled inverter | **I** | Adds 3 bits |\n| **B** | Full adder | **II** | Adds two binary numbers |\n| **C** | Half adder | **III** | Passes a word or its 1’s complement |\n| **D** | Binary adder | **IV** | Adds 2 bits |",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": "D",
+  "why": "A half adder adds 2 bits. A full adder also adds the carry, so 3 bits. A binary adder joins several of them for whole numbers."
+ },
+ {
+  "id": "p2u02-246",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "Which expression gives the carry of a half adder?",
+  "options": [
+   "A ⊕ B",
+   "A OR B",
+   "(A AND B) ⊕ Cin",
+   "A AND B"
+  ],
+  "answer": "D",
+  "why": "A carry comes only from 1 + 1, so C = AB. The sum is A ⊕ B. A half adder has no Cin."
+ },
+ {
+  "id": "p2u02-247",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "How many input lines and output lines does an encoder have, in this order?",
+  "options": [
+   "2ⁿ, n",
+   "n², 2",
+   "n, 2ⁿ",
+   "n, n²"
+  ],
+  "answer": "A",
+  "why": "An encoder writes the number of the active input in n bits. A decoder is the opposite: n in, 2ⁿ out."
+ },
+ {
+  "id": "p2u02-251",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "A 2-to-1 multiplexer has A = 0 on input 0 and B = 1 on input 1. The select line is S = 1. What is the output?",
+  "options": [
+   "0",
+   "1",
+   "It depends on the enable line",
+   "It cannot be found"
+  ],
+  "answer": "B",
+  "why": "S = 1 sends input 1 to the output, and that is B = 1."
+ },
+ {
+  "id": "p2u02-252",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "Where is a multiplexer used?",
+  "options": [
+   "Control of a data bus",
+   "Memory addressing",
+   "Parallel to serial conversion",
+   "All of these"
+  ],
+  "answer": "D",
+  "why": "It chooses the register for the bus, sends row and column addresses over the same DRAM pins, and sends bits one after another."
+ },
+ {
+  "id": "p2u02-253",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "Which logic family uses the least power?",
+  "options": [
+   "ECL",
+   "MOS",
+   "TTL",
+   "CMOS"
+  ],
+  "answer": "D",
+  "why": "In CMOS almost no current flows while nothing changes. ECL is the fastest of the four in most textbooks, but it uses the most power."
+ },
+ {
+  "id": "p2u02-254",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "![A 64 by 1 multiplexer with inputs I0 to I63 and selection lines S5 to S0](/assets/diagrams/class-mux-64.svg)\n\nWhich selection lines S₅ … S₀ send I₁₄ to the output?",
+  "options": [
+   "001111",
+   "110000",
+   "111100",
+   "001110"
+  ],
+  "answer": "D",
+  "why": "64 = 2⁶, so write 14 in 6 bits: 8 + 4 + 2 = 001110."
+ },
+ {
+  "id": "p2u02-256",
+  "topic": "paper-2/unit-02/02-k-maps-and-combinational-circuits",
+  "q": "![An 8 by 1 multiplexer with inputs I0 to I7 and selection lines S2, S1 and S0](/assets/diagrams/class-mux-8.svg)\n\nWhich selection lines S₂ S₁ S₀ send I₆ to the output?",
+  "options": [
+   "001",
+   "100",
+   "110",
+   "111"
+  ],
+  "answer": "C",
+  "why": "6 = 4 + 2, which is 110 in 3 bits."
+ },
+ {
+  "id": "p2u02-050",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Latch and flip-flop",
+  "q": "Which are true?\n\n- **A.** A latch follows its input while it is enabled\n- **B.** An edge-triggered flip-flop changes only at the clock edge\n- **C.** In an SR flip-flop, S = R = 1 is a normal way to toggle\n- **D.** One flip-flop stores one bit",
+  "options": [
+   "A, B and D only",
+   "B, C and D only",
+   "D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "S = R = 1 is forbidden in an SR flip-flop. JK turns this case into toggling."
+ },
+ {
+  "id": "p2u02-051",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Ripple counter",
+  "q": "A ripple counter has 5 flip-flops, each with a delay of 12 ns. What is the longest delay until the count is right?",
+  "options": [
+   "60 ns",
+   "24 ns",
+   "32 ns",
+   "12 ns"
+  ],
+  "answer": "A",
+  "why": "The change passes through all five, one after another: 5 × 12."
+ },
+ {
+  "id": "p2u02-052",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Ring and Johnson",
+  "q": "With 6 flip-flops, a ring counter and a Johnson counter have how many states?",
+  "options": [
+   "6 and 64",
+   "6 and 12",
+   "64 and 12",
+   "12 and 6"
+  ],
+  "answer": "B",
+  "why": "Ring: n. Johnson (twisted ring): 2n."
+ },
+ {
+  "id": "p2u02-053",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Excitation",
+  "q": "A JK flip-flop shall go from 0 to 1. What must J and K be? (X = any value)",
+  "options": [
+   "J = 0, K = X",
+   "J = X, K = 0",
+   "J = 1, K = X",
+   "J = X, K = 1"
+  ],
+  "answer": "C",
+  "why": "From 0, setting (1, 0) and toggling (1, 1) both give 1."
+ },
+ {
+  "id": "p2u02-054",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Parts",
+  "q": "Which is the best description of a sequential circuit?",
+  "options": [
+   "Logic gates with no feedback",
+   "Memory with no gates or inputs",
+   "A decoder followed by OR gates",
+   "Combinational logic with memory and feedback"
+  ],
+  "answer": "D",
+  "why": "The stored state goes back to the gates as an input. A decoder with OR gates is a ROM."
+ },
+ {
+  "id": "p2u02-055",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Clock",
+  "q": "In a synchronous sequential circuit the state changes",
+  "options": [
+   "only at a clock pulse",
+   "whenever an input changes",
+   "only when the power is turned on",
+   "whenever an output is read"
+  ],
+  "answer": "A",
+  "why": "A shared clock decides the moment of change."
+ },
+ {
+  "id": "p2u02-056",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Ripple",
+  "q": "Why is a ripple counter called asynchronous?",
+  "options": [
+   "It has no flip-flops",
+   "It has no fixed counting order",
+   "Its flip-flops do not share one clock",
+   "It can count only up"
+  ],
+  "answer": "C",
+  "why": "The output of each flip-flop is the clock of the next one."
+ },
+ {
+  "id": "p2u02-057",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Serial adder",
+  "q": "A serial adder adds two 16-bit numbers with one full adder and a carry flip-flop. How many clock pulses does it need for the 16 bits?",
+  "options": [
+   "1",
+   "16",
+   "17",
+   "32"
+  ],
+  "answer": "B",
+  "why": "It adds one pair of bits at each pulse. The last carry stays in the flip-flop."
+ },
+ {
+  "id": "p2u02-058",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Mealy and Moore",
+  "q": "Which statement is correct?",
+  "options": [
+   "In a Moore machine the output depends on the input only",
+   "A Mealy machine has no states",
+   "In a Mealy machine the output depends on the state only",
+   "In a Moore machine the output depends on the state only"
+  ],
+  "answer": "D",
+  "why": "In a Mealy machine the output depends on the state and the input."
+ },
+ {
+  "id": "p2u02-059",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Timer",
+  "q": "A 10-bit timer counts a clock of 1 kHz from 0. After how long does it overflow?",
+  "options": [
+   "0.1 s",
+   "1.024 s",
+   "10 s",
+   "10.24 s"
+  ],
+  "answer": "B",
+  "why": "It needs 2¹⁰ = 1,024 ticks of 1 ms each."
+ },
+ {
+  "id": "p2u02-060",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "State reduction",
+  "q": "Reduction brings a machine from 9 states to 8. How many flip-flops are saved, with the fewest flip-flops used each time?",
+  "options": [
+   "0",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "D",
+  "why": "9 states need 4 flip-flops and 8 states need 3."
+ },
+ {
+  "id": "p2u02-061",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Lock-out",
+  "q": "A counter reaches an unused state and never returns to its normal count. This is called",
+  "options": [
+   "lock-out",
+   "race-around",
+   "clock skew",
+   "fan-out"
+  ],
+  "answer": "A",
+  "why": "A self-starting counter avoids it: every unused state leads back to the count."
+ },
+ {
+  "id": "p2u02-062",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Triggering",
+  "q": "A flip-flop box has a small triangle and a small circle at its clock input. When can its output change?",
+  "options": [
+   "While the clock is 1",
+   "While the clock is 0",
+   "When the clock goes from 0 to 1",
+   "When the clock goes from 1 to 0"
+  ],
+  "answer": "D",
+  "why": "The triangle means edge. The circle means negative, so it is the falling edge."
+ },
+ {
+  "id": "p2u02-063",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Clock",
+  "q": "What is the period of a 25 MHz clock?",
+  "options": [
+   "4 ns",
+   "25 ns",
+   "40 ns",
+   "400 ns"
+  ],
+  "answer": "C",
+  "why": "T = 1 ÷ (25 × 10⁶) second = 40 ns."
+ },
+ {
+  "id": "p2u02-064",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Level and edge",
+  "q": "D changes three times while the clock stays at 1. How many of these changes can pass to the output of a positive-edge D flip-flop?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": "A",
+  "why": "The edge is already over. A positive-level latch would pass all three."
+ },
+ {
+  "id": "p2u02-065",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "C-element",
+  "q": "The output of a Muller C-element is 1. Now A = 0 and B = 1. What is the output?",
+  "options": [
+   "0",
+   "1",
+   "It keeps changing",
+   "It is not allowed"
+  ],
+  "answer": "B",
+  "why": "The inputs do not agree, so it keeps its old value: 0·1 + 1·(0 + 1) = 1."
+ },
+ {
+  "id": "p2u02-066",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Handshake",
+  "q": "What is the right order in a four-phase handshake?",
+  "options": [
+   "Request rises, Request falls, Acknowledge rises, Acknowledge falls",
+   "Acknowledge rises, Request rises, Request falls, Acknowledge falls",
+   "Request rises, Acknowledge rises, Request falls, Acknowledge falls",
+   "Request rises, Acknowledge rises, Acknowledge falls, Request falls"
+  ],
+  "answer": "C",
+  "why": "Request falls only after the receiver has said that it took the data. Then Acknowledge falls."
+ },
+ {
+  "id": "p2u02-067",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Frequency divider",
+  "q": "A 1.024 MHz clock goes through 10 T flip-flops in a chain, all with T = 1. What frequency comes out?",
+  "options": [
+   "102.4 kHz",
+   "1 kHz",
+   "10.24 kHz",
+   "512 kHz"
+  ],
+  "answer": "B",
+  "why": "Ten flip-flops divide by 2¹⁰ = 1024. 1,024,000 ÷ 1024 = 1000 Hz."
+ },
+ {
+  "id": "p2u02-068",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Application",
+  "q": "Which part of a CPU is a sequential circuit?",
+  "options": [
+   "The adder in the ALU",
+   "The opcode decoder",
+   "The multiplexer at the ALU input",
+   "The program counter"
+  ],
+  "answer": "D",
+  "why": "The program counter remembers an address. The other three give an output from their present inputs only."
+ },
+ {
+  "id": "p2u02-069",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "label": "Shift register",
+  "q": "An 8-bit shift register sends one byte over one wire with a 2 MHz clock and no extra bits. How long does it take?",
+  "options": [
+   "4 µs",
+   "8 µs",
+   "16 µs",
+   "0.5 µs"
+  ],
+  "answer": "A",
+  "why": "One tick is 0.5 µs, and 8 ticks are needed."
+ },
+ {
+  "id": "p2u02-164",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "q": "A Johnson counter with 5 flip-flops has how many states in its normal sequence?",
+  "options": [
+   "5",
+   "16",
+   "32",
+   "10"
+  ],
+  "answer": "D",
+  "why": "It has 2n = 10. A ring counter has 5 and a binary counter up to 32.",
+  "test": true
+ },
+ {
+  "id": "p2u02-186",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "q": "The characteristic equation of a JK flip-flop is",
+  "options": [
+   "Q⁺ = J + K'Q",
+   "Q⁺ = J ⊕ Q",
+   "Q⁺ = JQ' + K'Q",
+   "Q⁺ = JQ + K'Q'"
+  ],
+  "answer": "C",
+  "why": "It sets with J, resets with K and toggles when both are 1. J + K'Q is the SR form.",
+  "test": true
+ },
+ {
+  "id": "p2u02-190",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "q": "The minimum number of flip-flops for a mod-12 counter is",
+  "options": [
+   "12",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": "C",
+  "why": "2³ = 8 is less than 12, and 2⁴ = 16 is enough.",
+  "test": true
+ },
+ {
+  "id": "p2u02-210",
+  "topic": "paper-2/unit-02/03-flip-flops-and-sequential-circuits",
+  "q": "Match each flip-flop with its next state Q⁺.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | SR | **I** | T ⊕ Q |\n| **B** | JK | **II** | S + R′Q |\n| **C** | D | **III** | D |\n| **D** | T | **IV** | JQ′ + K′Q |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "A",
+  "why": "JK is an SR flip-flop that also allows both inputs to be 1. T turns Q over when T = 1.",
+  "test": true
+ },
+ {
+  "id": "p2u02-070",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Base change",
+  "q": "The number (3F)₁₆ in octal is",
+  "options": [
+   "63",
+   "37",
+   "76",
+   "77"
+  ],
+  "answer": "D",
+  "why": "3F = 0011 1111 = 111 111 in groups of three = 77. In decimal it is 63."
+ },
+ {
+  "id": "p2u02-071",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Two's complement",
+  "q": "What is −45 in 8-bit two's complement?",
+  "options": [
+   "11010011",
+   "10101101",
+   "11010010",
+   "00101101"
+  ],
+  "answer": "A",
+  "why": "45 = 00101101. Turn the bits: 11010010. Add 1: 11010011."
+ },
+ {
+  "id": "p2u02-072",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Range",
+  "q": "Which numbers fit into 10-bit two's complement?",
+  "options": [
+   "−511 to 511",
+   "0 to 1023",
+   "−512 to 512",
+   "−512 to 511"
+  ],
+  "answer": "D",
+  "why": "−2⁹ to 2⁹ − 1. There is one more negative number than positive ones."
+ },
+ {
+  "id": "p2u02-073",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Overflow",
+  "q": "Which 4-bit two's complement sum overflows?",
+  "options": [
+   "0101 + 1100",
+   "0101 + 0100",
+   "1111 + 1110",
+   "0011 + 0010"
+  ],
+  "answer": "B",
+  "why": "5 + 4 = 9 is larger than 7. The others are 5 − 4 = 1, −1 − 2 = −3 and 3 + 2 = 5."
+ },
+ {
+  "id": "p2u02-074",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Unknown base",
+  "q": "(34) in base b equals (22) in base 10. What is b?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer": "C",
+  "why": "3b + 4 = 22, so b = 6."
+ },
+ {
+  "id": "p2u02-075",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Gray code",
+  "q": "What is the Gray code of binary 1101?",
+  "options": [
+   "0100",
+   "1011",
+   "1001",
+   "1110"
+  ],
+  "answer": "B",
+  "why": "Keep the first bit, then XOR neighbours: 1, 1⊕1 = 0, 1⊕0 = 1, 0⊕1 = 1."
+ },
+ {
+  "id": "p2u02-076",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "IEEE 754",
+  "q": "What does the 32-bit pattern with sign 1, exponent 10000001 and fraction 0100… mean?",
+  "options": [
+   "5.0",
+   "−2.5",
+   "−5.0",
+   "−1.25"
+  ],
+  "answer": "C",
+  "why": "The exponent is 129 − 127 = 2 and the number 1.01₂ = 1.25. So −1.25 × 4 = −5."
+ },
+ {
+  "id": "p2u02-077",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Codes",
+  "q": "Match each code for the digit 7.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | 8421 BCD | **I** | 0100 |\n| **B** | Excess-3 | **II** | 0111 |\n| **C** | 2421 | **III** | 1101 |\n| **D** | 7 in Gray code | **IV** | 1010 |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-I, D-III"
+  ],
+  "answer": "A",
+  "why": "Excess-3 is 7 + 3 = 10. In 2421, 2 + 4 + 1 = 7."
+ },
+ {
+  "id": "p2u02-078",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Booth's algorithm",
+  "q": "In Booth's multiplication, the current multiplier bit is 1 and the bit to its right is 0. The action before the shift is",
+  "options": [
+   "Complement the multiplier",
+   "Add the multiplicand",
+   "Subtract the multiplicand",
+   "No addition or subtraction"
+  ],
+  "answer": "C",
+  "why": "The pair 10 marks the start of a run of 1s, where the multiplicand is subtracted. The pair 01 marks the end, where it is added.\n\n"
+ },
+ {
+  "id": "p2u02-079",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Booth's algorithm",
+  "q": "How many additions and subtractions together does Booth's algorithm need for the 8-bit multiplier 01111100?",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "2"
+  ],
+  "answer": "D",
+  "why": "There is one run of 1s: one subtraction at its start and one addition at its end. Simple shift-and-add would need 5 additions.\n\n"
+ },
+ {
+  "id": "p2u02-080",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "label": "Division algorithm",
+  "q": "In non-restoring division, when the partial remainder becomes negative, the next step",
+  "options": [
+   "Shifts and subtracts the divisor",
+   "Adds the divisor back, then shifts and subtracts",
+   "Shifts and adds the divisor",
+   "Stops with an overflow"
+  ],
+  "answer": "C",
+  "why": "Restoring and then shifting and subtracting gives 2(R + D) − D = 2R + D. So a shift followed by one addition has the same effect.\n\n"
+ },
+ {
+  "id": "p2u02-163",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The range of integers in 8-bit 2's complement form is",
+  "options": [
+   "0 to 255",
+   "-128 to 128",
+   "-128 to 127",
+   "-127 to 127"
+  ],
+  "answer": "C",
+  "why": "-2⁷ to 2⁷-1. The symmetric range belongs to 1's complement and sign-magnitude.",
+  "test": true
+ },
+ {
+  "id": "p2u02-165",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The IEEE 754 single-precision representation 41200000 (hexadecimal) equals",
+  "options": [
+   "2.5",
+   "10.0",
+   "5.0",
+   "20.0"
+  ],
+  "answer": "B",
+  "why": "Sign 0, exponent 10000010 = 130, so 2³; fraction 010..., giving 1.25×8 = 10.",
+  "test": true
+ },
+ {
+  "id": "p2u02-176",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "A code has a minimum Hamming distance of 5. It can",
+  "options": [
+   "Detect 4 errors or correct 2 errors",
+   "Detect 2 errors or correct 4 errors",
+   "Detect 4 errors or correct 4 errors",
+   "Detect 5 errors or correct 3 errors"
+  ],
+  "answer": "A",
+  "why": "Detection is d-1 and correction is ⌊(d-1)/2⌋.",
+  "test": true
+ },
+ {
+  "id": "p2u02-177",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The minimum number of parity bits for single-error correction with 16 data bits is",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "B",
+  "why": "2⁵ = 32 ≥ 16+5+1 = 22, but 2⁴ = 16 < 21.",
+  "test": true
+ },
+ {
+  "id": "p2u02-178",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The Gray code of binary 1011 is",
+  "options": [
+   "0111",
+   "1010",
+   "1110",
+   "1101"
+  ],
+  "answer": "C",
+  "why": "Keep 1; then 1⊕0 = 1, 0⊕1 = 1, 1⊕1 = 0. The value 1101 results from converting in the wrong direction.",
+  "test": true
+ },
+ {
+  "id": "p2u02-184",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "Adding 0111 and 0010 as 4-bit 2's complement numbers gives",
+  "options": [
+   "1001 without overflow",
+   "1000 with overflow",
+   "0001 with carry",
+   "1001 with overflow"
+  ],
+  "answer": "D",
+  "why": "7+2 = 9 is outside -8 to 7. The two positive numbers give a negative sign bit.",
+  "test": true
+ },
+ {
+  "id": "p2u02-200",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The largest positive number in 16-bit 2's complement is",
+  "options": [
+   "32767",
+   "65535",
+   "32768",
+   "16383"
+  ],
+  "answer": "A",
+  "why": "2¹⁵-1. The value 65535 is for unsigned numbers.",
+  "test": true
+ },
+ {
+  "id": "p2u02-206",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "The minimum Hamming distance needed to correct 3 errors is",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "7"
+  ],
+  "answer": "D",
+  "why": "2t+1 = 7. A distance of 4 only detects 3 errors.",
+  "test": true
+ },
+ {
+  "id": "p2u02-211",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "(A3)₁₆ − (5C)₁₆ =",
+  "options": [
+   "(51)₁₆",
+   "(57)₁₆",
+   "(4B)₁₆",
+   "(47)₁₆"
+  ],
+  "answer": "D",
+  "why": "163 − 92 = 71 = 4 × 16 + 7.",
+  "test": true
+ },
+ {
+  "id": "p2u02-239",
+  "topic": "paper-2/unit-02/04-data-representation",
+  "q": "What is 4AC0 ⊕ B53F in hexadecimal?",
+  "options": [
+   "AACB",
+   "0000",
+   "FFFF",
+   "ABCD"
+  ],
+  "answer": "C",
+  "why": "1. 4AC0 = 0100 1010 1100 0000\n2. B53F = 1011 0101 0011 1111\n3. Every pair of bits differs, so every result bit is 1: **FFFF**"
+ },
+ {
+  "id": "p2u02-081",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "label": "Micro-operations",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Register transfer | **I** | R1 ← R1 ∧ R2 |\n| **B** | Arithmetic | **II** | R2 ← R1 |\n| **C** | Logic | **III** | R3 ← R1 + R2 |\n| **D** | Shift | **IV** | R1 ← shl R1 |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "D",
+  "why": "One such step is done in one clock pulse."
+ },
+ {
+  "id": "p2u02-082",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "label": "Arithmetic shift",
+  "q": "The 8-bit register holds 11010100 in two's complement. What does it hold after an arithmetic shift right?",
+  "options": [
+   "10101000",
+   "11101010",
+   "11101011",
+   "01101010"
+  ],
+  "answer": "B",
+  "why": "The sign bit stays and is copied: −44 becomes −22."
+ },
+ {
+  "id": "p2u02-083",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "label": "Common bus",
+  "q": "16 registers of 32 bits share a bus made of multiplexers. How many multiplexers are needed and of which size?",
+  "options": [
+   "32 of size 32 × 1",
+   "16 of size 32 × 1",
+   "32 of size 16 × 1",
+   "16 of size 16 × 1"
+  ],
+  "answer": "C",
+  "why": "One for each bit, with one input for each register."
+ },
+ {
+  "id": "p2u02-084",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "label": "Selective clear",
+  "q": "A = 1011 and B = 0110. Which bits stay in A if the 1s of B clear them (A ∧ B′)?",
+  "options": [
+   "0010",
+   "1101",
+   "1111",
+   "1001"
+  ],
+  "answer": "D",
+  "why": "B′ = 1001 and 1011 ∧ 1001 = 1001."
+ },
+ {
+  "id": "p2u02-085",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "label": "Logic micro-operation",
+  "q": "Register A holds 1010 and B holds 1100. After the selective-complement operation on A with B, A holds",
+  "options": [
+   "0110",
+   "1000",
+   "1110",
+   "0010"
+  ],
+  "answer": "A",
+  "why": "Selective complement inverts the bits of A where B has 1. That is A XOR B = 0110. OR (selective set) would give 1110.\n\n"
+ },
+ {
+  "id": "p2u02-188",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "q": "The 8-bit 2's complement of 00101100 is",
+  "options": [
+   "10101100",
+   "11010100",
+   "11010011",
+   "01010100"
+  ],
+  "answer": "B",
+  "why": "Invert to 11010011 and add 1. Stopping at 11010011 gives only the 1's complement.",
+  "test": true
+ },
+ {
+  "id": "p2u02-249",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "q": "R1 = 1010 and R2 = 1100. What do they hold after R1 ← R1 ⊕ R2?",
+  "options": [
+   "R1 = 1010, R2 = 1100",
+   "R1 = 0110, R2 = 1100",
+   "R1 = 0110, R2 = 0110",
+   "R1 = 1010, R2 = 0110"
+  ],
+  "answer": "B",
+  "why": "1. 1010 ⊕ 1100 = 0110, and it goes to R1.\n2. R2 is only read, so it stays 1100.\n\nThis is called **selective complement**: bits of R1 flip where R2 has 1."
+ },
+ {
+  "id": "p2u02-250",
+  "topic": "paper-2/unit-02/05-register-transfer-and-microoperations",
+  "q": "What does R3 ← R1 + R2′ + 1 mean?",
+  "options": [
+   "R1 plus the 2’s complement of R2 goes to R3",
+   "R1 plus R2, increased by 1, goes to R3",
+   "R1 plus the 1’s complement of R2 goes to R3",
+   "R1 plus R2 goes to R3"
+  ],
+  "answer": "A",
+  "why": "R2′ is the 1’s complement, and R2′ + 1 is the 2’s complement. So this is the subtraction **R1 − R2**."
+ },
+ {
+  "id": "p2u02-086",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Registers",
+  "q": "Match each register with its content.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | PC | **I** | The instruction being done |\n| **B** | IR | **II** | Address for the memory |\n| **C** | AR | **III** | Address of the next instruction |\n| **D** | AC | **IV** | Result of the calculation |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "The data register DR holds the operand from memory."
+ },
+ {
+  "id": "p2u02-087",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Fetch and execute",
+  "q": "Put the steps in order.\n\n- **A.** AR ← PC\n- **B.** Find the effective address\n- **C.** Execute\n- **D.** Decode the operation code\n- **E.** IR ← M[AR], PC ← PC + 1",
+  "options": [
+   "A, C, E, B, D",
+   "E, A, D, C, B",
+   "E, C, D, A, B",
+   "A, E, D, B, C"
+  ],
+  "answer": "D",
+  "why": "The effective address is needed only by instructions that use memory."
+ },
+ {
+  "id": "p2u02-088",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Stored program",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Instructions and data can lie in the same memory.\n- **Reason R:** Both are stored as binary words.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "This is the idea of the stored-program (von Neumann) computer."
+ },
+ {
+  "id": "p2u02-089",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Control unit",
+  "q": "Compared with a hardwired control unit, a microprogrammed one is",
+  "options": [
+   "easier to change but slower",
+   "faster but harder to change",
+   "slower and harder to change",
+   "faster and easier to change"
+  ],
+  "answer": "A",
+  "why": "Its control signals are read from a control memory, and this costs time."
+ },
+ {
+  "id": "p2u02-090",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Which register",
+  "q": "Which register holds the address of the instruction that will be fetched next?",
+  "options": [
+   "IR",
+   "AC",
+   "PC",
+   "MDR"
+  ],
+  "answer": "C",
+  "why": "IR holds the present instruction, and PC points to the next one."
+ },
+ {
+  "id": "p2u02-091",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Names",
+  "q": "Which pair is two names for the same register?",
+  "options": [
+   "PC and SP",
+   "MDR and MBR",
+   "IR and PC",
+   "AC and AR"
+  ],
+  "answer": "B",
+  "why": "Memory data register and memory buffer register are the same."
+ },
+ {
+  "id": "p2u02-092",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Trace",
+  "q": "PC = 300. Box 300 holds LDA 600 (load AC from 600) and box 600 holds 25. Each instruction takes one box. What are PC and AC after this instruction?",
+  "options": [
+   "PC = 301, AC = 25",
+   "PC = 300, AC = 600",
+   "PC = 601, AC = 25",
+   "PC = 301, AC = 600"
+  ],
+  "answer": "A",
+  "why": "The fetch adds 1 to PC. The execute step puts the contents of box 600 in AC."
+ },
+ {
+  "id": "p2u02-093",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Decode",
+  "q": "What happens in the decode step?",
+  "options": [
+   "The result is written to memory",
+   "The next instruction is copied to IR",
+   "The ALU adds two numbers",
+   "The control unit works out which operation the opcode asks for"
+  ],
+  "answer": "D",
+  "why": "Copying to IR is the fetch. The ALU works in the execute step."
+ },
+ {
+  "id": "p2u02-094",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Flags",
+  "q": "An 8-bit ALU adds 127 and 1. Which flags are set?",
+  "options": [
+   "Carry and zero",
+   "Zero and overflow",
+   "Carry only",
+   "Sign and overflow"
+  ],
+  "answer": "D",
+  "why": "The result is 1000 0000. The top bit is 1, and 128 does not fit in signed 8 bits. No carry leaves the top bit."
+ },
+ {
+  "id": "p2u02-095",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Carry or overflow",
+  "q": "An 8-bit ALU adds 200 and 100 as unsigned numbers. Which flag shows that the answer did not fit?",
+  "options": [
+   "Overflow",
+   "Carry",
+   "Sign",
+   "Parity"
+  ],
+  "answer": "B",
+  "why": "300 is more than 255. Carry is for unsigned numbers and overflow is for signed ones."
+ },
+ {
+  "id": "p2u02-096",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Comparing",
+  "q": "To find out if two registers hold equal numbers, the CPU subtracts them and tests the",
+  "options": [
+   "zero flag",
+   "parity flag",
+   "auxiliary carry flag",
+   "overflow flag"
+  ],
+  "answer": "A",
+  "why": "Equal numbers give the result 0, so Z = 1."
+ },
+ {
+  "id": "p2u02-097",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Size",
+  "q": "MAR has 16 bits and MDR has 8 bits. How large is the memory that the CPU can address?",
+  "options": [
+   "8 KB",
+   "16 KB",
+   "64 KB",
+   "128 KB"
+  ],
+  "answer": "C",
+  "why": "2¹⁶ = 65,536 boxes of 1 byte each."
+ },
+ {
+  "id": "p2u02-098",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Special registers",
+  "q": "Which register does **not** have one fixed job?",
+  "options": [
+   "Program counter",
+   "Instruction register",
+   "Stack pointer",
+   "R1"
+  ],
+  "answer": "D",
+  "why": "R1 is a general-purpose register: the program chooses what to keep in it."
+ },
+ {
+  "id": "p2u02-099",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Why registers",
+  "q": "What is the main reason for having registers in a CPU?",
+  "options": [
+   "They keep data when the power is off",
+   "They hold more data than main memory",
+   "They keep the data in use next to the ALU, so it is quick to reach",
+   "They cost less for each bit than main memory"
+  ],
+  "answer": "C",
+  "why": "Registers are small, costly and volatile, but they are the fastest memory."
+ },
+ {
+  "id": "p2u02-100",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Base and index",
+  "q": "A loop reads a[0], a[1], a[2], … with the same instruction. Which register changes at each step?",
+  "options": [
+   "Index register",
+   "Instruction register",
+   "Base register",
+   "Output register"
+  ],
+  "answer": "A",
+  "why": "The start of the array stays the same. The index grows by 1 each time."
+ },
+ {
+  "id": "p2u02-101",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Buses",
+  "q": "Which statement is correct?",
+  "options": [
+   "MAR is joined to the data bus",
+   "MDR is joined to the data bus",
+   "IR is joined to the address bus of memory",
+   "The flag register carries addresses"
+  ],
+  "answer": "B",
+  "why": "MAR sends the address on the address bus. MDR carries the word on the data bus."
+ },
+ {
+  "id": "p2u02-102",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "label": "Sizes",
+  "q": "How many bytes does each of the registers ESP and SI hold?",
+  "options": [
+   "4 and 2",
+   "2 and 4",
+   "4 and 4",
+   "8 and 2"
+  ],
+  "answer": "A",
+  "why": "The E marks the 32-bit form, so ESP has 4 bytes. SI has 16 bits, which is 2 bytes."
+ },
+ {
+  "id": "p2u02-180",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "In Mano's basic computer, which instruction is memory-reference?",
+  "options": [
+   "ISZ",
+   "CMA",
+   "INP",
+   "CLA"
+  ],
+  "answer": "A",
+  "why": "ISZ increments a memory word and skips if zero. CLA and CMA are register-reference and INP is input-output.",
+  "test": true
+ },
+ {
+  "id": "p2u02-183",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "Arrange the steps of an instruction cycle.<br>\nA. Decode the instruction, B. Fetch the instruction, C. Execute, D. Read the effective address",
+  "options": [
+   "B, D, A, C",
+   "B, A, D, C",
+   "D, B, A, C",
+   "A, B, D, C"
+  ],
+  "answer": "B",
+  "why": "The computer must decode before it knows whether an indirect address has to be read.",
+  "test": true
+ },
+ {
+  "id": "p2u02-243",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "Which computer joins the abilities of an analog and a digital computer?",
+  "options": [
+   "Analog computer",
+   "Digital computer",
+   "Hybrid computer",
+   "None of these"
+  ],
+  "answer": "C",
+  "why": "The analog part measures and the digital part calculates. An ICU monitor is an example."
+ },
+ {
+  "id": "p2u02-244",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "Which computer is usually used for weather forecasts and large scientific work?",
+  "options": [
+   "Mainframe",
+   "Supercomputer",
+   "Personal computer",
+   "Minicomputer"
+  ],
+  "answer": "B",
+  "why": "A forecast needs a huge number of calculations in a short time. A mainframe is made for very many transactions instead, as in a bank."
+ },
+ {
+  "id": "p2u02-245",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "Which computer was generally used in small businesses and scientific laboratories?",
+  "options": [
+   "Mainframe",
+   "Supercomputer",
+   "Personal computer",
+   "Minicomputer"
+  ],
+  "answer": "D",
+  "why": "A minicomputer, such as the PDP-11, served a department or a laboratory. Today small servers and PCs do this work, but the expected answer is minicomputer."
+ },
+ {
+  "id": "p2u02-248",
+  "topic": "paper-2/unit-02/06-basic-computer-organization",
+  "q": "Read these statements about how a processor carries out an instruction.\n\n- **P.** The program counter keeps the address of the next instruction\n- **Q.** The instruction register keeps the instruction that is to be carried out\n- **R.** The memory address register translates addresses\n- **S.** The data register does operations on the data\n- **T.** The clock produces the control signals that are needed\n\nWhich are true?",
+  "options": [
+   "P and Q only",
+   "R and S only",
+   "P, Q and T only",
+   "Q, R and S only"
+  ],
+  "answer": "C",
+  "why": "MAR only holds an address; the MMU translates. DR only holds data; the ALU works on it.\n\n**Be careful with T.** The answer marked in the class accepts it. More exactly, the **control unit** makes the control signals, and the clock gives their timing."
+ },
+ {
+  "id": "p2u02-103",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "label": "Assembler directives",
+  "q": "Which one is a pseudo-instruction, which gives no machine code?",
+  "options": [
+   "HLT",
+   "END",
+   "ADD",
+   "LDA"
+  ],
+  "answer": "B",
+  "why": "END and ORG only tell the assembler something."
+ },
+ {
+  "id": "p2u02-104",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "label": "Subroutines",
+  "q": "Which are true?\n\n- **A.** The return address must be saved at the call\n- **B.** A stack allows a subroutine to call itself\n- **C.** Each call copies the subroutine into the main program\n- **D.** Parameters can be passed in registers",
+  "options": [
+   "B, C and D only",
+   "A, B and C only",
+   "A, B and D only",
+   "B only"
+  ],
+  "answer": "C",
+  "why": "Copying the text at each use is what a **macro** does."
+ },
+ {
+  "id": "p2u02-105",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "label": "Microinstruction",
+  "q": "A control memory has 512 words. How many bits has the address of the next microinstruction?",
+  "options": [
+   "10",
+   "8",
+   "9",
+   "512"
+  ],
+  "answer": "C",
+  "why": "2⁹ = 512."
+ },
+ {
+  "id": "p2u02-106",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "label": "Two kinds of microcode",
+  "q": "Match each with its property.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Horizontal | **I** | Chooses the next address |\n| **B** | Vertical | **II** | Short words, needs decoders |\n| **C** | Control memory | **III** | Holds the microprogram |\n| **D** | Sequencer | **IV** | Long words, many signals at once |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-II, C-III, D-I",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "Horizontal microcode is quicker, vertical microcode saves memory."
+ },
+ {
+  "id": "p2u02-107",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "label": "Programming the basic computer",
+  "q": "In Mano's basic computer, a loop that runs a fixed number of times usually stores a negative count and tests it with",
+  "options": [
+   "BSA",
+   "CLA",
+   "STA",
+   "ISZ"
+  ],
+  "answer": "D",
+  "why": "ISZ (increment and skip if zero) adds 1 to the count and skips the branch back when it reaches 0. BSA calls a subroutine.\n\n"
+ },
+ {
+  "id": "p2u02-173",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "q": "**Assertion (A):** A hardwired control unit is generally faster than a microprogrammed one.<br>\n**Reason (R):** A microprogrammed unit must fetch microinstructions from control memory.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The additional control memory access is the main reason for the slower speed.",
+  "test": true
+ },
+ {
+  "id": "p2u02-207",
+  "topic": "paper-2/unit-02/07-assembly-and-microprogrammed-control",
+  "q": "In a microprogrammed control unit, horizontal microinstructions compared with vertical ones are",
+  "options": [
+   "Narrower with encoded fields",
+   "Always slower",
+   "Wider with more parallel control",
+   "Stored in cache only"
+  ],
+  "answer": "C",
+  "why": "Vertical ones are encoded and need decoding.",
+  "test": true
+ },
+ {
+  "id": "p2u02-108",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "label": "Stack machine",
+  "q": "How does a zero-address machine work out (A + B) × C?",
+  "options": [
+   "PUSH A, PUSH B, ADD, PUSH C, MUL",
+   "PUSH A, PUSH B, PUSH C, ADD, MUL",
+   "PUSH A, ADD, PUSH B, MUL, PUSH C",
+   "ADD A, B, MUL C"
+  ],
+  "answer": "A",
+  "why": "It is the postfix form A B + C ×."
+ },
+ {
+  "id": "p2u02-109",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "label": "Effective address",
+  "q": "The program counter (already moved on) is 804 and the relative address is −12. Which address is used?",
+  "options": [
+   "816",
+   "804",
+   "780",
+   "792"
+  ],
+  "answer": "D",
+  "why": "804 − 12 = 792."
+ },
+ {
+  "id": "p2u02-110",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "label": "RISC",
+  "q": "Which fit a RISC processor?\n\n- **A.** Only load and store use the memory\n- **B.** Many registers\n- **C.** Instructions of many different lengths\n- **D.** Easy to use with a pipeline",
+  "options": [
+   "A only",
+   "B and D only",
+   "A, B and D only",
+   "D only"
+  ],
+  "answer": "C",
+  "why": "Different lengths and many addressing modes are typical of CISC."
+ },
+ {
+  "id": "p2u02-111",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "label": "Flags",
+  "q": "Match each status flag with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Z | **I** | The result does not fit in two's complement |\n| **B** | S | **II** | The result is negative |\n| **C** | C | **III** | A carry left the highest bit |\n| **D** | V | **IV** | The result is 0 |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-II, C-III, D-I",
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "answer": "B",
+  "why": "Conditional jumps test these flags."
+ },
+ {
+  "id": "p2u02-171",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "In which addressing mode is the operand itself part of the instruction?",
+  "options": [
+   "Immediate",
+   "Indexed",
+   "Register indirect",
+   "Direct"
+  ],
+  "answer": "A",
+  "why": "Direct mode holds an address, not the operand. The other modes compute an address using a register.",
+  "test": true
+ },
+ {
+  "id": "p2u02-172",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "Match the mode with its use.<br>\nI. Relative, II. Indexed, III. Base register, IV. Zero-address (stack)<br>\na. Array access, b. Postfix evaluation, c. Position-independent branching, d. Program relocation",
+  "options": [
+   "I-c, II-a, III-d, IV-b",
+   "I-a, II-c, III-d, IV-b",
+   "I-d, II-a, III-b, IV-c",
+   "I-c, II-d, III-a, IV-b"
+  ],
+  "answer": "A",
+  "why": "Relative uses the PC, indexed scans arrays and the base register moves programs in memory.",
+  "test": true
+ },
+ {
+  "id": "p2u02-194",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "The addressing mode most suitable for accessing array elements in a loop is",
+  "options": [
+   "Direct",
+   "Immediate",
+   "Indexed",
+   "Implied"
+  ],
+  "answer": "C",
+  "why": "The index register changes in each step without changing the instruction.",
+  "test": true
+ },
+ {
+  "id": "p2u02-197",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "Consider the statements on RISC.<br>\nI. It mostly uses fixed-length instructions.<br>\nII. Memory is accessed only by load and store.<br>\nIII. It normally has fewer registers than CISC.",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "I, II and III",
+   "II and III only"
+  ],
+  "answer": "A",
+  "why": "RISC typically has many registers, so III is false.",
+  "test": true
+ },
+ {
+  "id": "p2u02-203",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "A 16-bit instruction uses 3 bits for the opcode, 1 bit for the mode and the rest for an address. The directly addressable memory is",
+  "options": [
+   "8192 words",
+   "2048 words",
+   "4096 words",
+   "65536 words"
+  ],
+  "answer": "C",
+  "why": "16-4 = 12 bits, 2¹² = 4096.",
+  "test": true
+ },
+ {
+  "id": "p2u02-212",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "An instruction has 32 bits: an operation code for 120 operations, two register fields for 64 registers, and an immediate value. How many bits has the immediate value?",
+  "options": [
+   "14",
+   "12",
+   "13",
+   "19"
+  ],
+  "answer": "C",
+  "why": "120 operations need 7 bits. Two registers need 2 × 6 = 12 bits. 32 − 7 − 12 = 13.",
+  "test": true
+ },
+ {
+  "id": "p2u02-213",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "Match each mode with its typical use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Immediate | **I** | Following a pointer |\n| **B** | Indexed | **II** | Short jumps in a loop |\n| **C** | Relative | **III** | Loading a constant |\n| **D** | Register indirect | **IV** | Walking through an array |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-IV, C-III, D-II"
+  ],
+  "answer": "C",
+  "why": "Relative mode adds a small number to the program counter, so the code still works at another place in memory.",
+  "test": true
+ },
+ {
+  "id": "p2u02-218",
+  "topic": "paper-2/unit-02/08-central-processing-unit",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A program often needs more instructions on a RISC machine than on a CISC machine.\n- **Reason R:** Each RISC instruction does only a small, simple piece of work.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "One complex CISC instruction may equal several simple ones. RISC gains because the simple ones run fast in a pipeline.",
+  "test": true
+ },
+ {
+  "id": "p2u02-112",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Pipeline time",
+  "q": "A pipeline has 6 stages of 5 ns each. How long do 95 instructions take without stalls?",
+  "options": [
+   "500 ns",
+   "505 ns",
+   "475 ns",
+   "2850 ns"
+  ],
+  "answer": "A",
+  "why": "(6 + 95 − 1) × 5 = 500."
+ },
+ {
+  "id": "p2u02-113",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Hazards",
+  "q": "Match each hazard with its cause.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Structural | **I** | A result is needed before it is ready |\n| **B** | Data | **II** | The target of a jump is not known yet |\n| **C** | Control | **III** | Two instructions need the same unit |\n| **D** | Forwarding | **IV** | Passes a result on early: a cure |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "D",
+  "why": "Branch prediction helps against control hazards."
+ },
+ {
+  "id": "p2u02-114",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Stalls",
+  "q": "The ideal CPI is 1. 25% of the instructions are loads, and 40% of the loads cause 1 stall. What is the real CPI?",
+  "options": [
+   "1.65",
+   "1.10",
+   "1.40",
+   "1.25"
+  ],
+  "answer": "B",
+  "why": "0.25 × 0.4 × 1 = 0.1 extra."
+ },
+ {
+  "id": "p2u02-115",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Flynn's classes",
+  "q": "Match each class with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | SISD | **I** | Vector or array processor |\n| **B** | SIMD | **II** | Classic one-processor computer |\n| **C** | MISD | **III** | Multicore computer |\n| **D** | MIMD | **IV** | Hardly ever built |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "A",
+  "why": "S is single and M is multiple; I is instruction and D is data."
+ },
+ {
+  "id": "p2u02-116",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Array processor",
+  "q": "An SIMD array processor has",
+  "options": [
+   "Many control units and one processing element",
+   "One control unit and many processing elements",
+   "One control unit and one processing element with a pipeline only",
+   "Many independent processors that run different programs"
+  ],
+  "answer": "B",
+  "why": "A single instruction is broadcast to all processing elements, and each works on its own data.\n\n"
+ },
+ {
+  "id": "p2u02-117",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "label": "Arithmetic pipeline",
+  "q": "What is the correct order of stages in a floating-point addition pipeline?",
+  "options": [
+   "Normalise, add mantissas, align mantissas, compare exponents",
+   "Add mantissas, compare exponents, align mantissas, normalise",
+   "Align mantissas, normalise, compare exponents, add mantissas",
+   "Compare exponents, align mantissas, add mantissas, normalise"
+  ],
+  "answer": "D",
+  "why": "Mantissas can be added only after the exponents are made equal. The result may then need normalising.\n\n"
+ },
+ {
+  "id": "p2u02-167",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "A 4-stage pipeline has a cycle time of 10 ns. The time to finish 50 instructions without stalls is",
+  "options": [
+   "500 ns",
+   "540 ns",
+   "2000 ns",
+   "530 ns"
+  ],
+  "answer": "D",
+  "why": "(4+50-1)×10 = 530. The value 2000 is without a pipeline.",
+  "test": true
+ },
+ {
+  "id": "p2u02-168",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "Which dependency can be removed by register renaming?",
+  "options": [
+   "Write after read (WAR)",
+   "A structural dependency",
+   "Read after write (RAW)",
+   "A control dependency"
+  ],
+  "answer": "A",
+  "why": "WAR and WAW are name dependencies. RAW is a true flow of data.",
+  "test": true
+ },
+ {
+  "id": "p2u02-169",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "60% of a program is made 3 times faster. The overall speedup is about",
+  "options": [
+   "2.5",
+   "1.8",
+   "3",
+   "1.67"
+  ],
+  "answer": "D",
+  "why": "1/(0.4+0.2) = 1.67. The value 2.5 is the limit when the improved part takes no time.",
+  "test": true
+ },
+ {
+  "id": "p2u02-182",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "A processor at 2 GHz with an average CPI of 2.5 has a rate of",
+  "options": [
+   "5000 MIPS",
+   "800 MIPS",
+   "500 MIPS",
+   "1250 MIPS"
+  ],
+  "answer": "B",
+  "why": "2000/2.5 = 800. Multiplying instead of dividing gives 5000.",
+  "test": true
+ },
+ {
+  "id": "p2u02-192",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "A pipelined processor has ideal CPI 1. If 20% of instructions are branches and each causes 3 stall cycles, the actual CPI is",
+  "options": [
+   "1.06",
+   "1.2",
+   "1.6",
+   "4"
+  ],
+  "answer": "C",
+  "why": "1 + 0.2×3 = 1.6.",
+  "test": true
+ },
+ {
+  "id": "p2u02-196",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "Which Flynn class best describes a processor array applying one instruction to many data items?",
+  "options": [
+   "SISD",
+   "SIMD",
+   "MIMD",
+   "MISD"
+  ],
+  "answer": "B",
+  "why": "One instruction stream controls multiple data streams.",
+  "test": true
+ },
+ {
+  "id": "p2u02-201",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "A 5-stage pipeline with 2 ns stages executes 200 instructions without stalls. The speedup over a 10 ns non-pipelined machine is about",
+  "options": [
+   "9.80",
+   "4.00",
+   "4.90",
+   "5.00"
+  ],
+  "answer": "C",
+  "why": "2000/((5+199)×2) = 2000/408 = 4.90, slightly below the limit of 5.",
+  "test": true
+ },
+ {
+  "id": "p2u02-214",
+  "topic": "paper-2/unit-02/09-pipelining-and-vector-processing",
+  "q": "Five stages take 8, 10, 6, 9 and 7 ns, and each latch adds 1 ns. Compared with a machine that needs 40 ns for each instruction, what is the speed-up for very many instructions?",
+  "options": [
+   "3.64",
+   "4.00",
+   "5.00",
+   "4.44"
+  ],
+  "answer": "A",
+  "why": "The clock follows the slowest stage: 10 + 1 = 11 ns. 40/11 ≈ 3.64.",
+  "test": true
+ },
+ {
+  "id": "p2u02-118",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Modes of transfer",
+  "q": "Match each mode with its behaviour.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Programmed I/O | **I** | Devices use memory addresses |\n| **B** | Interrupt-driven | **II** | The CPU keeps asking the device |\n| **C** | DMA | **III** | Blocks move without the CPU |\n| **D** | Memory-mapped I/O | **IV** | The device calls when it is ready |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "The last one is a way of addressing, not of moving data."
+ },
+ {
+  "id": "p2u02-119",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Cycle stealing",
+  "q": "In cycle stealing the DMA controller",
+  "options": [
+   "reads the registers of the CPU",
+   "changes the clock speed",
+   "takes the bus for one memory cycle at a time",
+   "stops the CPU for the whole transfer"
+  ],
+  "answer": "C",
+  "why": "Taking the bus for a whole block is called **burst mode**."
+ },
+ {
+  "id": "p2u02-120",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Serial line",
+  "q": "A line runs at 9600 baud. Each character uses 1 start bit, 8 data bits and 1 stop bit. How many characters pass in a second?",
+  "options": [
+   "1200",
+   "1066",
+   "9600",
+   "960"
+  ],
+  "answer": "D",
+  "why": "9600/10 = 960."
+ },
+ {
+  "id": "p2u02-121",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Interrupts",
+  "q": "Which are true?\n\n- **A.** In daisy chaining the device nearest to the CPU has the highest priority\n- **B.** A non-maskable interrupt cannot be switched off\n- **C.** In polling, special hardware finds the device\n- **D.** A vectored interrupt brings the address of its routine",
+  "options": [
+   "A, B and D only",
+   "A and B only",
+   "A, C and D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "In **polling**, software asks the devices one after another."
+ },
+ {
+  "id": "p2u02-122",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Serial communication",
+  "q": "An asynchronous line runs at 19,200 baud with 1 start bit, 7 data bits, 1 parity bit and 1 stop bit. The maximum rate in characters per second is",
+  "options": [
+   "19200",
+   "2400",
+   "2743",
+   "1920"
+  ],
+  "answer": "D",
+  "why": "Each character needs 1 + 7 + 1 + 1 = 10 bits, and 19,200/10 = 1920.\n\n"
+ },
+ {
+  "id": "p2u02-123",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "label": "Priority interrupt",
+  "q": "In a daisy-chain priority interrupt, the highest priority belongs to the device",
+  "options": [
+   "Nearest to the CPU on the acknowledge line",
+   "That asked for service first",
+   "With the fastest data rate",
+   "Farthest from the CPU on the acknowledge line"
+  ],
+  "answer": "A",
+  "why": "The acknowledge signal passes from device to device. The first one with a pending request stops it.\n\n"
+ },
+ {
+  "id": "p2u02-175",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "q": "In DMA transfer, the CPU",
+  "options": [
+   "Polls the device continuously",
+   "Is switched off until the program ends",
+   "Moves every word itself",
+   "Initialises the transfer and is informed when it ends"
+  ],
+  "answer": "D",
+  "why": "The DMA controller moves the block. Polling belongs to programmed I/O.",
+  "test": true
+ },
+ {
+  "id": "p2u02-193",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "q": "In which I/O method does the processor waste the most time checking device status?",
+  "options": [
+   "Programmed I/O",
+   "I/O through a channel processor",
+   "DMA",
+   "Interrupt-driven I/O"
+  ],
+  "answer": "A",
+  "why": "It polls continuously. The other methods free the processor.",
+  "test": true
+ },
+ {
+  "id": "p2u02-195",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "q": "Daisy chaining gives the highest priority to the device",
+  "options": [
+   "With the largest buffer",
+   "Farthest from the CPU",
+   "Added last",
+   "Closest to the CPU"
+  ],
+  "answer": "D",
+  "why": "It receives the acknowledge signal first.",
+  "test": true
+ },
+ {
+  "id": "p2u02-215",
+  "topic": "paper-2/unit-02/10-input-output-organization",
+  "q": "Put the steps of a DMA transfer in order.\n\n- **A.** CPU gives the controller the address and the count\n- **B.** Data moves between device and memory\n- **C.** Controller interrupts the CPU at the end\n- **D.** Controller asks for the bus\n- **E.** CPU lets go of the bus",
+  "options": [
+   "A, C, E, B, D",
+   "A, D, B, E, C",
+   "D, B, E, A, C",
+   "A, D, E, B, C"
+  ],
+  "answer": "D",
+  "why": "The CPU is needed only at the start and at the end. That is the gain of DMA.",
+  "test": true
+ },
+ {
+  "id": "p2u02-124",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Average time",
+  "q": "A cache answers in 4 ns with a hit rate of 95%. A miss costs 60 ns more. What is the average time?",
+  "options": [
+   "5 ns",
+   "7 ns",
+   "6.8 ns",
+   "64 ns"
+  ],
+  "answer": "B",
+  "why": "4 + 0.05 × 60 = 7 ns."
+ },
+ {
+  "id": "p2u02-125",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Address bits",
+  "q": "How many address and data lines has a 64K × 8 memory?",
+  "options": [
+   "6 and 8",
+   "16 and 3",
+   "16 and 8",
+   "64 and 8"
+  ],
+  "answer": "C",
+  "why": "64K = 2¹⁶ places, each with 8 bits."
+ },
+ {
+  "id": "p2u02-126",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Chips",
+  "q": "How many 4K × 4 chips make a 32K × 8 memory?",
+  "options": [
+   "8",
+   "4",
+   "32",
+   "16"
+  ],
+  "answer": "D",
+  "why": "8 times as many words and 2 times as wide: 8 × 2 = 16."
+ },
+ {
+  "id": "p2u02-127",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Set-associative",
+  "q": "A 4-way cache has 256 blocks of 16 bytes. Addresses have 24 bits. How many tag bits are there?",
+  "options": [
+   "16",
+   "14",
+   "12",
+   "10"
+  ],
+  "answer": "B",
+  "why": "256/4 = 64 sets: 6 bits. Offset: 4 bits. 24 − 6 − 4 = 14."
+ },
+ {
+  "id": "p2u02-128",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Mapping",
+  "q": "Match each way of placing blocks with its fact.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Direct | **I** | Any line inside one set |\n| **B** | Fully associative | **II** | Memory is updated when the line leaves |\n| **C** | Set-associative | **III** | Any line, needs many comparators |\n| **D** | Write-back | **IV** | Exactly one possible line |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-IV, B-II, C-I, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "The last one is a way of writing, not of placing."
+ },
+ {
+  "id": "p2u02-129",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Speed",
+  "q": "Order these from quickest to slowest.\n\n- **A.** Magnetic disk\n- **B.** L1 cache\n- **C.** Main memory\n- **D.** Register",
+  "options": [
+   "D, B, C, A",
+   "C, D, B, A",
+   "A, B, C, D",
+   "C, B, D, A"
+  ],
+  "answer": "A",
+  "why": "The quicker a memory is, the smaller and dearer it is."
+ },
+ {
+  "id": "p2u02-130",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "RAM and ROM",
+  "q": "Which statements are true?\n\n- **A.** DRAM must be refreshed\n- **B.** SRAM is quicker than DRAM\n- **C.** DRAM needs more transistors for each bit than SRAM\n- **D.** EEPROM keeps its data without power",
+  "options": [
+   "A only",
+   "All of them",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "A DRAM bit needs one transistor and a capacitor. An SRAM bit needs about six transistors."
+ },
+ {
+  "id": "p2u02-131",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Locality",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A small cache can answer most memory requests.\n- **Reason R:** Cache memory is usually built from SRAM.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for A is locality: programs use the same and neighbouring addresses again soon."
+ },
+ {
+  "id": "p2u02-132",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Memory interleaving",
+  "q": "A memory has 8 modules with low-order interleaving. Address 45 (decimal) lies in module",
+  "options": [
+   "6",
+   "5",
+   "0",
+   "4"
+  ],
+  "answer": "B",
+  "why": "Low-order interleaving uses address mod 8, and 45 mod 8 = 5. Neighbouring addresses go to different modules, which suits vector processing.\n\n"
+ },
+ {
+  "id": "p2u02-133",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Volatile",
+  "q": "Which memory is primary **and** non-volatile?",
+  "options": [
+   "DRAM",
+   "Cache",
+   "Hard disk",
+   "ROM"
+  ],
+  "answer": "D",
+  "why": "The CPU reaches ROM directly, and it keeps its data without power. A hard disk is secondary."
+ },
+ {
+  "id": "p2u02-134",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Erasing",
+  "q": "Which chip is erased with ultraviolet light?",
+  "options": [
+   "PROM",
+   "EPROM",
+   "EEPROM",
+   "Flash"
+  ],
+  "answer": "B",
+  "why": "PROM cannot be erased. EEPROM and flash are erased with electricity."
+ },
+ {
+  "id": "p2u02-135",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Cache levels",
+  "q": "In a usual multicore processor, which cache is shared by all the cores?",
+  "options": [
+   "L1 I",
+   "L1 D",
+   "L3",
+   "None of them"
+  ],
+  "answer": "C",
+  "why": "Each core has its own L1, and usually its own L2."
+ },
+ {
+  "id": "p2u02-136",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Capacity",
+  "q": "A hard disk has 2 platters with both sides used, 500 tracks on each surface, 100 sectors in a track and 512 bytes in a sector. What is its capacity?",
+  "options": [
+   "102,400,000 bytes",
+   "51,200,000 bytes",
+   "25,600,000 bytes",
+   "204,800,000 bytes"
+  ],
+  "answer": "A",
+  "why": "4 surfaces × 500 × 100 × 512 = 102,400,000. Using 2 instead of 4 gives the common wrong answer."
+ },
+ {
+  "id": "p2u02-137",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Cylinder",
+  "q": "What is a cylinder in a hard disk?",
+  "options": [
+   "One ring on one surface",
+   "The same track on all surfaces",
+   "A group of sectors in one track",
+   "The motor that turns the platters"
+  ],
+  "answer": "B",
+  "why": "All its tracks can be read without moving the arm."
+ },
+ {
+  "id": "p2u02-138",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Optical",
+  "q": "Which disc can be written only once by the user?",
+  "options": [
+   "CD-ROM",
+   "CD-RW",
+   "DVD-RW",
+   "CD-R"
+  ],
+  "answer": "D",
+  "why": "R means recordable once, RW means rewritable, and ROM is written in the factory."
+ },
+ {
+  "id": "p2u02-139",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Blu-ray",
+  "q": "Why does a Blu-ray disc hold more than a DVD of the same size?",
+  "options": [
+   "Its laser has a shorter wavelength",
+   "It spins without a motor",
+   "It uses magnets",
+   "It has no pits"
+  ],
+  "answer": "A",
+  "why": "405 nm against 650 nm: smaller pits, closer together."
+ },
+ {
+  "id": "p2u02-140",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Access",
+  "q": "Which storage has sequential access?",
+  "options": [
+   "Hard disk",
+   "RAM",
+   "Magnetic tape",
+   "ROM"
+  ],
+  "answer": "C",
+  "why": "To reach an item, the tape must pass all the items before it."
+ },
+ {
+  "id": "p2u02-141",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Last address",
+  "q": "A memory has 48K boxes, and the first address is 0000. What is the last address in hexadecimal?",
+  "options": [
+   "BFFF",
+   "C000",
+   "4800",
+   "FFFF"
+  ],
+  "answer": "A",
+  "why": "48K = 3 × 16K = 3 × 4000 = C000 in hexadecimal. The last address is one less: BFFF."
+ },
+ {
+  "id": "p2u02-142",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Chips",
+  "q": "How many 64K × 1 chips are needed for 512 KB?",
+  "options": [
+   "8",
+   "16",
+   "64",
+   "128"
+  ],
+  "answer": "C",
+  "why": "512K × 8 bits ÷ 64K bits = 8 × 8 = 64. The answer 8 forgets that a byte has 8 bits."
+ },
+ {
+  "id": "p2u02-143",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "TLB tag",
+  "q": "Virtual addresses have 36 bits, a page is 4 KB, and the TLB has 128 entries and is 2-way set associative. How many tag bits are there?",
+  "options": [
+   "24",
+   "18",
+   "17",
+   "12"
+  ],
+  "answer": "B",
+  "why": "Offset 12, so the page number has 24 bits. Sets: 128 ÷ 2 = 64 = 2⁶. Tag = 24 − 6 = 18."
+ },
+ {
+  "id": "p2u02-144",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Units",
+  "q": "Using powers of 2, one exabyte is how many terabytes?",
+  "options": [
+   "2¹⁰",
+   "2²⁰",
+   "2³⁰",
+   "2⁴⁰"
+  ],
+  "answer": "B",
+  "why": "TB to PB to EB is 2 steps of 2¹⁰ each, so 2²⁰."
+ },
+ {
+  "id": "p2u02-145",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "What moves",
+  "q": "Which match is right for register–cache, cache–main memory and main memory–disk?",
+  "options": [
+   "Page, block, word",
+   "Block, word, page",
+   "Word, page, block",
+   "Word, block, page"
+  ],
+  "answer": "D",
+  "why": "The unit grows as you go down: word, then block, then page."
+ },
+ {
+  "id": "p2u02-146",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "label": "Order of size",
+  "q": "Which order goes from the smallest to the largest usual capacity?",
+  "options": [
+   "CD, 3.5-inch floppy, DVD, Blu-ray",
+   "3.5-inch floppy, CD, DVD, Blu-ray",
+   "3.5-inch floppy, DVD, CD, Blu-ray",
+   "CD, DVD, Blu-ray, 3.5-inch floppy"
+  ],
+  "answer": "B",
+  "why": "1.44 MB, 700 MB, 4.7 GB and 25 GB."
+ },
+ {
+  "id": "p2u02-166",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A 128 KB, 4-way set-associative cache has 32-byte blocks and 32-bit byte addresses. The number of tag bits is",
+  "options": [
+   "19",
+   "15",
+   "17",
+   "12"
+  ],
+  "answer": "C",
+  "why": "Sets = 2¹⁷/(2⁵×2²) = 2¹⁰. Tag = 32-10-5 = 17. A direct-mapped cache would have 15.",
+  "test": true
+ },
+ {
+  "id": "p2u02-170",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "How many 4K × 8 chips are needed for a 32K × 16 memory?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": "C",
+  "why": "8 groups for words and 2 chips each for width give 16.",
+  "test": true
+ },
+ {
+  "id": "p2u02-174",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "**Assertion (A):** Increasing associativity while keeping cache size fixed reduces compulsory misses.<br>\n**Reason (R):** Compulsory misses occur on the first reference to a block.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Associativity reduces conflict misses, not compulsory ones. R defines compulsory misses.",
+  "test": true
+ },
+ {
+  "id": "p2u02-185",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Which statements about caches are correct?<br>\nI. Write-back uses a dirty bit.<br>\nII. Direct mapping needs a replacement policy.<br>\nIII. Sequential instruction fetch benefits from spatial locality.",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answer": "D",
+  "why": "In direct mapping each block has one possible line, so there is no choice to make.",
+  "test": true
+ },
+ {
+  "id": "p2u02-187",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A cache has hit ratio 0.95 and access time 10 ns; on a miss, the total time is 110 ns. The average access time is",
+  "options": [
+   "60 ns",
+   "20 ns",
+   "104.5 ns",
+   "15 ns"
+  ],
+  "answer": "D",
+  "why": "0.95×10 + 0.05×110 = 9.5+5.5 = 15 ns. The 110 ns already includes the cache access.",
+  "test": true
+ },
+ {
+  "id": "p2u02-191",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A direct-mapped cache has 64 lines and block size 16 bytes. Byte address 1200 maps to line",
+  "options": [
+   "75",
+   "12",
+   "10",
+   "11"
+  ],
+  "answer": "D",
+  "why": "Block = ⌊1200/16⌋ = 75; 75 mod 64 = 11.",
+  "test": true
+ },
+ {
+  "id": "p2u02-202",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A cache has hit time 1 ns, miss rate 4% and miss penalty 50 ns. The average memory access time is",
+  "options": [
+   "1.04 ns",
+   "2 ns",
+   "51 ns",
+   "3 ns"
+  ],
+  "answer": "D",
+  "why": "1 + 0.04×50 = 3. Leaving out the hit time gives 2.",
+  "test": true
+ },
+ {
+  "id": "p2u02-204",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Which write policy keeps main memory always up to date?",
+  "options": [
+   "Write-back",
+   "Write-through",
+   "Write-behind with a dirty bit",
+   "No-write"
+  ],
+  "answer": "B",
+  "why": "Every write goes to the next level. Write-back delays it.",
+  "test": true
+ },
+ {
+  "id": "p2u02-216",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "L1 takes 2 ns and hits 90% of the time. L2 takes 10 ns and hits 80% of the rest. Memory takes 100 ns. Each level is searched only after the one before it fails. What is the average time?",
+  "options": [
+   "4 ns",
+   "5 ns",
+   "3 ns",
+   "14 ns"
+  ],
+  "answer": "B",
+  "why": "2 + 0.1 × (10 + 0.2 × 100) = 2 + 0.1 × 30 = 5 ns.",
+  "test": true
+ },
+ {
+  "id": "p2u02-255",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Put these in order from the smallest to the largest capacity: **P** L3 cache, **Q** L1 cache, **R** CPU registers, **S** L2 cache.",
+  "options": [
+   "R, S, Q, P",
+   "R, P, Q, S",
+   "R, Q, S, P",
+   "P, R, S, Q"
+  ],
+  "answer": "C",
+  "why": "Registers, then L1, L2, L3. Size grows as we move away from the CPU."
+ },
+ {
+  "id": "p2u02-257",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Read these statements.\n\n- **P.** DRAM must be refreshed because it keeps bits in capacitors\n- **Q.** SRAM needs no refresh because it uses flip-flops, not capacitors\n- **R.** DRAM is faster than SRAM because it is used less often\n- **S.** DRAM suits main memory better because more bits fit on a chip\n\nWhich answer is right?",
+  "options": [
+   "All four are true",
+   "P, Q and S are true; R is false",
+   "Only P and Q are true",
+   "P and S are true; Q and R are false"
+  ],
+  "answer": "B",
+  "why": "R is false: SRAM is faster. DRAM wins on size and price, so it is used for main memory."
+ },
+ {
+  "id": "p2u02-258",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Which is the basic unit for the CPU, the cache and the main memory, in this order?",
+  "options": [
+   "Block, word, page",
+   "Word, block, page",
+   "Page, word, block",
+   "Block, page, word"
+  ],
+  "answer": "B",
+  "why": "The CPU works on a word, the cache is filled block by block, and main memory is managed in pages."
+ },
+ {
+  "id": "p2u02-259",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A computer has a 16-bit address and data bus. Its RAM chips are 4K × 8 bits. How many chips give 64 KB?",
+  "options": [
+   "32",
+   "16",
+   "64",
+   "8"
+  ],
+  "answer": "B",
+  "why": "1. One chip holds 4K × 1 byte = 4 KB.\n2. 64 ÷ 4 = **16 chips**.\n\n**Trap:** the 16-bit data bus does not change the number. It only makes two chips work side by side."
+ },
+ {
+  "id": "p2u02-260",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Virtual addresses have 32 bits and a page is 4 KB. The TLB has 128 entries and is 4-way set associative. What is the smallest size of its tag?",
+  "options": [
+   "13 bits",
+   "20 bits",
+   "11 bits",
+   "15 bits"
+  ],
+  "answer": "D",
+  "why": "1. Page offset: 4 KB = 2¹², so 12 bits.\n2. Page number: 32 − 12 = 20 bits.\n3. Sets: 128 ÷ 4 = 32 = 2⁵, so 5 bits.\n4. Tag: 20 − 5 = **15 bits**."
+ },
+ {
+  "id": "p2u02-261",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "How many 32K × 1 RAM chips are needed for 256 KB?",
+  "options": [
+   "8",
+   "128",
+   "64",
+   "32"
+  ],
+  "answer": "C",
+  "why": "(256K × 8 bits) ÷ (32K × 1 bit) = 8 × 8 = **64**. The first 8 is for the size, and the second 8 is for the bits in a byte."
+ },
+ {
+  "id": "p2u02-262",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "The last address of a memory that starts at 0000 is FFFF. How many boxes does it have?",
+  "options": [
+   "32K",
+   "16K",
+   "64K",
+   "1K"
+  ],
+  "answer": "C",
+  "why": "FFFF is 65,535. Counting starts at 0, so there are 65,536 = 2¹⁶ = 64K boxes."
+ },
+ {
+  "id": "p2u02-263",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "In powers of 2, how many gigabytes are in 1 terabyte and in 1 exabyte?",
+  "options": [
+   "2¹⁰ and 2¹⁶",
+   "2¹⁰ and 2²⁰",
+   "2¹⁰ and 2²⁴",
+   "2¹⁰ and 2³⁰"
+  ],
+  "answer": "D",
+  "why": "GB → TB → PB → EB. TB is one step (2¹⁰) and EB is three steps (2³⁰)."
+ },
+ {
+  "id": "p2u02-264",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Put these in order from the fastest to the slowest: **P** hard disk, **Q** main memory, **R** CD-ROM, **S** CPU registers, **T** cache.",
+  "options": [
+   "S, T, P, Q, R",
+   "P, R, Q, S, T",
+   "T, S, Q, P, R",
+   "S, T, Q, P, R"
+  ],
+  "answer": "D",
+  "why": "Registers, cache, RAM, hard disk, CD-ROM."
+ },
+ {
+  "id": "p2u02-265",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "In SI units, one exabyte is",
+  "options": [
+   "10¹⁸ bytes",
+   "1 zettabyte ÷ 1000",
+   "1 petabyte × 1000",
+   "All of these"
+  ],
+  "answer": "D",
+  "why": "PB = 10¹⁵, EB = 10¹⁸ and ZB = 10²¹ bytes. Each step is 1000."
+ },
+ {
+  "id": "p2u02-266",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Put these in order of growing access time: **P** SSD, **Q** optical disc, **R** DRAM, **S** SRAM, **T** registers.",
+  "options": [
+   "S, R, P, Q, T",
+   "Q, S, R, P, T",
+   "P, T, Q, S, R",
+   "T, S, R, P, Q"
+  ],
+  "answer": "D",
+  "why": "Growing access time means from the fastest to the slowest: registers, SRAM, DRAM, SSD, optical disc."
+ },
+ {
+  "id": "p2u02-267",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "A page is found in main memory 40% of the time, and this takes 15 ns. Otherwise it is read from secondary memory in 120 ns. What is the average access time?",
+  "options": [
+   "105 ns",
+   "68 ns",
+   "75 ns",
+   "78 ns"
+  ],
+  "answer": "D",
+  "why": "0.4 × 15 + 0.6 × 120 = 6 + 72 = **78 ns**.\n\nHere 120 ns is taken as the whole time of a miss. The number is only for practice: a real disk is far slower."
+ },
+ {
+  "id": "p2u02-268",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "How many address lines does an 8 KB memory chip need?",
+  "options": [
+   "8",
+   "13",
+   "16",
+   "24"
+  ],
+  "answer": "B",
+  "why": "8 KB = 2³ × 2¹⁰ = 2¹³ boxes of one byte, so 13 address lines. It also has 8 data lines."
+ },
+ {
+  "id": "p2u02-269",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Each memory word has 4 bytes, and an address of a word has 16 bits. How large is the memory in bytes?",
+  "options": [
+   "2¹⁵",
+   "2¹⁸",
+   "2⁸",
+   "None of these"
+  ],
+  "answer": "B",
+  "why": "2¹⁶ words × 2² bytes = 2¹⁸ bytes, which is 256 KB."
+ },
+ {
+  "id": "p2u02-270",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Main memory takes 250 ns. A cache with a 90% hit ratio brings the average down to 34 ns. How fast is the cache?",
+  "options": [
+   "10 ns",
+   "12 ns",
+   "15 ns",
+   "20 ns"
+  ],
+  "answer": "A",
+  "why": "1. 34 = 0.9 × c + 0.1 × 250\n2. 34 − 25 = 9 = 0.9 × c\n3. c = **10 ns**\n\nHere a miss is taken to cost 250 ns in total."
+ },
+ {
+  "id": "p2u02-271",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "How many 128 × 8 RAM chips give 2048 bytes?",
+  "options": [
+   "2",
+   "8",
+   "4",
+   "16"
+  ],
+  "answer": "D",
+  "why": "One chip holds 128 bytes, and 2048 ÷ 128 = 16."
+ },
+ {
+  "id": "p2u02-272",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "How many 1024 × 1 RAM chips give 16 KB?",
+  "options": [
+   "8",
+   "16",
+   "1024",
+   "128"
+  ],
+  "answer": "D",
+  "why": "16 chips for the size and 8 for the bits in a byte: 16 × 8 = 128."
+ },
+ {
+  "id": "p2u02-273",
+  "topic": "paper-2/unit-02/11-memory-hierarchy",
+  "q": "Match each memory with its description.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Dynamic RAM | **I** | Non-volatile, and the user can program it |\n| **B** | PROM | **II** | Non-volatile store for digital data, with random access |\n| **C** | Hard disk | **III** | Each cell has one capacitor and one transistor |\n| **D** | Static RAM | **IV** | Keeps its data as long as it has power |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-I, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "D",
+  "why": "Start with the sure ones: DRAM is the capacitor cell and static RAM keeps its data while powered. PROM is the one that can be programmed.\n\nMost books call a hard disk **direct access**, not fully random, but this is the best match here."
+ },
+ {
+  "id": "p2u02-147",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "label": "Connections",
+  "q": "Match each network with its property.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Shared bus | **I** | Small switches in several steps |\n| **B** | Crossbar | **II** | Any free pair can talk, but it is costly |\n| **C** | Hypercube | **III** | 2ⁿ nodes with n neighbours each |\n| **D** | Multistage network | **IV** | Cheap, but only one transfer at a time |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "The Omega network is a multistage network."
+ },
+ {
+  "id": "p2u02-148",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "label": "Amdahl",
+  "q": "90% of a program can run in parallel. What is the speed-up with 9 processors?",
+  "options": [
+   "10",
+   "8.1",
+   "5",
+   "9"
+  ],
+  "answer": "C",
+  "why": "1/(0.1 + 0.9/9) = 1/0.2 = 5."
+ },
+ {
+  "id": "p2u02-149",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "label": "Memory of multiprocessors",
+  "q": "Which are true?\n\n- **A.** In UMA, all memory is equally far from every processor\n- **B.** In NUMA, the own memory is quicker\n- **C.** In a loosely coupled system all processors share one memory\n- **D.** Private caches can cause coherence problems",
+  "options": [
+   "A, B and D only",
+   "A only",
+   "D only",
+   "A, C and D only"
+  ],
+  "answer": "A",
+  "why": "Loosely coupled processors have their own memory and send messages."
+ },
+ {
+  "id": "p2u02-150",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "label": "Test and set",
+  "q": "Why must \"test and set\" be one step that cannot be divided?",
+  "options": [
+   "So that the clock can be slower",
+   "So that the program becomes shorter",
+   "So that two processors cannot both see the lock free",
+   "So that the cache is emptied"
+  ],
+  "answer": "C",
+  "why": "Between a separate test and a separate set, another processor could slip in."
+ },
+ {
+  "id": "p2u02-179",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "q": "A hypercube of 64 processors has a diameter of",
+  "options": [
+   "32",
+   "6",
+   "63",
+   "8"
+  ],
+  "answer": "B",
+  "why": "64 = 2⁶, and two nodes differ in at most 6 address bits.",
+  "test": true
+ },
+ {
+  "id": "p2u02-181",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "q": "In the MESI protocol, a block that is clean and present in only one cache is in state",
+  "options": [
+   "Modified",
+   "Invalid",
+   "Exclusive",
+   "Shared"
+  ],
+  "answer": "C",
+  "why": "Modified would be dirty. Shared may be in several caches.",
+  "test": true
+ },
+ {
+  "id": "p2u02-205",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "q": "The number of 2 × 2 switches in an 8 × 8 Omega network is",
+  "options": [
+   "12",
+   "8",
+   "24",
+   "64"
+  ],
+  "answer": "A",
+  "why": "3 stages of 4 switches. The value 64 is for a crossbar.",
+  "test": true
+ },
+ {
+  "id": "p2u02-217",
+  "topic": "paper-2/unit-02/12-multiprocessors",
+  "q": "Which statements are true?\n\n- **A.** With snooping, every cache watches the shared bus\n- **B.** A directory suits systems with very many processors\n- **C.** Write-invalidate sends the new value to all other caches\n- **D.** Two processors that use different words of the same block can still disturb each other",
+  "options": [
+   "A, B and D only",
+   "A and B only",
+   "B only",
+   "A, B and C only"
+  ],
+  "answer": "A",
+  "why": "Write-**invalidate** cancels the other copies. Write-**update** sends the new value. The last effect is called false sharing.",
+  "test": true
+ },
+ {
+  "id": "p2u02-151",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Binary to octal",
+  "q": "The binary number 11010110 in octal is",
+  "options": [
+   "326",
+   "653",
+   "D6",
+   "316"
+  ],
+  "answer": "A",
+  "why": "Group in 3s from the right: 011 010 110 = 3 2 6. D6 is the hexadecimal form."
+ },
+ {
+  "id": "p2u02-152",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Decimal to hexadecimal",
+  "q": "The decimal number 1000 in hexadecimal is",
+  "options": [
+   "3E0",
+   "3D8",
+   "3E8",
+   "4E8"
+  ],
+  "answer": "C",
+  "why": "1000 ÷ 16 = 62, remainder 8. So it ends in 8. 62 ÷ 16 = 3, remainder 14 = E. The answer is 3E8."
+ },
+ {
+  "id": "p2u02-153",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Hexadecimal to octal",
+  "q": "The hexadecimal number 2BC in octal is",
+  "options": [
+   "1274",
+   "700",
+   "1264",
+   "2574"
+  ],
+  "answer": "A",
+  "why": "0010 1011 1100 = 001 010 111 100 = 1 2 7 4. 700 is the decimal value."
+ },
+ {
+  "id": "p2u02-154",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Last digit",
+  "q": "The octal form of the decimal number 98,765 ends in",
+  "options": [
+   "7",
+   "5",
+   "3",
+   "1"
+  ],
+  "answer": "B",
+  "why": "Only the last three digits matter: 765 ÷ 8 = 95, remainder 5."
+ },
+ {
+  "id": "p2u02-155",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Fraction",
+  "q": "The decimal number 0.40625 in binary is",
+  "options": [
+   "0.01011",
+   "0.01101",
+   "0.10110",
+   "0.01001"
+  ],
+  "answer": "B",
+  "why": "0.40625 = 13/32 = 8/32 + 4/32 + 1/32 = 1/4 + 1/8 + 1/32. So the 2nd, 3rd and 5th places are 1."
+ },
+ {
+  "id": "p2u02-156",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Grouping after the point",
+  "q": "The binary number 0.11 in hexadecimal is",
+  "options": [
+   "0.3",
+   "0.6",
+   "0.C",
+   "0.B"
+  ],
+  "answer": "C",
+  "why": "After the point add zeros on the right: 0.1100 = 0.C. In decimal it is 0.75 = 12/16."
+ },
+ {
+  "id": "p2u02-157",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Unknown base",
+  "q": "(123) in base b equals 38 in decimal. What is b?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": "D",
+  "why": "b² + 2b + 3 = 38, so b² + 2b = 35 and b = 5. All the digits are below 5."
+ },
+ {
+  "id": "p2u02-158",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Largest number",
+  "q": "Which number is the largest?",
+  "options": [
+   "1011010 in base 2",
+   "133 in base 8",
+   "5C in base 16",
+   "90 in base 10"
+  ],
+  "answer": "C",
+  "why": "In decimal they are 90, 91, 92 and 90."
+ },
+ {
+  "id": "p2u02-159",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Endless fraction",
+  "q": "Which decimal fraction has an endless binary form?",
+  "options": [
+   "0.625",
+   "0.2",
+   "0.75",
+   "0.03125"
+  ],
+  "answer": "B",
+  "why": "0.2 = 1/5, and 5 is not a power of 2. The others are 5/8, 3/4 and 1/32."
+ },
+ {
+  "id": "p2u02-160",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Hexadecimal addition",
+  "q": "In hexadecimal, 7B + 4E is",
+  "options": [
+   "C9",
+   "BA",
+   "B9",
+   "CA"
+  ],
+  "answer": "A",
+  "why": "B + E = 11 + 14 = 25 = 16 + 9: write 9, carry 1. 7 + 4 + 1 = 12 = C. Check: 123 + 78 = 201."
+ },
+ {
+  "id": "p2u02-161",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Zeros at the end",
+  "q": "A binary number ends in exactly four zeros. Which statement is always true?",
+  "options": [
+   "Its last octal digit is 4",
+   "It divides by 32",
+   "Its last hexadecimal digit is 8",
+   "It divides by 16 but not by 32"
+  ],
+  "answer": "D",
+  "why": "The last four bits are 0, so it divides by 2⁴. The fifth bit from the right is 1, so it does not divide by 2⁵. Its last octal and hexadecimal digits are both 0."
+ },
+ {
+  "id": "p2u02-162",
+  "topic": "paper-2/unit-02/13-number-system-conversions",
+  "label": "Statements",
+  "q": "Statement I: Every octal digit can be written in three bits. Statement II: To change octal to hexadecimal, two bits can be grouped at a time.",
+  "options": [
+   "Both are true",
+   "I is true, II is false",
+   "I is false, II is true",
+   "Both are false"
+  ],
+  "answer": "B",
+  "why": "One hexadecimal digit needs four bits, so the bits must be grouped in fours."
+ }
+]

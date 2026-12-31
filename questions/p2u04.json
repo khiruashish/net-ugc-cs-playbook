@@ -1,0 +1,1575 @@
+[
+ {
+  "id": "p2u04-001",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "label": "Why a DBMS?",
+  "q": "Which are advantages of a DBMS over simple files?\n\n- **A.** Less repeated data\n- **B.** Several users can work safely at the same time\n- **C.** No need for any backup\n- **D.** Access rights can be set",
+  "options": [
+   "D only",
+   "A, B and C only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "A DBMS makes backup and recovery easier, but not needless."
+ },
+ {
+  "id": "p2u04-002",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "label": "Languages",
+  "q": "Match each language with its job.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | DDL | **I** | Describes the storage |\n| **B** | DML | **II** | Defines tables |\n| **C** | DCL | **III** | Gives and takes rights |\n| **D** | SDL | **IV** | Changes and reads rows |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "SQL covers most of these jobs in one language."
+ },
+ {
+  "id": "p2u04-003",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "label": "Schema and instance",
+  "q": "The present content of a database at one moment is its",
+  "options": [
+   "model",
+   "view",
+   "instance",
+   "schema"
+  ],
+  "answer": "C",
+  "why": "The schema changes rarely, the instance all the time."
+ },
+ {
+  "id": "p2u04-004",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "label": "Design phases",
+  "q": "Put the phases of database design in order.\n\n- **A.** Collect the requirements\n- **B.** Logical design (tables)\n- **C.** Physical design (files and indexes)\n- **D.** Conceptual design (ER diagram)",
+  "options": [
+   "A, D, B, C",
+   "D, A, B, C",
+   "C, D, A, B",
+   "B, D, A, C"
+  ],
+  "answer": "A",
+  "why": "Between the second and the third phase the DBMS is chosen."
+ },
+ {
+  "id": "p2u04-059",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "q": "Changing the conceptual schema without changing external schemas is",
+  "options": [
+   "Referential integrity",
+   "Physical data independence",
+   "Data abstraction at view level only",
+   "Logical data independence"
+  ],
+  "answer": "D",
+  "why": "Physical independence concerns changes of the internal schema.",
+  "test": true
+ },
+ {
+  "id": "p2u04-104",
+  "topic": "paper-2/unit-04/01-database-concepts-and-architecture",
+  "q": "Match each idea with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | External level | **I** | What one group of users sees |\n| **B** | Conceptual level | **II** | How data lies on the disk |\n| **C** | Internal level | **III** | The whole database without storage details |\n| **D** | Physical data independence | **IV** | Storage can change, the conceptual level stays |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "B",
+  "why": "**Logical** data independence means that the conceptual level can change while the users' views stay.",
+  "test": true
+ },
+ {
+  "id": "p2u04-005",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Natural join size",
+  "q": "R(A, B) has 40 rows and S(B, C) has 12 rows. B is the primary key of S, and a non-null foreign key in R. How many rows does the natural join have?",
+  "options": [
+   "52",
+   "40",
+   "480",
+   "12"
+  ],
+  "answer": "B",
+  "why": "Each row of R finds exactly one partner in S, so the join has as many rows as R."
+ },
+ {
+  "id": "p2u04-006",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Outer join",
+  "q": "Table X has keys 1, 2, 3, 4. Table Y has keys 3, 4, 5. How many rows has the full outer join on the key?",
+  "options": [
+   "2",
+   "12",
+   "7",
+   "5"
+  ],
+  "answer": "D",
+  "why": "Two keys match (3, 4). Add the lonely rows 1, 2 from X and 5 from Y: 2 + 2 + 1 = 5."
+ },
+ {
+  "id": "p2u04-007",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Tables from an ER diagram",
+  "q": "Two entity sets E and F are linked by a many-to-many relationship that has one attribute. What is the smallest number of tables?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": "C",
+  "why": "One table for E, one for F and one for the relationship, which holds both keys and its attribute."
+ },
+ {
+  "id": "p2u04-008",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Keys",
+  "q": "Which statements are true?\n\n- **A.** Every candidate key is a superkey\n- **B.** Every superkey is a candidate key\n- **C.** A table can have several candidate keys\n- **D.** A primary key may contain a null value",
+  "options": [
+   "A and D only",
+   "C and D only",
+   "A and C only",
+   "B and C only"
+  ],
+  "answer": "C",
+  "why": "A candidate key is a smallest superkey. One candidate key becomes the primary key, which can never be null."
+ },
+ {
+  "id": "p2u04-009",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Attributes",
+  "q": "Match each kind of attribute with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Composite | **I** | Languages a person speaks |\n| **B** | Multivalued | **II** | Full name: first and last |\n| **C** | Derived | **III** | Years of service, from the joining date |\n| **D** | Key | **IV** | Employee number |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "A",
+  "why": "Derived values are worked out, so they are usually not stored."
+ },
+ {
+  "id": "p2u04-010",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Algebra signs",
+  "q": "Match each operation with its result.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Selection σ | **I** | Some of the rows |\n| **B** | Projection π | **II** | Same rows, new names |\n| **C** | Division ÷ | **III** | Some of the columns |\n| **D** | Renaming ρ | **IV** | Rows linked with **every** row of another table |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": "B",
+  "why": "Division answers questions with the word \"every\", such as students who took every course."
+ },
+ {
+  "id": "p2u04-011",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Division",
+  "q": "Took = {(s1, c1), (s1, c2), (s2, c1), (s3, c1), (s3, c2), (s3, c3)}. Need = {c1, c2}. What is Took ÷ Need?",
+  "options": [
+   "{s1}",
+   "{s3}",
+   "{s1, s2, s3}",
+   "{s1, s3}"
+  ],
+  "answer": "D",
+  "why": "s1 has both c1 and c2. s3 has both and one more, which is fine. s2 misses c2."
+ },
+ {
+  "id": "p2u04-012",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "label": "Foreign key",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A foreign key can never hold a null value.\n- **Reason R:** A foreign key value that is not null must exist in the table it refers to.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "A foreign key may be null unless NOT NULL is added. R states the rule correctly."
+ },
+ {
+  "id": "p2u04-063",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "q": "Which relational algebra operator is derived rather than basic?",
+  "options": [
+   "Projection",
+   "Set difference",
+   "Division",
+   "Cartesian product"
+  ],
+  "answer": "C",
+  "why": "Division can be written with projection, product and difference.",
+  "test": true
+ },
+ {
+  "id": "p2u04-079",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "q": "A 1:N relationship between Department (1) and Employee (N) without attributes is best mapped by",
+  "options": [
+   "Creating a table for each department",
+   "Placing the department key as a foreign key in Employee",
+   "Merging both into one table",
+   "Placing the employee key in Department"
+  ],
+  "answer": "B",
+  "why": "Each employee has at most one department. The reverse would need several values in one field.",
+  "test": true
+ },
+ {
+  "id": "p2u04-087",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "q": "The relational algebra expression π_name(σ_age>30(Emp)) returns",
+  "options": [
+   "Names of employees older than 30, without duplicates",
+   "All details of employees older than 30",
+   "Ages of all employees",
+   "Names of all employees"
+  ],
+  "answer": "A",
+  "why": "Selection filters rows, then projection keeps names and removes duplicates.",
+  "test": true
+ },
+ {
+  "id": "p2u04-092",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "q": "A multivalued attribute in an ER diagram is mapped to",
+  "options": [
+   "A separate relation with the owner's key",
+   "A view",
+   "A foreign key in the same table",
+   "An index"
+  ],
+  "answer": "A",
+  "why": "It would otherwise break atomicity.",
+  "test": true
+ },
+ {
+  "id": "p2u04-096",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "q": "Relations R and S have 6 and 4 tuples. The Cartesian product has",
+  "options": [
+   "2 tuples",
+   "24 tuples",
+   "10 tuples",
+   "6 tuples"
+  ],
+  "answer": "B",
+  "why": "6×4. Ten would be the maximum for a union.",
+  "test": true
+ },
+ {
+  "id": "p2u04-111",
+  "topic": "paper-2/unit-04/02-data-modelling",
+  "passage": "**A small library**\n\nA library keeps three tables. The keys are mid for Member, bid for Book, and (mid, bid) for Loan.\n\n| mid | name | city |\n|---|---|---|\n| 1 | Asha | Pune |\n| 2 | Bala | Delhi |\n| 3 | Chitra | Pune |\n| 4 | Dev | Agra |\n\n| bid | title | subject |\n|---|---|---|\n| 10 | Atoms | Physics |\n| 20 | Graphs | Maths |\n| 30 | Sets | Maths |\n\n| mid | bid | days |\n|---|---|---|\n| 1 | 10 | 5 |\n| 1 | 20 | 7 |\n| 2 | 20 | 3 |\n| 3 | 20 | 9 |\n| 3 | 30 | 2 |",
+  "q": "Who has borrowed **every** book on Maths?",
+  "options": [
+   "Asha, Bala and Chitra",
+   "Asha and Chitra",
+   "Nobody",
+   "Chitra only"
+  ],
+  "answer": "D",
+  "why": "The Maths books are 20 and 30. Asha and Bala have only 20. This is the division operation.",
+  "test": true
+ },
+ {
+  "id": "p2u04-013",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "Count",
+  "q": "Column bonus holds 100, NULL, 300, NULL, 200. What do COUNT(\\*) and AVG(bonus) give?",
+  "options": [
+   "3 and 120",
+   "5 and 200",
+   "3 and 200",
+   "5 and 120"
+  ],
+  "answer": "B",
+  "why": "COUNT(\\*) counts rows. AVG leaves out NULLs: 600/3 = 200."
+ },
+ {
+  "id": "p2u04-014",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "WHERE or HAVING",
+  "q": "Which query lists departments with more than 10 workers?",
+  "options": [
+   "`SELECT dept FROM emp HAVING dept > 10`",
+   "`SELECT dept FROM emp GROUP BY dept WHERE COUNT(*) > 10`",
+   "`SELECT dept FROM emp GROUP BY dept HAVING COUNT(*) > 10`",
+   "`SELECT dept FROM emp WHERE COUNT(*) > 10 GROUP BY dept`"
+  ],
+  "answer": "C",
+  "why": "WHERE tests single rows before grouping. HAVING tests groups."
+ },
+ {
+  "id": "p2u04-015",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "SQL families",
+  "q": "Match each command with its family.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | CREATE | **I** | DML |\n| **B** | INSERT | **II** | DCL |\n| **C** | GRANT | **III** | DDL |\n| **D** | COMMIT | **IV** | TCL |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "DDL shapes tables, DML handles rows, DCL gives rights, TCL handles transactions."
+ },
+ {
+  "id": "p2u04-016",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "Removing things",
+  "q": "Match each command with its effect.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | DELETE | **I** | Removes one column |\n| **B** | TRUNCATE | **II** | Removes chosen rows |\n| **C** | DROP | **III** | Removes the table itself |\n| **D** | ALTER … DROP COLUMN | **IV** | Removes all rows, keeps the table |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "Only DELETE takes a WHERE part."
+ },
+ {
+  "id": "p2u04-017",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "UNION",
+  "q": "Which statements are true?\n\n- **A.** UNION removes repeated rows\n- **B.** UNION ALL keeps repeated rows\n- **C.** The two queries may have different numbers of columns\n- **D.** INTERSECT keeps rows found in both results",
+  "options": [
+   "A only",
+   "A, B and D only",
+   "B, C and D only",
+   "All of them"
+  ],
+  "answer": "B",
+  "why": "Both queries must have the same number of columns with matching types."
+ },
+ {
+  "id": "p2u04-018",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "Logical order",
+  "q": "In which order does SQL work out these parts of a query?\n\n- **A.** SELECT\n- **B.** WHERE\n- **C.** GROUP BY\n- **D.** HAVING\n- **E.** FROM",
+  "options": [
+   "E, C, D, A, B",
+   "D, B, C, A, E",
+   "E, B, C, D, A",
+   "C, E, D, B, A"
+  ],
+  "answer": "C",
+  "why": "SELECT is written first but worked out late. ORDER BY comes after it."
+ },
+ {
+  "id": "p2u04-019",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "Not equal to all",
+  "q": "Prices in shop S: 40, 55, 70. Which prices satisfy price > ALL (prices in S)?",
+  "options": [
+   "Those above 40",
+   "None, because ALL needs equality",
+   "Those above 55",
+   "Only those above 70"
+  ],
+  "answer": "D",
+  "why": "Larger than all means larger than the largest. > ANY would mean above 40."
+ },
+ {
+  "id": "p2u04-020",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "NULL",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** WHERE phone = NULL finds the rows without a phone number.\n- **Reason R:** Comparing anything with NULL gives \"unknown\", not true.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Use IS NULL. Because of the rule in R, \"= NULL\" never finds a row."
+ },
+ {
+  "id": "p2u04-021",
+  "topic": "paper-2/unit-04/03-sql",
+  "label": "SQL injection",
+  "q": "Which is the most direct defence against SQL injection?",
+  "options": [
+   "Adding an index to the login column",
+   "Parameterised queries",
+   "Hiding database error messages only",
+   "Encrypting the tables on disk"
+  ],
+  "answer": "B",
+  "why": "Parameters are treated as data and cannot become part of the command. The other steps do not stop the injected text from being run.\n\n"
+ },
+ {
+  "id": "p2u04-064",
+  "topic": "paper-2/unit-04/03-sql",
+  "q": "A table T has a column c with values 5, NULL, 5, 8. What does SELECT COUNT(DISTINCT c) FROM T return?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": "B",
+  "why": "NULL is ignored and duplicates count once, leaving 5 and 8.",
+  "test": true
+ },
+ {
+  "id": "p2u04-065",
+  "topic": "paper-2/unit-04/03-sql",
+  "q": "Which SQL clause filters groups after aggregation?",
+  "options": [
+   "HAVING",
+   "ORDER BY",
+   "WHERE",
+   "DISTINCT"
+  ],
+  "answer": "A",
+  "why": "WHERE works on rows before grouping. ORDER BY only sorts.",
+  "test": true
+ },
+ {
+  "id": "p2u04-080",
+  "topic": "paper-2/unit-04/03-sql",
+  "q": "Arrange the logical order of evaluation of an SQL query.<br>\nA. SELECT, B. WHERE, C. FROM, D. HAVING, E. GROUP BY, F. ORDER BY",
+  "options": [
+   "A, C, B, E, D, F",
+   "C, E, B, D, A, F",
+   "C, B, D, E, A, F",
+   "C, B, E, D, A, F"
+  ],
+  "answer": "D",
+  "why": "SELECT is written first but evaluated after grouping. HAVING needs groups, so GROUP BY comes before it.",
+  "test": true
+ },
+ {
+  "id": "p2u04-086",
+  "topic": "paper-2/unit-04/03-sql",
+  "q": "Which SQL query lists departments with more than 5 employees?",
+  "options": [
+   "SELECT dept, COUNT(\\*) FROM emp ORDER BY dept > 5",
+   "SELECT dept FROM emp HAVING dept > 5",
+   "SELECT dept FROM emp GROUP BY dept HAVING COUNT(\\*) > 5",
+   "SELECT dept FROM emp WHERE COUNT(\\*) > 5 GROUP BY dept"
+  ],
+  "answer": "C",
+  "why": "Aggregates cannot be used in WHERE, because rows are not grouped yet.",
+  "test": true
+ },
+ {
+  "id": "p2u04-097",
+  "topic": "paper-2/unit-04/03-sql",
+  "q": "In SQL, which condition finds rows where phone has no value?",
+  "options": [
+   "phone IS NULL",
+   "phone = NULL",
+   "phone = ''",
+   "phone LIKE NULL"
+  ],
+  "answer": "A",
+  "why": "A comparison with NULL using = gives UNKNOWN.",
+  "test": true
+ },
+ {
+  "id": "p2u04-108",
+  "topic": "paper-2/unit-04/03-sql",
+  "passage": "**A small library**\n\nA library keeps three tables. The keys are mid for Member, bid for Book, and (mid, bid) for Loan.\n\n| mid | name | city |\n|---|---|---|\n| 1 | Asha | Pune |\n| 2 | Bala | Delhi |\n| 3 | Chitra | Pune |\n| 4 | Dev | Agra |\n\n| bid | title | subject |\n|---|---|---|\n| 10 | Atoms | Physics |\n| 20 | Graphs | Maths |\n| 30 | Sets | Maths |\n\n| mid | bid | days |\n|---|---|---|\n| 1 | 10 | 5 |\n| 1 | 20 | 7 |\n| 2 | 20 | 3 |\n| 3 | 20 | 9 |\n| 3 | 30 | 2 |",
+  "q": "How many rows does this query give: SELECT \\* FROM Member NATURAL JOIN Loan WHERE city = 'Pune'?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": "B",
+  "why": "Asha (1) and Chitra (3) live in Pune. Each has two loans.",
+  "test": true
+ },
+ {
+  "id": "p2u04-109",
+  "topic": "paper-2/unit-04/03-sql",
+  "passage": "**A small library**\n\nA library keeps three tables. The keys are mid for Member, bid for Book, and (mid, bid) for Loan.\n\n| mid | name | city |\n|---|---|---|\n| 1 | Asha | Pune |\n| 2 | Bala | Delhi |\n| 3 | Chitra | Pune |\n| 4 | Dev | Agra |\n\n| bid | title | subject |\n|---|---|---|\n| 10 | Atoms | Physics |\n| 20 | Graphs | Maths |\n| 30 | Sets | Maths |\n\n| mid | bid | days |\n|---|---|---|\n| 1 | 10 | 5 |\n| 1 | 20 | 7 |\n| 2 | 20 | 3 |\n| 3 | 20 | 9 |\n| 3 | 30 | 2 |",
+  "q": "Which query finds the names of members without any loan?",
+  "options": [
+   "`SELECT name FROM Member NATURAL JOIN Loan WHERE bid = 0`",
+   "`SELECT name FROM Member, Loan WHERE Member.mid <> Loan.mid`",
+   "`SELECT name FROM Member WHERE mid NOT IN (SELECT mid FROM Loan)`",
+   "`SELECT name FROM Member WHERE mid IN (SELECT bid FROM Loan)`"
+  ],
+  "answer": "C",
+  "why": "The inner query lists members with loans, and NOT IN keeps the rest: Dev. Comparing with &lt;> pairs every member with other people's loans.",
+  "test": true
+ },
+ {
+  "id": "p2u04-110",
+  "topic": "paper-2/unit-04/03-sql",
+  "passage": "**A small library**\n\nA library keeps three tables. The keys are mid for Member, bid for Book, and (mid, bid) for Loan.\n\n| mid | name | city |\n|---|---|---|\n| 1 | Asha | Pune |\n| 2 | Bala | Delhi |\n| 3 | Chitra | Pune |\n| 4 | Dev | Agra |\n\n| bid | title | subject |\n|---|---|---|\n| 10 | Atoms | Physics |\n| 20 | Graphs | Maths |\n| 30 | Sets | Maths |\n\n| mid | bid | days |\n|---|---|---|\n| 1 | 10 | 5 |\n| 1 | 20 | 7 |\n| 2 | 20 | 3 |\n| 3 | 20 | 9 |\n| 3 | 30 | 2 |",
+  "q": "What does this query give: SELECT bid, SUM(days) FROM Loan GROUP BY bid HAVING COUNT(\\*) > 1?",
+  "options": [
+   "One row: 20, 19",
+   "One row: 20, 3",
+   "Two rows: 10, 5 and 30, 2",
+   "Three rows, one for each book"
+  ],
+  "answer": "A",
+  "why": "Only book 20 has more than one loan: 7 + 3 + 9 = 19 days.",
+  "test": true
+ },
+ {
+  "id": "p2u04-022",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Closure",
+  "q": "R(A, B, C, D, E) with A → B, B → C, CD → E. What is {A, D}⁺?",
+  "options": [
+   "{A, B, C, D, E}",
+   "{A, B, C, D}",
+   "{A, B, D, E}",
+   "{A, D}"
+  ],
+  "answer": "A",
+  "why": "A gives B, B gives C, and C with D gives E. So AD is a key."
+ },
+ {
+  "id": "p2u04-023",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Candidate keys",
+  "q": "R(P, Q, R, S) with P → Q, Q → P, P → R, R → S. How many candidate keys are there?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "C",
+  "why": "P gives Q, R, S. Q gives P and then everything. R and S cannot give P, so the keys are P and Q."
+ },
+ {
+  "id": "p2u04-024",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Highest normal form",
+  "q": "R(A, B, C) with key AB and also C → B. In which normal form is R at most?",
+  "options": [
+   "BCNF",
+   "3NF",
+   "1NF",
+   "2NF"
+  ],
+  "answer": "B",
+  "why": "C is not a superkey, so BCNF fails. But B is part of a key (prime), so 3NF holds."
+ },
+ {
+  "id": "p2u04-025",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Second normal form",
+  "q": "Marks(roll, subject, teacher, marks) has key (roll, subject), and subject → teacher. What is the problem?",
+  "options": [
+   "A partial dependency, so it is not in 2NF",
+   "A transitive dependency, so it is not in 3NF only",
+   "There is no problem",
+   "A multivalued dependency"
+  ],
+  "answer": "A",
+  "why": "teacher depends on only a part of the key."
+ },
+ {
+  "id": "p2u04-026",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Lossless join",
+  "q": "R(A, B, C) has only A → B. Which splits are lossless?\n\n- **A.** (A, B) and (A, C)\n- **B.** (A, B) and (B, C)\n- **C.** (A, C) and (B, C)",
+  "options": [
+   "All of them",
+   "B only",
+   "A and B only",
+   "A only"
+  ],
+  "answer": "D",
+  "why": "The common column must be a key of one part. A is a key of (A, B). B and C are not keys of anything here."
+ },
+ {
+  "id": "p2u04-027",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Normal forms",
+  "q": "Match each normal form with what it removes.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | 2NF | **I** | Transitive dependencies of non-key columns |\n| **B** | 3NF | **II** | Join dependencies that do not come from keys |\n| **C** | 4NF | **III** | Partial dependencies on a key |\n| **D** | 5NF | **IV** | Non-trivial multivalued dependencies |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "answer": "B",
+  "why": "Each step assumes that the earlier forms already hold."
+ },
+ {
+  "id": "p2u04-028",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "Steps of normalising",
+  "q": "Put the normal forms in order, from weakest to strongest.\n\n- **A.** BCNF\n- **B.** 1NF\n- **C.** 3NF\n- **D.** 2NF",
+  "options": [
+   "B, D, C, A",
+   "D, A, C, B",
+   "B, A, D, C",
+   "A, D, B, C"
+  ],
+  "answer": "A",
+  "why": "BCNF is a stricter 3NF. Then come 4NF and 5NF."
+ },
+ {
+  "id": "p2u04-029",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "label": "BCNF",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A table can be in 3NF but not in BCNF.\n- **Reason R:** Every dependency X → A that 3NF allows has a superkey as X.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "3NF also allows X → A when A is part of a candidate key. That exception is the only difference between the two."
+ },
+ {
+  "id": "p2u04-060",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "R(A, B, C, D) has A→B, B→C, C→D. The highest normal form of R is",
+  "options": [
+   "BCNF",
+   "1NF",
+   "3NF",
+   "2NF"
+  ],
+  "answer": "D",
+  "why": "The only key is A, a single attribute, so no partial dependency exists. B→C is transitive, so 3NF fails.",
+  "test": true
+ },
+ {
+  "id": "p2u04-061",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "R(A, B, C, D, E, F) has AB→C, C→D, D→E, E→F. The candidate key is",
+  "options": [
+   "A",
+   "ABC",
+   "C",
+   "AB"
+  ],
+  "answer": "D",
+  "why": "A and B never appear on a right side, and (AB)⁺ contains everything. ABC is a super key but not minimal.",
+  "test": true
+ },
+ {
+  "id": "p2u04-062",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "How many candidate keys does R(A, B, C) with A→B, B→C, C→A have?",
+  "options": [
+   "6",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": "C",
+  "why": "Each single attribute determines all others, so A, B and C are keys.",
+  "test": true
+ },
+ {
+  "id": "p2u04-066",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "**Assertion (A):** Every relation in BCNF is also in 3NF.<br>\n**Reason (R):** The 3NF definition allows every dependency that BCNF allows, plus those with a prime attribute on the right.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "BCNF is a stricter condition, which directly explains the inclusion.",
+  "test": true
+ },
+ {
+  "id": "p2u04-084",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "R(A, B, C, D) has AB→C, C→D, D→A. How many candidate keys does it have?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": "D",
+  "why": "B must be in each key: AB, BC and BD all determine everything.",
+  "test": true
+ },
+ {
+  "id": "p2u04-085",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "A relation is in 3NF but not in BCNF. Then it must have",
+  "options": [
+   "A repeating group",
+   "A dependency whose right side is prime and left side is not a super key",
+   "No candidate key",
+   "A partial dependency of a non-prime attribute"
+  ],
+  "answer": "B",
+  "why": "This is exactly what 3NF permits and BCNF forbids.",
+  "test": true
+ },
+ {
+  "id": "p2u04-094",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "R(A, B, C, D, E) has A→BC, CD→E, B→D, E→A. Which is NOT a candidate key?",
+  "options": [
+   "E",
+   "A",
+   "B",
+   "CD"
+  ],
+  "answer": "C",
+  "why": "B⁺ = BD only. A, E and CD (and BC) determine everything.",
+  "test": true
+ },
+ {
+  "id": "p2u04-095",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "q": "Decomposing R(A, B, C) with B→C into (A, B) and (B, C) is",
+  "options": [
+   "Lossless but not dependency preserving",
+   "Impossible",
+   "Lossy",
+   "Lossless and dependency preserving"
+  ],
+  "answer": "D",
+  "why": "The common attribute B is a key of (B, C), and B→C is kept in it.",
+  "test": true
+ },
+ {
+  "id": "p2u04-112",
+  "topic": "paper-2/unit-04/04-normalisation",
+  "passage": "**A small library**\n\nA library keeps three tables. The keys are mid for Member, bid for Book, and (mid, bid) for Loan.\n\n| mid | name | city |\n|---|---|---|\n| 1 | Asha | Pune |\n| 2 | Bala | Delhi |\n| 3 | Chitra | Pune |\n| 4 | Dev | Agra |\n\n| bid | title | subject |\n|---|---|---|\n| 10 | Atoms | Physics |\n| 20 | Graphs | Maths |\n| 30 | Sets | Maths |\n\n| mid | bid | days |\n|---|---|---|\n| 1 | 10 | 5 |\n| 1 | 20 | 7 |\n| 2 | 20 | 3 |\n| 3 | 20 | 9 |\n| 3 | 30 | 2 |",
+  "q": "The column title is added to Loan, so it becomes Loan(mid, bid, days, title). What is the highest normal form of the new table?",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "answer": "A",
+  "why": "bid alone decides title, and bid is only a part of the key (mid, bid). This partial dependency breaks 2NF.",
+  "test": true
+ },
+ {
+  "id": "p2u04-030",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "label": "ACID",
+  "q": "Match each property with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Atomicity | **I** | All or nothing |\n| **B** | Consistency | **II** | Transactions do not disturb each other |\n| **C** | Isolation | **III** | Results survive a crash |\n| **D** | Durability | **IV** | From one correct state to another |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-IV, C-I, D-III"
+  ],
+  "answer": "C",
+  "why": "The recovery part looks after the first and the last."
+ },
+ {
+  "id": "p2u04-031",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "label": "Conflict",
+  "q": "Which pair of operations is **in conflict**?",
+  "options": [
+   "T1 writes X, T2 writes Y",
+   "T1 reads X, T1 writes X",
+   "T1 reads X, T2 reads X",
+   "T1 reads X, T2 writes X"
+  ],
+  "answer": "D",
+  "why": "There must be different transactions, the same item and at least one write."
+ },
+ {
+  "id": "p2u04-032",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "label": "Serialisable?",
+  "q": "The schedule is r1(X), w2(X), w1(X). What is it?",
+  "options": [
+   "Conflict serialisable as T2, T1",
+   "Not conflict serialisable",
+   "Serial",
+   "Conflict serialisable as T1, T2"
+  ],
+  "answer": "B",
+  "why": "r1 before w2 gives T1 → T2, and w2 before w1 gives T2 → T1: a loop."
+ },
+ {
+  "id": "p2u04-033",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "label": "Problems",
+  "q": "Match each problem with its picture.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Dirty read | **I** | The same row changes between two reads |\n| **B** | Lost update | **II** | Two writers, and one result vanishes |\n| **C** | Unrepeatable read | **III** | Reading a value that is later taken back |\n| **D** | Phantom | **IV** | New rows appear between two reads |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "A",
+  "why": "Higher isolation levels remove these problems one by one."
+ },
+ {
+  "id": "p2u04-067",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "**Assertion (A):** Basic two-phase locking prevents all deadlocks.<br>\n**Reason (R):** Two-phase locking guarantees conflict serializability.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Two transactions may each hold a lock the other needs. Only the conservative form avoids deadlock.",
+  "test": true
+ },
+ {
+  "id": "p2u04-068",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "The schedule r1(A), w1(A), r2(A), w2(A), r1(B), w1(B), r2(B), w2(B) is",
+  "options": [
+   "Conflict serializable as T2, T1",
+   "Not conflict serializable",
+   "Serial",
+   "Conflict serializable as T1, T2"
+  ],
+  "answer": "D",
+  "why": "All conflicts go from T1 to T2, so there is no cycle. It is interleaved, so it is not serial.",
+  "test": true
+ },
+ {
+  "id": "p2u04-069",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "T2 reads a value written by T1 and commits before T1 commits. The schedule is",
+  "options": [
+   "Not recoverable",
+   "Strict",
+   "Cascadeless",
+   "Recoverable but not cascadeless"
+  ],
+  "answer": "A",
+  "why": "If T1 aborts, the committed T2 has used invalid data. Recoverability needs T1 to commit first.",
+  "test": true
+ },
+ {
+  "id": "p2u04-070",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "In the wound-wait scheme, an older transaction requesting an item held by a younger one",
+  "options": [
+   "Forces the younger one to roll back",
+   "Reads the old version",
+   "Waits",
+   "Is rolled back"
+  ],
+  "answer": "A",
+  "why": "The older transaction wounds the younger. Waiting would be the behaviour in wait-die.",
+  "test": true
+ },
+ {
+  "id": "p2u04-071",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "Match the property with the mechanism mainly responsible.<br>\nI. Isolation, II. Durability, III. Entity integrity<br>\na. Logging and recovery, b. NOT NULL unique primary key, c. Concurrency control",
+  "options": [
+   "I-b, II-a, III-c",
+   "I-a, II-c, III-b",
+   "I-c, II-a, III-b",
+   "I-c, II-b, III-a"
+  ],
+  "answer": "C",
+  "why": "Locks isolate, logs preserve committed results and primary-key rules give entity integrity.",
+  "test": true
+ },
+ {
+  "id": "p2u04-081",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "Which phase follows the voting phase in two-phase commit?",
+  "options": [
+   "Decision (commit or abort)",
+   "Growing",
+   "Validation",
+   "Shrinking"
+  ],
+  "answer": "A",
+  "why": "Growing and shrinking belong to two-phase locking.",
+  "test": true
+ },
+ {
+  "id": "p2u04-088",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "A transaction reads data written by another uncommitted transaction. This is",
+  "options": [
+   "A dirty read",
+   "An unrepeatable read",
+   "A phantom read",
+   "A deadlock"
+  ],
+  "answer": "A",
+  "why": "A phantom involves new rows; an unrepeatable read gives a changed value of committed data.",
+  "test": true
+ },
+ {
+  "id": "p2u04-089",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "A log contains a COMMIT record for T1 written after the last checkpoint, and none for T2, at the time of a crash. With immediate update, recovery must",
+  "options": [
+   "Ignore both",
+   "Redo T1 and undo T2",
+   "Undo T1 and redo T2",
+   "Undo both"
+  ],
+  "answer": "B",
+  "why": "Committed changes must survive and uncommitted ones must be removed.",
+  "test": true
+ },
+ {
+  "id": "p2u04-098",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "A schedule in which every transaction reads only items written by committed transactions is",
+  "options": [
+   "Always serial",
+   "Always deadlocked",
+   "Never recoverable",
+   "Cascadeless"
+  ],
+  "answer": "D",
+  "why": "Reading only committed data avoids cascading rollback.",
+  "test": true
+ },
+ {
+  "id": "p2u04-099",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "Under strict two-phase locking, exclusive locks are released",
+  "options": [
+   "Immediately after each write",
+   "Before the first read",
+   "At commit or abort",
+   "At the beginning of the shrinking phase only"
+  ],
+  "answer": "C",
+  "why": "This prevents others from reading uncommitted data.",
+  "test": true
+ },
+ {
+  "id": "p2u04-100",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "A precedence graph has edges T1→T2, T2→T3, T1→T3. An equivalent serial order is",
+  "options": [
+   "T2, T1, T3",
+   "T3, T2, T1",
+   "None, because of a cycle",
+   "T1, T2, T3"
+  ],
+  "answer": "D",
+  "why": "It is the topological order of an acyclic graph.",
+  "test": true
+ },
+ {
+  "id": "p2u04-105",
+  "topic": "paper-2/unit-04/05-transactions-and-concurrency",
+  "q": "Which statements are true?\n\n- **A.** Strict two-phase locking prevents cascading rollbacks\n- **B.** Basic two-phase locking can never deadlock\n- **C.** Timestamp ordering has no deadlocks\n- **D.** Every conflict-serialisable schedule is view-serialisable",
+  "options": [
+   "A, C and D only",
+   "B, C and D only",
+   "A, B and D only",
+   "A and C only"
+  ],
+  "answer": "A",
+  "why": "In two-phase locking, two transactions can each wait for the other's lock. With timestamps nobody waits for a lock.",
+  "test": true
+ },
+ {
+  "id": "p2u04-034",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "label": "Query processing",
+  "q": "Put the steps in order.\n\n- **A.** Choose a cheap plan\n- **B.** Turn it into relational algebra\n- **C.** Run the plan\n- **D.** Parse and check the query",
+  "options": [
+   "C, B, A, D",
+   "A, B, C, D",
+   "D, B, A, C",
+   "D, A, B, C"
+  ],
+  "answer": "C",
+  "why": "The third step is the work of the optimiser."
+ },
+ {
+  "id": "p2u04-035",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "label": "Heuristic",
+  "q": "Which rule usually makes a query quicker?",
+  "options": [
+   "Join the largest tables first",
+   "Do Cartesian products first",
+   "Do projections last",
+   "Do selections as early as possible"
+  ],
+  "answer": "D",
+  "why": "Early selection makes all later steps smaller."
+ },
+ {
+  "id": "p2u04-036",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "label": "Nested loops",
+  "q": "Table R has 40 blocks and S has 300 blocks. Block nested loops use one block for each. How many block reads are needed at least?",
+  "options": [
+   "12,300",
+   "12,040",
+   "12,000",
+   "340"
+  ],
+  "answer": "B",
+  "why": "Smaller table outside: 40 + 40 × 300 = 12,040."
+ },
+ {
+  "id": "p2u04-037",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "label": "Dense and sparse",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A sparse index can be used only if the file is ordered by the key.\n- **Reason R:** A sparse index has one entry for each block and not for each row.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The rows between two entries can be found only if they lie in order."
+ },
+ {
+  "id": "p2u04-072",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "q": "A B+ tree internal node of order p holds up to p child pointers. Block size is 512 B, key 8 B and pointer 6 B. The largest p is",
+  "options": [
+   "37",
+   "36",
+   "38",
+   "64"
+  ],
+  "answer": "A",
+  "why": "6p + 8(p-1) ≤ 512 gives p ≤ 520/14 = 37.1. Using 14p ≤ 512 gives 36, which counts one key too many.",
+  "test": true
+ },
+ {
+  "id": "p2u04-073",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "q": "A file can have at most how many clustering (or primary) indexes?",
+  "options": [
+   "Unlimited",
+   "One per attribute",
+   "Two",
+   "One"
+  ],
+  "answer": "D",
+  "why": "Records can be physically ordered in only one way. Secondary indexes can be many.",
+  "test": true
+ },
+ {
+  "id": "p2u04-090",
+  "topic": "paper-2/unit-04/06-query-processing-and-optimization",
+  "q": "A B+ tree is preferred over hashing for",
+  "options": [
+   "Exact match on one key only",
+   "Encrypting records",
+   "Range queries",
+   "Storing images"
+  ],
+  "answer": "C",
+  "why": "Linked leaves give keys in order. Hashing scatters neighbouring keys.",
+  "test": true
+ },
+ {
+  "id": "p2u04-038",
+  "topic": "paper-2/unit-04/07-enhanced-data-models",
+  "label": "Special databases",
+  "q": "Match each kind with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Temporal | **I** | Pictures, sound and films |\n| **B** | Spatial | **II** | Points, lines and areas on a map |\n| **C** | Deductive | **III** | Keeps the time when a fact was valid |\n| **D** | Multimedia | **IV** | Finds new facts by rules |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "C",
+  "why": "A geographic information system uses spatial data."
+ },
+ {
+  "id": "p2u04-039",
+  "topic": "paper-2/unit-04/07-enhanced-data-models",
+  "label": "Distributed databases",
+  "q": "Which are true?\n\n- **A.** Horizontal fragments hold some of the rows\n- **B.** Vertical fragments hold some of the columns and the key\n- **C.** Replication makes writing cheaper\n- **D.** Two-phase commit makes all sites decide the same",
+  "options": [
+   "A and D only",
+   "B only",
+   "B and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Replication speeds up reading, but every copy must be written."
+ },
+ {
+  "id": "p2u04-040",
+  "topic": "paper-2/unit-04/07-enhanced-data-models",
+  "label": "Datalog",
+  "q": "grand(X, Z) :- parent(X, Y), parent(Y, Z). With parent(a, b), parent(b, c) and parent(c, d), how many grand facts follow?",
+  "options": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "answer": "A",
+  "why": "grand(a, c) and grand(b, d)."
+ },
+ {
+  "id": "p2u04-041",
+  "topic": "paper-2/unit-04/07-enhanced-data-models",
+  "label": "Object-relational",
+  "q": "Which feature is typical of an **object-relational** database?",
+  "options": [
+   "Tables without rows",
+   "No use of SQL",
+   "Only plain numbers and texts",
+   "Own data types and inheritance of tables"
+  ],
+  "answer": "D",
+  "why": "It extends the relational model and keeps SQL."
+ },
+ {
+  "id": "p2u04-082",
+  "topic": "paper-2/unit-04/07-enhanced-data-models",
+  "q": "Consider the statements.<br>\nI. Vertical fragments are rebuilt with a join.<br>\nII. Horizontal fragments are rebuilt with a union.<br>\nIII. Deferred update needs undo after a crash.",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answer": "B",
+  "why": "Deferred update writes to the database only after commit, so uncommitted transactions need no undo.",
+  "test": true
+ },
+ {
+  "id": "p2u04-042",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Warehouse words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Fact table | **I** | Describes who, what, when and where |\n| **B** | Dimension table | **II** | Holds the measured numbers |\n| **C** | Star schema | **III** | Dimensions are split into further tables |\n| **D** | Snowflake schema | **IV** | One fact table with simple dimensions around it |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": "C",
+  "why": "A galaxy (fact constellation) has several fact tables."
+ },
+ {
+  "id": "p2u04-043",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Support",
+  "q": "Of 500 baskets, 60 hold bread and jam. What is the support of {bread, jam}?",
+  "options": [
+   "8.3%",
+   "12%",
+   "60%",
+   "30%"
+  ],
+  "answer": "B",
+  "why": "60/500 = 0.12."
+ },
+ {
+  "id": "p2u04-044",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Tasks of mining",
+  "q": "Match each task with a question.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Classification | **I** | Which customers are alike? |\n| **B** | Regression | **II** | What is bought together? |\n| **C** | Clustering | **III** | What will the house cost? |\n| **D** | Association | **IV** | Is this mail spam or not? |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV"
+  ],
+  "answer": "A",
+  "why": "The first two learn from examples with answers."
+ },
+ {
+  "id": "p2u04-045",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "k-means",
+  "q": "The points 2, 4, 10, 12 are grouped with the centres 3 and 6. What are the centres after one round?",
+  "options": [
+   "3 and 11",
+   "5.3 and 12",
+   "3 and 6",
+   "2 and 12"
+  ],
+  "answer": "A",
+  "why": "2 and 4 are nearer to 3, and 10 and 12 nearer to 6. The new means are 3 and 11."
+ },
+ {
+  "id": "p2u04-046",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Support vector machine",
+  "q": "A support vector machine chooses the separating hyperplane that",
+  "options": [
+   "Passes through the support vectors",
+   "Has the largest margin to the nearest points of the classes",
+   "Passes through the mean of all points",
+   "Has the smallest distance to all points"
+  ],
+  "answer": "B",
+  "why": "The nearest points are the support vectors. They lie on the edges of the margin, not on the hyperplane.\n\n"
+ },
+ {
+  "id": "p2u04-047",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "k-nearest neighbour",
+  "q": "The neighbours of a new point, from nearest to farthest, have classes A, B, B, A, A. The classes given by k = 3 and k = 5 are",
+  "options": [
+   "A and B",
+   "B and A",
+   "A and A",
+   "B and B"
+  ],
+  "answer": "B",
+  "why": "For k = 3 the votes are A, B, B. For k = 5 there are three A and two B.\n\n"
+ },
+ {
+  "id": "p2u04-048",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Hidden Markov model",
+  "q": "Which algorithm finds the most likely sequence of hidden states for a given series of observations?",
+  "options": [
+   "Viterbi",
+   "Apriori",
+   "Forward",
+   "Baum-Welch"
+  ],
+  "answer": "A",
+  "why": "The forward algorithm gives the probability of the observations and Baum-Welch learns the parameters. Apriori finds frequent item sets.\n\n"
+ },
+ {
+  "id": "p2u04-049",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "label": "Link analysis",
+  "q": "In PageRank, a link from page P gives page Q more rank when P",
+  "options": [
+   "Has a low rank and few outgoing links",
+   "Has a high rank and many outgoing links",
+   "Is longer than Q",
+   "Has a high rank and few outgoing links"
+  ],
+  "answer": "D",
+  "why": "A page divides its rank among its outgoing links, so each link from an important page with few links is worth more.\n\n"
+ },
+ {
+  "id": "p2u04-074",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "In 200 transactions, X occurs in 80, Y in 50, and both in 40. The confidence of X ⇒ Y is",
+  "options": [
+   "40%",
+   "50%",
+   "20%",
+   "80%"
+  ],
+  "answer": "B",
+  "why": "40/80 = 50%. The value 80% is the confidence of Y ⇒ X and 20% is the support.",
+  "test": true
+ },
+ {
+  "id": "p2u04-075",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "In a star schema, dimension tables are usually",
+  "options": [
+   "Larger than the fact table",
+   "Without keys",
+   "Fully normalised into sub-dimensions",
+   "Denormalised"
+  ],
+  "answer": "D",
+  "why": "Normalised dimensions make a snowflake schema. The fact table is normally the largest.",
+  "test": true
+ },
+ {
+  "id": "p2u04-076",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "Going from monthly sales to daily sales in OLAP is",
+  "options": [
+   "Slice",
+   "Roll-up",
+   "Drill-down",
+   "Pivot"
+  ],
+  "answer": "C",
+  "why": "It moves to finer detail. Roll-up is the reverse.",
+  "test": true
+ },
+ {
+  "id": "p2u04-083",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "k-means and DBSCAN are used for",
+  "options": [
+   "Regression",
+   "Clustering",
+   "Classification",
+   "Association"
+  ],
+  "answer": "B",
+  "why": "Both group unlabelled data. Classification needs labelled classes.",
+  "test": true
+ },
+ {
+  "id": "p2u04-091",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "In Apriori, if {bread, milk} is not frequent, then {bread, milk, eggs}",
+  "options": [
+   "Must be frequent",
+   "Cannot be frequent",
+   "May be frequent",
+   "Has higher support"
+  ],
+  "answer": "B",
+  "why": "Support never increases when items are added.",
+  "test": true
+ },
+ {
+  "id": "p2u04-101",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "Which OLAP operation selects one value of a single dimension, such as Year = 2025?",
+  "options": [
+   "Slice",
+   "Roll-up",
+   "Pivot",
+   "Drill-down"
+  ],
+  "answer": "A",
+  "why": "Dice would select ranges on two or more dimensions.",
+  "test": true
+ },
+ {
+  "id": "p2u04-103",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "A data warehouse is NOT",
+  "options": [
+   "Updated by each daily transaction in real time by definition",
+   "Integrated",
+   "Subject-oriented",
+   "Time-variant"
+  ],
+  "answer": "A",
+  "why": "Inmon's definition includes non-volatile, so it is loaded and read, not updated by each transaction.",
+  "test": true
+ },
+ {
+  "id": "p2u04-106",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "Match each operation with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Roll-up | **I** | From months to years |\n| **B** | Drill-down | **II** | From states to cities |\n| **C** | Slice | **III** | Years 2024–2025 **and** two chosen products |\n| **D** | Dice | **IV** | Only the year 2025 |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "D",
+  "why": "A slice fixes one dimension. A dice chooses ranges on two or more.",
+  "test": true
+ },
+ {
+  "id": "p2u04-107",
+  "topic": "paper-2/unit-04/08-data-warehousing-and-mining",
+  "q": "Of 1000 baskets, 300 have tea, 200 have biscuits and 120 have both. What is the lift of the rule tea → biscuits?",
+  "options": [
+   "0.4",
+   "0.6",
+   "2.0",
+   "1.2"
+  ],
+  "answer": "C",
+  "why": "Confidence = 120/300 = 0.4. Biscuits alone: 0.2. Lift = 0.4/0.2 = 2: tea buyers take biscuits twice as often as people in general.",
+  "test": true
+ },
+ {
+  "id": "p2u04-050",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "Vs of big data",
+  "q": "Match each V with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Volume | **I** | Tables, texts, pictures, sound |\n| **B** | Velocity | **II** | Data arrive quickly |\n| **C** | Variety | **III** | Can we trust the data? |\n| **D** | Veracity | **IV** | Very much data |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-III, C-I, D-IV",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "D",
+  "why": "Value is often named as the fifth V."
+ },
+ {
+  "id": "p2u04-051",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "HDFS blocks",
+  "q": "A file of 500 MB is stored in blocks of 128 MB with 3 copies. How many blocks are stored in all?",
+  "options": [
+   "4",
+   "15",
+   "12",
+   "9"
+  ],
+  "answer": "C",
+  "why": "500/128 needs 4 blocks, and 4 × 3 = 12."
+ },
+ {
+  "id": "p2u04-052",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "NoSQL kinds",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Key-value | **I** | Redis |\n| **B** | Document | **II** | Neo4j |\n| **C** | Wide column | **III** | MongoDB |\n| **D** | Graph | **IV** | Cassandra |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "B",
+  "why": "Graph databases are good for networks of friends."
+ },
+ {
+  "id": "p2u04-053",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "CAP",
+  "q": "During a break in the network, a distributed store must choose between",
+  "options": [
+   "reading and writing",
+   "partitions and copies",
+   "consistency and availability",
+   "speed and size"
+  ],
+  "answer": "C",
+  "why": "The break (P) has happened, so only one of C and A can be kept fully."
+ },
+ {
+  "id": "p2u04-054",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "Quorum",
+  "q": "A NoSQL store keeps 5 replicas and waits for 3 of them on each write. The smallest number of replicas to read, so that every read set meets every write set, is",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "5"
+  ],
+  "answer": "A",
+  "why": "R + W > N is needed: R + 3 > 5, so R = 3.\n\n"
+ },
+ {
+  "id": "p2u04-055",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "MapReduce",
+  "q": "In a word-count job, the main benefit of a combiner is that it",
+  "options": [
+   "Reduces the data sent from map tasks to reduce tasks",
+   "Removes the need for reduce tasks",
+   "Restarts failed map tasks",
+   "Sorts the input files before mapping"
+  ],
+  "answer": "A",
+  "why": "It adds counts locally on the map side, so fewer pairs cross the network.\n\n"
+ },
+ {
+  "id": "p2u04-056",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "HDFS",
+  "q": "A 500 MB file is stored in HDFS with a block size of 128 MB and a replication factor of 3. The total number of block replicas is",
+  "options": [
+   "15",
+   "12",
+   "4",
+   "3"
+  ],
+  "answer": "B",
+  "why": "500/128 needs 4 blocks (the last one is partly full), and 4 × 3 = 12.\n\n"
+ },
+ {
+  "id": "p2u04-057",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "NoSQL indexing",
+  "q": "A Bloom filter says that a key is absent from a file. Then the key is",
+  "options": [
+   "Certainly absent",
+   "Present in a neighbouring file",
+   "Probably absent",
+   "Certainly present"
+  ],
+  "answer": "A",
+  "why": "A Bloom filter can give a false positive but never a false negative (for a filter without deletions).\n\n"
+ },
+ {
+  "id": "p2u04-058",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "label": "Consistent hashing",
+  "q": "A store uses consistent hashing. When one node joins a cluster of n nodes, about what share of the keys has to move?",
+  "options": [
+   "1/(n + 1)",
+   "None",
+   "All of them",
+   "1/2"
+  ],
+  "answer": "A",
+  "why": "The new node takes over only its own part of the ring. With hash mod n, most keys would move.\n\n"
+ },
+ {
+  "id": "p2u04-077",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "q": "In HDFS, the location and names of file blocks are managed by the",
+  "options": [
+   "NodeManager",
+   "NameNode",
+   "DataNode",
+   "Reducer"
+  ],
+  "answer": "B",
+  "why": "DataNodes store the blocks. NodeManager belongs to YARN.",
+  "test": true
+ },
+ {
+  "id": "p2u04-078",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "q": "Which NoSQL system is a graph database?",
+  "options": [
+   "MongoDB",
+   "Cassandra",
+   "Neo4j",
+   "Redis"
+  ],
+  "answer": "C",
+  "why": "Redis is key-value, MongoDB document and Cassandra column-family.",
+  "test": true
+ },
+ {
+  "id": "p2u04-093",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "q": "Under a network partition, a system that rejects requests to avoid inconsistent answers prefers",
+  "options": [
+   "Durability over atomicity",
+   "Availability over consistency",
+   "Consistency over availability",
+   "Speed over storage"
+  ],
+  "answer": "C",
+  "why": "This is a CP choice in the CAP theorem.",
+  "test": true
+ },
+ {
+  "id": "p2u04-102",
+  "topic": "paper-2/unit-04/09-big-data-and-nosql",
+  "q": "In MapReduce, grouping of intermediate values by key takes place in",
+  "options": [
+   "Shuffle and sort",
+   "NameNode",
+   "Map",
+   "Input split"
+  ],
+  "answer": "A",
+  "why": "It happens between map and reduce.",
+  "test": true
+ }
+]

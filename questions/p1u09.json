@@ -1,0 +1,744 @@
+[
+ {
+  "id": "p1u09-001",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "label": "Global goals",
+  "q": "Match each Sustainable Development Goal with its number.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | No poverty | **I** | SDG 1 |\n| **B** | Quality education | **II** | SDG 6 |\n| **C** | Gender equality | **III** | SDG 5 |\n| **D** | Clean water and sanitation | **IV** | SDG 4 |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-IV, C-III, D-II"
+  ],
+  "answer": "D",
+  "why": "There are 17 goals. Climate action is number 13."
+ },
+ {
+  "id": "p1u09-002",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "label": "Millennium goals",
+  "q": "How many Millennium Development Goals were there (2000 to 2015)?",
+  "options": [
+   "10",
+   "15",
+   "17",
+   "8"
+  ],
+  "answer": "D",
+  "why": "They were followed by the 17 Sustainable Development Goals for 2015 to 2030."
+ },
+ {
+  "id": "p1u09-003",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "label": "Three pillars",
+  "q": "The three pillars of sustainable development are",
+  "options": [
+   "air, water and soil",
+   "state, market and family",
+   "environment, society and economy",
+   "past, present and future"
+  ],
+  "answer": "C",
+  "why": "A step is sustainable only if it can last in all three."
+ },
+ {
+  "id": "p1u09-004",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "label": "Human effects",
+  "q": "Which human activities lower the variety of species?\n\n- **A.** Clearing forests\n- **B.** Bringing in foreign species\n- **C.** Creating wildlife corridors\n- **D.** Overfishing",
+  "options": [
+   "A, B and D only",
+   "B and D only",
+   "D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "Corridors join separated habitats and help species."
+ },
+ {
+  "id": "p1u09-019",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "The definition of sustainable development in \"Our Common Future\" (1987) is associated with",
+  "options": [
+   "The Stockholm Conference",
+   "The Kyoto Protocol",
+   "The Club of Rome",
+   "The Brundtland Commission"
+  ],
+  "answer": "D",
+  "why": "Gro Harlem Brundtland chaired the commission. Stockholm was in 1972 and the Club of Rome sponsored \"The Limits to Growth\".",
+  "test": true
+ },
+ {
+  "id": "p1u09-020",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "How many goals and targets do the SDGs have?",
+  "options": [
+   "8 goals and 17 targets",
+   "17 goals and 169 targets",
+   "15 goals and 169 targets",
+   "17 goals and 196 targets"
+  ],
+  "answer": "B",
+  "why": "The MDGs had 8 goals. The number 196 is a digit reversal of 169.",
+  "test": true
+ },
+ {
+  "id": "p1u09-039",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "SDG 13 is about",
+  "options": [
+   "Affordable and clean energy",
+   "Climate action",
+   "Life below water",
+   "Clean water and sanitation"
+  ],
+  "answer": "B",
+  "why": "Life below water is 14, clean water 6 and energy 7.",
+  "test": true
+ },
+ {
+  "id": "p1u09-040",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "The impact equation I = PAT includes",
+  "options": [
+   "Population, affluence and technology",
+   "Pollution, area and time",
+   "Population, agriculture and temperature",
+   "Poverty, agriculture and trade"
+  ],
+  "answer": "A",
+  "why": "Environmental impact is the product of these three factors.",
+  "test": true
+ },
+ {
+  "id": "p1u09-043",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "The view that nature offers several opportunities and humans choose among them is",
+  "options": [
+   "Malthusianism",
+   "Ecofeminism",
+   "Environmental determinism",
+   "Possibilism"
+  ],
+  "answer": "D",
+  "why": "Determinism says nature controls human action. Malthus wrote on population and food supply.",
+  "test": true
+ },
+ {
+  "id": "p1u09-050",
+  "topic": "paper-1/unit-09/01-development-and-sdgs",
+  "q": "Which of these has 17 goals for the period up to 2030?",
+  "options": [
+   "The Kyoto Protocol",
+   "SDGs",
+   "MDGs",
+   "Agenda 21"
+  ],
+  "answer": "B",
+  "why": "The MDGs had 8 goals for 2000 to 2015.",
+  "test": true
+ },
+ {
+  "id": "p1u09-005",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "label": "Pollutants",
+  "q": "Match each pollutant with a main source or effect.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Carbon monoxide | **I** | Blocks the transport of oxygen in the blood |\n| **B** | Sulphur dioxide | **II** | Blue baby syndrome |\n| **C** | Nitrates in water | **III** | Acid rain |\n| **D** | Fluoride in water | **IV** | Damaged teeth and bones |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "answer": "B",
+  "why": "Carbon monoxide comes from burning with too little air."
+ },
+ {
+  "id": "p1u09-006",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "label": "Fine dust",
+  "q": "PM2.5 means particles with a diameter of up to",
+  "options": [
+   "2.5 millimetres",
+   "2.5 nanometres",
+   "2.5 micrometres",
+   "25 micrometres"
+  ],
+  "answer": "C",
+  "why": "They are small enough to go deep into the lungs."
+ },
+ {
+  "id": "p1u09-007",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "label": "Lake",
+  "q": "Too much fertiliser flows into a lake, algae grow and the fish die. This is",
+  "options": [
+   "eutrophication",
+   "desalination",
+   "biomagnification",
+   "stratification"
+  ],
+  "answer": "A",
+  "why": "Dead algae rot, and that uses up the oxygen."
+ },
+ {
+  "id": "p1u09-008",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "label": "Waste",
+  "q": "Put these ways of handling waste from most to least desirable.\n\n- **A.** Recycle the material\n- **B.** Recover energy\n- **C.** Dump it\n- **D.** Avoid it\n- **E.** Use the thing again",
+  "options": [
+   "B, D, E, A, C",
+   "D, E, A, B, C",
+   "C, D, A, B, E",
+   "A, C, D, B, E"
+  ],
+  "answer": "B",
+  "why": "This is the waste hierarchy."
+ },
+ {
+  "id": "p1u09-009",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "label": "Noise",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Noise is counted as a kind of pollution.\n- **Reason R:** Long loud noise harms hearing and health.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "In India sound levels are regulated by special rules since 2000."
+ },
+ {
+  "id": "p1u09-021",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "Match the pollutant with the disease.<br>\nI. Mercury, II. Cadmium, III. Nitrate, IV. Fluoride<br>\na. Blue baby syndrome, b. Itai-itai, c. Skeletal and dental damage, d. Minamata",
+  "options": [
+   "I-b, II-d, III-a, IV-c",
+   "I-d, II-b, III-c, IV-a",
+   "I-d, II-b, III-a, IV-c",
+   "I-d, II-a, III-b, IV-c"
+  ],
+  "answer": "C",
+  "why": "Mercury causes Minamata, cadmium itai-itai, nitrate methaemoglobinaemia and fluoride fluorosis.",
+  "test": true
+ },
+ {
+  "id": "p1u09-022",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "Which is a secondary air pollutant?",
+  "options": [
+   "Sulphur dioxide",
+   "Peroxyacetyl nitrate (PAN)",
+   "Carbon monoxide",
+   "Lead particles"
+  ],
+  "answer": "B",
+  "why": "PAN forms in air by photochemical reactions. The others are released directly.",
+  "test": true
+ },
+ {
+  "id": "p1u09-024",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "**Assertion (A):** A sudden rise in BOD of a river can kill fish.<br>\n**Reason (R):** Microbes consume dissolved oxygen while breaking down organic matter.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The loss of dissolved oxygen explains the fish deaths.",
+  "test": true
+ },
+ {
+  "id": "p1u09-025",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "**Assertion (A):** Ozone near the ground is beneficial for human health.<br>\n**Reason (R):** Stratospheric ozone absorbs much of the harmful ultraviolet radiation.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Ground-level ozone irritates the lungs, so A is false. R is true for ozone in the stratosphere.",
+  "test": true
+ },
+ {
+  "id": "p1u09-026",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "The permitted night-time noise limit in a residential area under India's Noise Rules is",
+  "options": [
+   "45 dB(A)",
+   "40 dB(A)",
+   "50 dB(A)",
+   "55 dB(A)"
+  ],
+  "answer": "A",
+  "why": "55 is the residential day limit; 50 and 40 are the silence zone's day and night limits.",
+  "test": true
+ },
+ {
+  "id": "p1u09-028",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "The concentration of DDT increases at each higher level of a food chain. This is",
+  "options": [
+   "Bioremediation",
+   "Biomagnification",
+   "Eutrophication",
+   "Biodegradation"
+  ],
+  "answer": "B",
+  "why": "Eutrophication is nutrient enrichment. DDT is a problem because it does not degrade easily.",
+  "test": true
+ },
+ {
+  "id": "p1u09-034",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "Photochemical smog is favoured by",
+  "options": [
+   "Strong sunlight, nitrogen oxides and hydrocarbons",
+   "High humidity and carbon dioxide alone",
+   "Cold fog and sulphur dioxide",
+   "Heavy rain and strong wind"
+  ],
+  "answer": "A",
+  "why": "Cold fog with smoke and sulphur dioxide is typical of London smog.",
+  "test": true
+ },
+ {
+  "id": "p1u09-035",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "In the 2016 biomedical waste colour code, used needles go into",
+  "options": [
+   "Yellow bags",
+   "Blue containers",
+   "Red bags",
+   "White puncture-proof containers"
+  ],
+  "answer": "D",
+  "why": "White is for sharps. Yellow holds soiled and anatomical waste, red recyclable plastic, blue glass.",
+  "test": true
+ },
+ {
+  "id": "p1u09-046",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "Low dissolved oxygen with high BOD in a lake indicates",
+  "options": [
+   "High noise level",
+   "Radioactive contamination only",
+   "Very clean water",
+   "Heavy organic pollution"
+  ],
+  "answer": "D",
+  "why": "Microbes use up oxygen while decomposing organic waste.",
+  "test": true
+ },
+ {
+  "id": "p1u09-051",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "Minamata disease results from exposure to",
+  "options": [
+   "Methyl mercury",
+   "Cadmium",
+   "Nitrate",
+   "Arsenic"
+  ],
+  "answer": "A",
+  "why": "Cadmium causes itai-itai.",
+  "test": true
+ },
+ {
+  "id": "p1u09-052",
+  "topic": "paper-1/unit-09/02-pollution-waste-health",
+  "q": "The silence-zone day limit under India's Noise Rules is",
+  "options": [
+   "40 dB(A)",
+   "50 dB(A)",
+   "45 dB(A)",
+   "55 dB(A)"
+  ],
+  "answer": "B",
+  "why": "40 is its night limit, and 55 and 45 are the residential limits.",
+  "test": true
+ },
+ {
+  "id": "p1u09-010",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "label": "Greenhouse gases",
+  "q": "Which are greenhouse gases?\n\n- **A.** Methane\n- **B.** Water vapour\n- **C.** Nitrogen (N₂)\n- **D.** Nitrous oxide",
+  "options": [
+   "B, C and D only",
+   "B only",
+   "A only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Nitrogen and oxygen, the main gases of the air, do not hold back heat radiation."
+ },
+ {
+  "id": "p1u09-011",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "label": "Energy",
+  "q": "Match each source with a weak point.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Solar | **I** | Waste stays dangerous for very long |\n| **B** | Large dams | **II** | Much carbon dioxide |\n| **C** | Coal | **III** | No power at night |\n| **D** | Nuclear | **IV** | People and forests lose their land |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": "D",
+  "why": "Every source has a price. The mix matters."
+ },
+ {
+  "id": "p1u09-012",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "label": "Disaster cycle",
+  "q": "Put the phases in order, starting before the event.\n\n- **A.** Recovery\n- **B.** Prevention and mitigation\n- **C.** Preparedness\n- **D.** Response",
+  "options": [
+   "B, C, D, A",
+   "D, C, B, A",
+   "B, D, A, C",
+   "A, C, B, D"
+  ],
+  "answer": "A",
+  "why": "The lessons of the recovery lead back to better prevention."
+ },
+ {
+  "id": "p1u09-013",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "label": "Mitigation or adaptation",
+  "q": "Which one is **mitigation** of climate change?",
+  "options": [
+   "Warning people of heat waves",
+   "Building higher houses in flood areas",
+   "Replacing coal power by wind power",
+   "Growing crops that need less water"
+  ],
+  "answer": "C",
+  "why": "Mitigation attacks the cause. The others adapt to the effects."
+ },
+ {
+  "id": "p1u09-014",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "label": "Earthquake",
+  "q": "The Richter scale shows",
+  "options": [
+   "the number of victims",
+   "the size of an earthquake",
+   "the damage in one town",
+   "the depth of the sea"
+  ],
+  "answer": "B",
+  "why": "The damage at a place is described by the Mercalli scale."
+ },
+ {
+  "id": "p1u09-027",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "If wind speed triples, the power available in the wind becomes",
+  "options": [
+   "81 times",
+   "27 times",
+   "3 times",
+   "9 times"
+  ],
+  "answer": "B",
+  "why": "Power varies with the cube of the speed: 3³ = 27.",
+  "test": true
+ },
+ {
+  "id": "p1u09-029",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "The chairperson of the National Disaster Management Authority is",
+  "options": [
+   "The Home Secretary",
+   "The President",
+   "The Prime Minister",
+   "The Environment Minister"
+  ],
+  "answer": "C",
+  "why": "The Disaster Management Act, 2005 provides this. States have their own authorities headed by the Chief Minister.",
+  "test": true
+ },
+ {
+  "id": "p1u09-033",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "Building embankments because of a rising sea level is an example of",
+  "options": [
+   "Bioaccumulation",
+   "Mitigation",
+   "Carbon trading",
+   "Adaptation"
+  ],
+  "answer": "D",
+  "why": "It adjusts to an effect. Mitigation would cut emissions or increase sinks.",
+  "test": true
+ },
+ {
+  "id": "p1u09-036",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "Which statement about nuclear power is correct?",
+  "options": [
+   "It creates no hazardous waste",
+   "It produces more carbon dioxide than coal",
+   "It is renewable because it emits no smoke",
+   "It has low operating carbon emissions but uses a non-renewable fuel"
+  ],
+  "answer": "D",
+  "why": "Uranium is finite and the waste is radioactive, though fission emits no carbon dioxide.",
+  "test": true
+ },
+ {
+  "id": "p1u09-041",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "The Mercalli scale describes an earthquake's",
+  "options": [
+   "Observed effects at a place",
+   "Depth",
+   "Duration",
+   "Energy at the source"
+  ],
+  "answer": "A",
+  "why": "It measures intensity. The Richter scale is about magnitude.",
+  "test": true
+ },
+ {
+  "id": "p1u09-042",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "A country emits 5 tonnes of methane. With GWP 28, this equals",
+  "options": [
+   "28 tonnes CO₂e",
+   "140 tonnes CO₂e",
+   "33 tonnes CO₂e",
+   "5.6 tonnes CO₂e"
+  ],
+  "answer": "B",
+  "why": "5×28 = 140. Adding instead of multiplying gives 33.",
+  "test": true
+ },
+ {
+  "id": "p1u09-044",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "The Sendai Framework (2015-2030) is about",
+  "options": [
+   "Disaster risk reduction",
+   "Nuclear energy",
+   "Trade in endangered species",
+   "Ozone protection"
+  ],
+  "answer": "A",
+  "why": "It followed the Hyogo Framework.",
+  "test": true
+ },
+ {
+  "id": "p1u09-045",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "Which gas has the greatest total human contribution to warming mainly because of its large quantity?",
+  "options": [
+   "Carbon dioxide",
+   "Sulphur hexafluoride",
+   "Nitrous oxide",
+   "Ozone in the stratosphere"
+  ],
+  "answer": "A",
+  "why": "SF₆ is stronger per kilogram but far less abundant.",
+  "test": true
+ },
+ {
+  "id": "p1u09-047",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "Which of these is a non-renewable resource?",
+  "options": [
+   "Tidal energy",
+   "Biomass",
+   "Natural gas",
+   "Geothermal heat"
+  ],
+  "answer": "C",
+  "why": "Gas forms over millions of years. The others are renewed on a human time scale.",
+  "test": true
+ },
+ {
+  "id": "p1u09-048",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "The \"polluter pays\" principle means that",
+  "options": [
+   "Those who cause pollution bear its cost",
+   "Pollution is allowed to all",
+   "Only victims pay",
+   "Taxpayers bear all costs"
+  ],
+  "answer": "A",
+  "why": "It makes the responsible party pay for prevention and damage.",
+  "test": true
+ },
+ {
+  "id": "p1u09-049",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "A country reduces emissions by replacing coal plants with solar plants. This is",
+  "options": [
+   "Adaptation",
+   "Biomagnification",
+   "Mitigation",
+   "Eutrophication"
+  ],
+  "answer": "C",
+  "why": "It acts on the cause of climate change.",
+  "test": true
+ },
+ {
+  "id": "p1u09-053",
+  "topic": "paper-1/unit-09/03-climate-energy-disasters",
+  "q": "Which is the correct order of the disaster management cycle after an event starts?",
+  "options": [
+   "Response, recovery, mitigation, preparedness",
+   "Mitigation, response, preparedness, recovery",
+   "Recovery, response, preparedness, mitigation",
+   "Preparedness, recovery, response, mitigation"
+  ],
+  "answer": "A",
+  "why": "Immediate relief comes first; reconstruction then leads to reducing future risk and preparing.",
+  "test": true
+ },
+ {
+  "id": "p1u09-015",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "label": "Laws",
+  "q": "Put these Indian laws in the order of their years.\n\n- **A.** Air (Prevention and Control of Pollution) Act\n- **B.** Environment (Protection) Act\n- **C.** Water (Prevention and Control of Pollution) Act\n- **D.** Wildlife (Protection) Act",
+  "options": [
+   "D, C, A, B",
+   "C, A, D, B",
+   "B, C, A, D",
+   "D, B, A, C"
+  ],
+  "answer": "A",
+  "why": "The years are 1972, 1974, 1981 and 1986."
+ },
+ {
+  "id": "p1u09-016",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "label": "Agreements",
+  "q": "Match each agreement with its subject.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Montreal Protocol | **I** | Wetlands |\n| **B** | Paris Agreement | **II** | Trade in dangerous waste |\n| **C** | Ramsar Convention | **III** | Climate change |\n| **D** | Basel Convention | **IV** | Ozone layer |",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-I, C-II, D-III",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "B",
+  "why": "CITES deals with trade in endangered species."
+ },
+ {
+  "id": "p1u09-017",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "label": "Paris Agreement",
+  "q": "The Paris Agreement aims to keep global warming",
+  "options": [
+   "at the level of the year 2015",
+   "below 0.5 °C",
+   "well below 2 °C, with efforts for 1.5 °C",
+   "exactly at 3 °C"
+  ],
+  "answer": "C",
+  "why": "Each country sets its own contribution (NDC) and reports on it."
+ },
+ {
+  "id": "p1u09-018",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "label": "Tribunal",
+  "q": "The National Green Tribunal of India was set up under an Act of",
+  "options": [
+   "1992",
+   "2020",
+   "1986",
+   "2010"
+  ],
+  "answer": "D",
+  "why": "It decides environmental cases quickly."
+ },
+ {
+  "id": "p1u09-023",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "Arrange in chronological order.<br>\nA. Paris Agreement, B. Montreal Protocol, C. Kyoto Protocol, D. Rio Earth Summit",
+  "options": [
+   "D, B, C, A",
+   "B, C, D, A",
+   "B, D, C, A",
+   "D, C, B, A"
+  ],
+  "answer": "C",
+  "why": "1987, 1992, 1997, 2015.",
+  "test": true
+ },
+ {
+  "id": "p1u09-030",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "The headquarters of the International Solar Alliance is in",
+  "options": [
+   "Geneva",
+   "Paris",
+   "Nairobi",
+   "Gurugram"
+  ],
+  "answer": "D",
+  "why": "ISA is based in Haryana, India. It was launched at the Paris COP, and Nairobi is the seat of UNEP.",
+  "test": true
+ },
+ {
+  "id": "p1u09-031",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "Which are among the three objectives of the Convention on Biological Diversity?<br>\nI. Conservation of biodiversity<br>\nII. Sustainable use of its components<br>\nIII. Fair sharing of benefits from genetic resources",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "I only",
+   "II and III only"
+  ],
+  "answer": "A",
+  "why": "All three are stated objectives. The Nagoya Protocol developed the third.",
+  "test": true
+ },
+ {
+  "id": "p1u09-032",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "The Kigali Amendment to the Montreal Protocol deals with the phase-down of",
+  "options": [
+   "Hydrofluorocarbons (HFCs)",
+   "Methane",
+   "Carbon monoxide",
+   "Halons only"
+  ],
+  "answer": "A",
+  "why": "HFCs do little harm to ozone but are strong greenhouse gases.",
+  "test": true
+ },
+ {
+  "id": "p1u09-037",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "A wetland listed as internationally important is protected under the",
+  "options": [
+   "Ramsar Convention",
+   "Stockholm Convention",
+   "Basel Convention",
+   "Vienna Convention"
+  ],
+  "answer": "A",
+  "why": "Basel covers movement of hazardous waste, Vienna ozone, and Stockholm persistent organic pollutants.",
+  "test": true
+ },
+ {
+  "id": "p1u09-038",
+  "topic": "paper-1/unit-09/04-laws-and-agreements",
+  "q": "Which law is known as the \"umbrella legislation\" for the environment in India?",
+  "options": [
+   "Environment (Protection) Act, 1986",
+   "Air Act, 1981",
+   "Forest (Conservation) Act, 1980",
+   "Water Act, 1974"
+  ],
+  "answer": "A",
+  "why": "It gives broad powers over all parts of the environment. The others deal with one part each.",
+  "test": true
+ }
+]

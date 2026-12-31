@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "p2u08-001",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Words",
+  "q": "How many words of length 3 are there over an alphabet of 4 letters?",
+  "options": [
+   "12",
+   "81",
+   "24",
+   "64"
+  ],
+  "answer": "D",
+  "why": "4³ = 64."
+ },
+ {
+  "id": "p2u08-002",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Kleene star",
+  "q": "Which is always in L\\*, whatever L is?",
+  "options": [
+   "The empty word",
+   "A word of length 1",
+   "Nothing",
+   "Every single letter"
+  ],
+  "answer": "A",
+  "why": "Zero words from L joined together give ε, even if L is empty."
+ },
+ {
+  "id": "p2u08-003",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Counting",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** There are languages that no program can decide.\n- **Reason R:** There are more languages than programs.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Programs can be listed one by one. Languages cannot, as the diagonal argument shows."
+ },
+ {
+  "id": "p2u08-004",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Operations",
+  "q": "L = {a, ab} and M = {b}. Match each operation with its result.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | L ∪ M | **I** | {ab, abb} |\n| **B** | LM | **II** | ∅ |\n| **C** | ML | **III** | {a, ab, b} |\n| **D** | L ∩ M | **IV** | {ba, bab} |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "C",
+  "why": "LM and ML differ: the order of joining matters."
+ },
+ {
+  "id": "p2u08-005",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Diagonal argument",
+  "q": "Cantor's diagonal argument shows that, over the alphabet {0, 1},",
+  "options": [
+   "The set of all strings is uncountable",
+   "Every language is recursively enumerable",
+   "The set of all languages is uncountable",
+   "The set of all Turing machines is uncountable"
+  ],
+  "answer": "C",
+  "why": "Strings and Turing machines can be listed. Languages cannot, so some language has no Turing machine.\n\n"
+ },
+ {
+  "id": "p2u08-006",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "label": "Russell's paradox",
+  "q": "Russell's paradox arises from",
+  "options": [
+   "A machine that halts on every input",
+   "A grammar with two parse trees for one string",
+   "The set of all sets that are not members of themselves",
+   "The set of all finite sets of integers"
+  ],
+  "answer": "C",
+  "why": "If this set contains itself it must not, and if it does not it must. The same self-reference is used in the halting problem proof.\n\n"
+ },
+ {
+  "id": "p2u08-065",
+  "topic": "paper-2/unit-08/01-theory-of-computation-basics",
+  "q": "Match the language class with its machine.<br>\nI. Regular, II. Context-free, III. Context-sensitive, IV. Recursively enumerable<br>\na. Turing machine, b. Linear bounded automaton, c. Finite automaton, d. Pushdown automaton",
+  "options": [
+   "I-c, II-b, III-d, IV-a",
+   "I-c, II-d, III-a, IV-b",
+   "I-d, II-c, III-b, IV-a",
+   "I-c, II-d, III-b, IV-a"
+  ],
+  "answer": "D",
+  "why": "This is the Chomsky hierarchy with its recognisers.",
+  "test": true
+ },
+ {
+  "id": "p2u08-007",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Counting states",
+  "q": "What is the smallest number of states of a complete DFA over {0, 1} for binary words whose number of 1s divides by 5?",
+  "options": [
+   "32",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "B",
+  "why": "Only the remainder of the count of 1s matters: 0, 1, 2, 3 or 4. That is five states."
+ },
+ {
+  "id": "p2u08-008",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Third from the end",
+  "q": "The smallest DFA for words over {a, b} whose third letter from the end is a has how many states?",
+  "options": [
+   "8",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": "A",
+  "why": "The DFA must remember the last 3 letters: 2³ = 8 cases. An NFA needs only 4 states."
+ },
+ {
+  "id": "p2u08-009",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Regular expression",
+  "q": "Which expression describes all words over {a, b} that contain **no** two a's side by side?",
+  "options": [
+   "(a + b)\\*bb(a + b)\\*",
+   "(ab + ba)\\*",
+   "(b + ab)\\*",
+   "(b + ab)\\*(a + ε)"
+  ],
+  "answer": "D",
+  "why": "Every a must be followed by b, except perhaps the last one. (b + ab)\\* alone misses words that end in a, such as \"a\"."
+ },
+ {
+  "id": "p2u08-010",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Not regular",
+  "q": "Which language is **not** regular?",
+  "options": [
+   "Words that begin and end with the same letter",
+   "Words with equal numbers of a's and b's",
+   "Words whose length divides by 7",
+   "{aⁿbᵐ ∣ n, m ≥ 0}"
+  ],
+  "answer": "B",
+  "why": "Comparing two counts without a limit needs unlimited memory. The other three need only a fixed number of states."
+ },
+ {
+  "id": "p2u08-011",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Closure",
+  "q": "L and M are regular. Which languages must be regular too?\n\n- **A.** L ∩ M\n- **B.** The complement of L\n- **C.** The reverse of L\n- **D.** Every subset of L",
+  "options": [
+   "B, C and D only",
+   "A, B and D only",
+   "A, B and C only",
+   "B only"
+  ],
+  "answer": "C",
+  "why": "Subsets can be anything. For example, {aⁿbⁿ} is a subset of the regular language a\\*b\\*."
+ },
+ {
+  "id": "p2u08-012",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Machines",
+  "q": "Match each idea with its fact.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Moore machine | **I** | May have several arrows for one letter |\n| **B** | Mealy machine | **II** | Output belongs to the state |\n| **C** | NFA | **III** | Output belongs to the arrow |\n| **D** | ε-NFA | **IV** | Can move without reading a letter |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "A",
+  "why": "All of these can be turned into an ordinary DFA or into each other, as far as accepted words or outputs go."
+ },
+ {
+  "id": "p2u08-013",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Expression to small DFA",
+  "q": "Put the usual steps from a regular expression to a smallest DFA in order.\n\n- **A.** Build an NFA with ε-moves\n- **B.** Join states that behave the same\n- **C.** Write the regular expression\n- **D.** Use the subset construction",
+  "options": [
+   "C, B, A, D",
+   "B, C, D, A",
+   "C, D, B, A",
+   "C, A, D, B"
+  ],
+  "answer": "D",
+  "why": "The subset construction makes the DFA. Joining equal states comes last."
+ },
+ {
+  "id": "p2u08-014",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Finite languages",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Every finite language is regular.\n- **Reason R:** Every regular language is finite.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "A finite union of single words is a regular expression, so A is true. But a\\* is regular and has endlessly many words."
+ },
+ {
+  "id": "p2u08-015",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "label": "Linear grammars",
+  "q": "The grammar S → aA, A → Sb \\| b generates",
+  "options": [
+   "a⁺b⁺, which is regular",
+   "{aⁿbⁿ : n ≥ 1}, which is not regular",
+   "{aⁿbⁿ : n ≥ 0}, which is not regular",
+   "{aⁿbⁿ : n ≥ 1}, which is regular"
+  ],
+  "answer": "B",
+  "why": "S gives aSb or ab. Mixing right-linear and left-linear rules can leave the class of regular languages.\n\n"
+ },
+ {
+  "id": "p2u08-063",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The minimal DFA for binary strings whose fourth symbol from the end is 1 has",
+  "options": [
+   "5 states",
+   "4 states",
+   "16 states",
+   "8 states"
+  ],
+  "answer": "C",
+  "why": "2⁴ = 16, since the last four symbols must be remembered. The NFA needs only 5.",
+  "test": true
+ },
+ {
+  "id": "p2u08-070",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "**Assertion (A):** Nondeterministic finite automata accept exactly the regular languages.<br>\n**Reason (R):** The subset construction converts any NFA into an equivalent DFA.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The construction proves that an NFA has no more power than a DFA.",
+  "test": true
+ },
+ {
+  "id": "p2u08-071",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "**Assertion (A):** Every subset of a regular language is regular.<br>\n**Reason (R):** Every finite language is regular.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "{aⁿbⁿ} is a subset of the regular language a\\*b\\* but is not regular. R is true.",
+  "test": true
+ },
+ {
+  "id": "p2u08-083",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The number of states in the minimal DFA for binary strings containing the substring 101 is",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": "C",
+  "why": "n+1 = 4: matched 0, 1, 2 or 3 symbols.",
+  "test": true
+ },
+ {
+  "id": "p2u08-087",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The regular expression (0 + 1)\\*00 describes binary strings that",
+  "options": [
+   "Begin with 00",
+   "Have even length",
+   "Contain 00 only once",
+   "End in 00"
+  ],
+  "answer": "D",
+  "why": "Any prefix is allowed, then 00 at the end.",
+  "test": true
+ },
+ {
+  "id": "p2u08-088",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The number of states in the minimal DFA accepting strings over {a, b} whose length is divisible by 3 is",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": "A",
+  "why": "Only length mod 3 matters.",
+  "test": true
+ },
+ {
+  "id": "p2u08-089",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The language {aⁿbⁿ : 0 ≤ n ≤ 1000} is",
+  "options": [
+   "Context-sensitive but not context-free",
+   "Regular",
+   "Not recursive",
+   "Context-free but not regular"
+  ],
+  "answer": "B",
+  "why": "It is finite, and each finite language is regular.",
+  "test": true
+ },
+ {
+  "id": "p2u08-098",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The regular expression for strings over {0, 1} with no two consecutive 1s is",
+  "options": [
+   "(01)\\*",
+   "(0 + 10)\\*(1 + ε)",
+   "0\\*1\\*",
+   "(0 + 1)\\*"
+  ],
+  "answer": "B",
+  "why": "Every 1 except possibly the last is followed by 0. 0\\*1\\* permits 11.",
+  "test": true
+ },
+ {
+  "id": "p2u08-099",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "An NFA with 4 states is converted by the subset construction. The DFA has at most",
+  "options": [
+   "16 states",
+   "8 states",
+   "24 states",
+   "4 states"
+  ],
+  "answer": "A",
+  "why": "2⁴ subsets.",
+  "test": true
+ },
+ {
+  "id": "p2u08-102",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The minimal DFA for \"binary strings with at least two 1s\" has",
+  "options": [
+   "3 states",
+   "8 states",
+   "4 states",
+   "2 states"
+  ],
+  "answer": "A",
+  "why": "It counts zero, one, or two and more.",
+  "test": true
+ },
+ {
+  "id": "p2u08-108",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "The smallest complete DFA for binary numbers (read from the highest bit) that divide by 6 has how many states? The empty word counts as 0.",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": "B",
+  "why": "Some of the 6 remainders act alike. Dividing by 6 means dividing by 3 and ending in 0. Remainders 1 and 4 join, and so do 2 and 5, which leaves 0, 3, {1, 4} and {2, 5}.",
+  "test": true
+ },
+ {
+  "id": "p2u08-109",
+  "topic": "paper-2/unit-08/02-regular-languages",
+  "q": "Which word is **not** described by (0 + 10)\\*1\\*?",
+  "options": [
+   "1100",
+   "1001",
+   "0011",
+   "0101"
+  ],
+  "answer": "A",
+  "why": "After 11 no 0 can follow, because in the first part every 1 is followed directly by 0.",
+  "test": true
+ },
+ {
+  "id": "p2u08-016",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Ambiguous grammar",
+  "q": "Which grammar is ambiguous?",
+  "options": [
+   "S → S + S ∣ a",
+   "S → aSa ∣ bSb ∣ c",
+   "S → aSb ∣ ε",
+   "S → aS ∣ b"
+  ],
+  "answer": "A",
+  "why": "a + a + a has two parse trees. In the other grammars each word has only one."
+ },
+ {
+  "id": "p2u08-017",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "CNF steps",
+  "q": "A grammar is in Chomsky normal form. How many rule steps make a word of length 6?",
+  "options": [
+   "5",
+   "12",
+   "11",
+   "6"
+  ],
+  "answer": "C",
+  "why": "n − 1 = 5 steps make the variables and n = 6 steps make the letters: 2n − 1 = 11."
+ },
+ {
+  "id": "p2u08-018",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Language of a grammar",
+  "q": "S → aSbb ∣ ε generates",
+  "options": [
+   "{aⁿbⁿ ∣ n ≥ 0}",
+   "(abb)\\*",
+   "{a²ⁿbⁿ ∣ n ≥ 0}",
+   "{aⁿb²ⁿ ∣ n ≥ 0}"
+  ],
+  "answer": "D",
+  "why": "Every step puts one a on the left and two b's on the right."
+ },
+ {
+  "id": "p2u08-019",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Which are context-free?",
+  "q": "Which languages are context-free?\n\n- **A.** {aⁿbⁿcᵐ ∣ n, m ≥ 0}\n- **B.** {aⁿbⁿcⁿ ∣ n ≥ 0}\n- **C.** {aⁿbᵐcᵐ⁺ⁿ ∣ n, m ≥ 0}\n- **D.** {ww ∣ w over {a, b}}",
+  "options": [
+   "C only",
+   "A and C only",
+   "A and B only",
+   "A, B and C only"
+  ],
+  "answer": "B",
+  "why": "One stack can check one pair, or nested pairs. It cannot check three equal counts or a plain copy."
+ },
+ {
+  "id": "p2u08-020",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Closure",
+  "q": "The family of context-free languages is closed under\n\n- **A.** Union\n- **B.** Intersection\n- **C.** Joining (concatenation)\n- **D.** Complement",
+  "options": [
+   "A and C only",
+   "C only",
+   "C and D only",
+   "A and D only"
+  ],
+  "answer": "A",
+  "why": "The intersection of two CFLs can be {aⁿbⁿcⁿ}, which is not context-free. Because union is closed, complement cannot be."
+ },
+ {
+  "id": "p2u08-021",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Cleaning a grammar",
+  "q": "Put the safe order of cleaning a grammar for CNF.\n\n- **A.** Remove unit rules\n- **B.** Remove ε-rules\n- **C.** Remove useless symbols\n- **D.** Break long right sides into pairs",
+  "options": [
+   "B, C, D, A",
+   "B, D, C, A",
+   "B, A, C, D",
+   "B, A, D, C"
+  ],
+  "answer": "C",
+  "why": "Removing ε-rules can create unit rules, so it comes first."
+ },
+ {
+  "id": "p2u08-022",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Automata and languages",
+  "q": "Match each machine with its language family.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Finite automaton | **I** | Recursively enumerable |\n| **B** | Pushdown automaton | **II** | Context-sensitive |\n| **C** | Linear bounded automaton | **III** | Regular |\n| **D** | Turing machine | **IV** | Context-free |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": "B",
+  "why": "More memory means a larger family: none, a stack, a tape as long as the input, an endless tape."
+ },
+ {
+  "id": "p2u08-023",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "label": "Deterministic PDA",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Deterministic and non-deterministic pushdown automata accept the same languages.\n- **Reason R:** Even-length palindromes {wwᴿ} need a guess of where the middle is.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "No deterministic PDA accepts {wwᴿ}, but a non-deterministic one does. For finite automata, guessing adds no power."
+ },
+ {
+  "id": "p2u08-064",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "Which language is NOT context-free?",
+  "options": [
+   "{aⁿbᵐ : n ≠ m}",
+   "{wwᴿ : w in {a, b}\\*}",
+   "{aⁿbⁿ : n ≥ 0}",
+   "{aⁿbⁿcⁿ : n ≥ 0}"
+  ],
+  "answer": "D",
+  "why": "One stack cannot match three counts. The other languages are accepted by pushdown automata.",
+  "test": true
+ },
+ {
+  "id": "p2u08-066",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "Context-free languages are NOT closed under",
+  "options": [
+   "Union",
+   "Concatenation",
+   "Intersection",
+   "Kleene star"
+  ],
+  "answer": "C",
+  "why": "{aⁿbⁿcᵐ} ∩ {aᵐbⁿcⁿ} = {aⁿbⁿcⁿ}. The other three operations keep a language context-free.",
+  "test": true
+ },
+ {
+  "id": "p2u08-069",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "In Chomsky normal form, the derivation of a string of length 8 takes how many steps?",
+  "options": [
+   "16",
+   "15",
+   "7",
+   "8"
+  ],
+  "answer": "B",
+  "why": "2n-1 = 15: 7 steps A → BC and 8 steps A → a. In Greibach normal form it would be 8.",
+  "test": true
+ },
+ {
+  "id": "p2u08-090",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "Which one is accepted by a nondeterministic PDA but not by any deterministic PDA?",
+  "options": [
+   "a\\*b\\*",
+   "{wwᴿ : w in {a, b}\\*}",
+   "{wcwᴿ : w in {a, b}\\*}",
+   "{aⁿbⁿ}"
+  ],
+  "answer": "B",
+  "why": "The machine must guess the middle. The marker c in wcwᴿ removes the guess.",
+  "test": true
+ },
+ {
+  "id": "p2u08-100",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "The intersection of a context-free language and a regular language is always",
+  "options": [
+   "Finite",
+   "Not recursive",
+   "Context-free",
+   "Regular"
+  ],
+  "answer": "C",
+  "why": "A PDA and a DFA can be run together with a single stack.",
+  "test": true
+ },
+ {
+  "id": "p2u08-112",
+  "topic": "paper-2/unit-08/03-context-free-languages",
+  "q": "Which language does S → aSa ∣ bSb ∣ a ∣ b make?",
+  "options": [
+   "All palindromes of odd length",
+   "All palindromes",
+   "All words of odd length",
+   "All palindromes of even length"
+  ],
+  "answer": "A",
+  "why": "Each step adds one letter on both sides, and the middle is a single letter. So the length is always odd.",
+  "test": true
+ },
+ {
+  "id": "p2u08-024",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Which class",
+  "q": "A Turing machine halts on every input. The language it accepts is",
+  "options": [
+   "Recursively enumerable but not recursive",
+   "Always regular",
+   "Not computable",
+   "Recursive (decidable)"
+  ],
+  "answer": "D",
+  "why": "Always halting means that it always answers yes or no."
+ },
+ {
+  "id": "p2u08-025",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Complement",
+  "q": "L and its complement are both recursively enumerable. Then L is",
+  "options": [
+   "Not recursive",
+   "Regular",
+   "Recursive",
+   "Context-free"
+  ],
+  "answer": "C",
+  "why": "Run both machines side by side. One of them must say yes, so there is always an answer."
+ },
+ {
+  "id": "p2u08-026",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Same power",
+  "q": "Which changes give a Turing machine **more** power than the standard one?\n\n- **A.** Several tapes\n- **B.** A tape without end on both sides\n- **C.** Non-deterministic moves\n- **D.** Several heads on one tape",
+  "options": [
+   "None of them",
+   "D only",
+   "B only",
+   "A and D only"
+  ],
+  "answer": "A",
+  "why": "None of them. They can make a machine quicker or easier to build, but it accepts the same languages."
+ },
+ {
+  "id": "p2u08-027",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Closure",
+  "q": "Recursively enumerable languages are closed under\n\n- **A.** Union\n- **B.** Intersection\n- **C.** Complement\n- **D.** Joining (concatenation)",
+  "options": [
+   "A only",
+   "A, B and C only",
+   "A and B only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "If they were closed under complement, the halting problem could be solved."
+ },
+ {
+  "id": "p2u08-028",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Chomsky's families",
+  "q": "Order from smallest to largest.\n\n- **A.** Context-sensitive\n- **B.** Context-free\n- **C.** Recursively enumerable\n- **D.** Regular",
+  "options": [
+   "C, B, A, D",
+   "D, B, A, C",
+   "B, D, A, C",
+   "D, A, B, C"
+  ],
+  "answer": "B",
+  "why": "Each family contains the one before it. (For context-free inside context-sensitive, the empty word is treated separately.)"
+ },
+ {
+  "id": "p2u08-029",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "One move",
+  "q": "Put one step of a Turing machine in order.\n\n- **A.** Write the new symbol\n- **B.** Move the head and take the new state\n- **C.** Read the symbol under the head\n- **D.** Look up the rule for state and symbol",
+  "options": [
+   "C, D, A, B",
+   "D, A, C, B",
+   "B, C, A, D",
+   "D, B, A, C"
+  ],
+  "answer": "A",
+  "why": "The rule δ(q, a) = (p, b, R) holds all of this in one line."
+ },
+ {
+  "id": "p2u08-030",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Grammar types",
+  "q": "Match each type with the shape of its rules.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Type 3 | **I** | The right side is never shorter than the left |\n| **B** | Type 2 | **II** | A → aB or A → a |\n| **C** | Type 1 | **III** | One variable on the left, anything on the right |\n| **D** | Type 0 | **IV** | No limits, except a variable on the left |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "D",
+  "why": "Every step to a lower number allows more."
+ },
+ {
+  "id": "p2u08-031",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "label": "Linear bounded automaton",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** No linear bounded automaton accepts {aⁿbⁿcⁿ ∣ n ≥ 1}.\n- **Reason R:** A linear bounded automaton may use only as much tape as the input needs.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "It can cross off one a, one b and one c in each round on the same cells, so it does accept the language."
+ },
+ {
+  "id": "p2u08-067",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "q": "If a language L and its complement are both recursively enumerable, L is",
+  "options": [
+   "Recursive",
+   "Regular",
+   "Context-free but not regular",
+   "Not recursively enumerable"
+  ],
+  "answer": "A",
+  "why": "Run both machines in parallel; one must halt, so L is decidable.",
+  "test": true
+ },
+ {
+  "id": "p2u08-101",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "q": "Which language is recursive?",
+  "options": [
+   "The set of Turing machines that accept a non-empty language",
+   "The set of Turing machines that halt on empty input",
+   "{aⁿbⁿcⁿ : n ≥ 0}",
+   "The complement of the halting problem"
+  ],
+  "answer": "C",
+  "why": "It is context-sensitive, and each CSL is decidable.",
+  "test": true
+ },
+ {
+  "id": "p2u08-110",
+  "topic": "paper-2/unit-08/04-turing-machines",
+  "q": "Match each language with the **smallest** family that contains it.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | {aⁿbᵐ ∣ n, m ≥ 1} | **I** | Recursively enumerable |\n| **B** | {w c wᴿ} over {a, b} | **II** | Deterministic context-free |\n| **C** | {aⁿbⁿcⁿ ∣ n ≥ 1} | **III** | Context-sensitive |\n| **D** | The halting problem | **IV** | Regular |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "The c marks the middle, so no guessing is needed. A Turing machine can say yes when a program halts, but it cannot always say no.",
+  "test": true
+ },
+ {
+  "id": "p2u08-032",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Decidable",
+  "q": "Which are decidable?\n\n- **A.** Does a given DFA accept a given word?\n- **B.** Does a given Turing machine halt on a given input?\n- **C.** Is the language of a given CFG finite?\n- **D.** Is a given CFG ambiguous?",
+  "options": [
+   "B and C only",
+   "A and C only",
+   "C only",
+   "A only"
+  ],
+  "answer": "B",
+  "why": "For regular languages nearly every question can be decided, for Turing machines nearly none."
+ },
+ {
+  "id": "p2u08-033",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Post",
+  "q": "The pairs are (upper, lower): 1 = (a, ab), 2 = (ba, a). Which order of pairs gives the same word above and below?",
+  "options": [
+   "2, 2",
+   "1, 1",
+   "1, 2",
+   "2, 1"
+  ],
+  "answer": "C",
+  "why": "Above: a·ba = aba. Below: ab·a = aba."
+ },
+ {
+  "id": "p2u08-034",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Rice",
+  "q": "Rice's theorem speaks about",
+  "options": [
+   "non-trivial properties of the language of a Turing machine",
+   "the length of a program",
+   "properties of finite automata",
+   "the number of states of a machine"
+  ],
+  "answer": "A",
+  "why": "\"Has the machine 5 states?\" is about the machine, not about its language, and can be decided."
+ },
+ {
+  "id": "p2u08-035",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Halting",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The halting problem is recursively enumerable.\n- **Reason R:** One can run the program and say \"yes\" when it stops.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "But if it never stops, no answer comes. So the problem is not decidable."
+ },
+ {
+  "id": "p2u08-036",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Post correspondence problem",
+  "q": "Pairs (top, bottom) are 1: (a, ab) and 2: (ba, a). Which sequence is a solution?",
+  "options": [
+   "2, 2",
+   "1, 2",
+   "1, 1",
+   "2, 1"
+  ],
+  "answer": "B",
+  "why": "For 1, 2 the top is a·ba = aba and the bottom is ab·a = aba. The existence of a solution is undecidable in general, but a given sequence is easy to check.\n\n"
+ },
+ {
+  "id": "p2u08-037",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "label": "Space complexity",
+  "q": "PSPACE = NPSPACE follows from",
+  "options": [
+   "Rice's theorem",
+   "Cook's theorem",
+   "Savitch's theorem",
+   "The pumping lemma"
+  ],
+  "answer": "C",
+  "why": "NSPACE(f) ⊆ DSPACE(f²), and the square of a polynomial is a polynomial. Cook's theorem is about SAT and NP-completeness.\n\n"
+ },
+ {
+  "id": "p2u08-068",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "q": "Which problem is decidable?",
+  "options": [
+   "Whether a context-free grammar generates an empty language",
+   "Whether a context-free grammar is ambiguous",
+   "Whether a Turing machine halts on every input",
+   "Whether two context-free grammars are equivalent"
+  ],
+  "answer": "A",
+  "why": "Emptiness is tested by finding generating symbols. The other three are standard undecidable problems.",
+  "test": true
+ },
+ {
+  "id": "p2u08-081",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "q": "Which statement about Rice's theorem is correct?",
+  "options": [
+   "Every non-trivial property of the language accepted by a Turing machine is undecidable",
+   "Only the halting problem is undecidable",
+   "Every property of a Turing machine's code is undecidable",
+   "Every property of regular languages is undecidable"
+  ],
+  "answer": "A",
+  "why": "It applies to properties of the language. The number of states, for example, is decidable.",
+  "test": true
+ },
+ {
+  "id": "p2u08-091",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "q": "The problem \"Does Turing machine M accept input w?\" is",
+  "options": [
+   "Recursive",
+   "Regular",
+   "Recursively enumerable but not recursive",
+   "Not recursively enumerable"
+  ],
+  "answer": "C",
+  "why": "Simulation accepts if M accepts, but it may run forever otherwise.",
+  "test": true
+ },
+ {
+  "id": "p2u08-111",
+  "topic": "paper-2/unit-08/05-unsolvable-problems",
+  "q": "Which questions can always be decided?\n\n- **A.** Does this DFA accept no word at all?\n- **B.** Does this context-free grammar make no word at all?\n- **C.** Do these two context-free grammars make the same language?\n- **D.** Does this Turing machine accept no word at all?",
+  "options": [
+   "A and C only",
+   "B and C only",
+   "A and B only",
+   "All of them"
+  ],
+  "answer": "C",
+  "why": "For a grammar, check which variables can end in a word. Equality of grammars and all interesting questions on the language of a Turing machine are undecidable.",
+  "test": true
+ },
+ {
+  "id": "p2u08-038",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "FIRST",
+  "q": "S → AB, A → a ∣ ε, B → b ∣ c. What is FIRST(S)?",
+  "options": [
+   "{a, b, c, ε}",
+   "{a, ε}",
+   "{a, b, c}",
+   "{b, c}"
+  ],
+  "answer": "C",
+  "why": "A can vanish, so B's first letters count too. B cannot vanish, so ε is not in FIRST(S)."
+ },
+ {
+  "id": "p2u08-039",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "FOLLOW",
+  "q": "S → AB, A → a ∣ ε, B → b ∣ c. What is FOLLOW(A)?",
+  "options": [
+   "{b, c, $}",
+   "{b, c}",
+   "{a, b}",
+   "{$}"
+  ],
+  "answer": "B",
+  "why": "B comes right after A and never vanishes, so FOLLOW(A) = FIRST(B)."
+ },
+ {
+  "id": "p2u08-040",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Left recursion",
+  "q": "Which grammar replaces E → E + T ∣ T without left recursion?",
+  "options": [
+   "E → E T X, X → + ∣ ε",
+   "E → T + E ∣ E",
+   "E → X T, X → T + ∣ ε",
+   "E → T X, X → + T X ∣ ε"
+  ],
+  "answer": "D",
+  "why": "A → Aα ∣ β becomes A → βX, X → αX ∣ ε. Here α is \"+ T\" and β is \"T\"."
+ },
+ {
+  "id": "p2u08-041",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Tokens",
+  "q": "How many tokens has the C line: total = total + 25 ; ?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "C",
+  "why": "total, =, total, +, 25, ; are six tokens. Spaces are not tokens."
+ },
+ {
+  "id": "p2u08-042",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Parser power",
+  "q": "Order these parsers from weakest to strongest.\n\n- **A.** LR(0)\n- **B.** LALR(1)\n- **C.** LR(1)\n- **D.** SLR(1)",
+  "options": [
+   "D, B, A, C",
+   "A, B, D, C",
+   "B, D, C, A",
+   "A, D, B, C"
+  ],
+  "answer": "D",
+  "why": "SLR and LALR have equally many states. LR(1) can have many more."
+ },
+ {
+  "id": "p2u08-043",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Parser ideas",
+  "q": "Match.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | LL(1) | **I** | Top-down, one symbol of look-ahead |\n| **B** | Shift-reduce | **II** | One function for each variable |\n| **C** | Recursive descent | **III** | Compares the strength of signs |\n| **D** | Operator precedence | **IV** | Bottom-up with a stack |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-III, C-IV, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "B",
+  "why": "LL reads left to right and makes a **leftmost** derivation; LR makes a rightmost one backwards."
+ },
+ {
+  "id": "p2u08-044",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Conflicts",
+  "q": "Which statements are true?\n\n- **A.** An ambiguous grammar is never LL(1)\n- **B.** Every LR(1) grammar is also LL(1)\n- **C.** A reduce-reduce conflict means that two rules fit\n- **D.** Joining LR(1) states for LALR can make a new shift-reduce conflict",
+  "options": [
+   "A and C only",
+   "A, C and D only",
+   "All of them",
+   "A and D only"
+  ],
+  "answer": "A",
+  "why": "Joining states with the same core can create only new reduce-reduce conflicts."
+ },
+ {
+  "id": "p2u08-045",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "label": "Lexer",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A finite automaton is enough to find names and numbers.\n- **Reason R:** The patterns of names and numbers are regular.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Nested brackets are not regular, so they are left to the parser."
+ },
+ {
+  "id": "p2u08-072",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "In a compiler, the symbol table is used by",
+  "options": [
+   "All phases",
+   "The code generator only",
+   "The lexical phase only",
+   "The parser only"
+  ],
+  "answer": "A",
+  "why": "Names are entered early and their types and addresses are used later.",
+  "test": true
+ },
+ {
+  "id": "p2u08-073",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "For the grammar S → aSb | ε, FOLLOW(S) is",
+  "options": [
+   "{a, b}",
+   "{$}",
+   "{b, $}",
+   "{b, ε}"
+  ],
+  "answer": "C",
+  "why": "S is followed by b in aSb, and $ follows the start symbol. ε is never in a FOLLOW set.",
+  "test": true
+ },
+ {
+  "id": "p2u08-074",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "After removing left recursion from A → Ab | Ac | d, the grammar is",
+  "options": [
+   "A → A'd, A' → bA' | cA' | ε",
+   "A → dA', A' → A'b | A'c | ε",
+   "A → dA', A' → bA' | cA' | ε",
+   "A → bA | cA | d"
+  ],
+  "answer": "C",
+  "why": "d must come first and the tail repeats. Rules such as A' → A'b are still left-recursive.",
+  "test": true
+ },
+ {
+  "id": "p2u08-075",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "Arrange the parsers in increasing power.<br>\nA. LALR(1), B. LR(0), C. CLR(1), D. SLR(1)",
+  "options": [
+   "B, A, D, C",
+   "B, D, C, A",
+   "B, D, A, C",
+   "D, B, A, C"
+  ],
+  "answer": "C",
+  "why": "LR(0) ⊂ SLR(1) ⊂ LALR(1) ⊂ CLR(1).",
+  "test": true
+ },
+ {
+  "id": "p2u08-076",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "Merging states of a CLR(1) parser to make an LALR(1) parser may introduce",
+  "options": [
+   "A shift-reduce conflict that was not there",
+   "Left recursion",
+   "A shift-shift conflict",
+   "A reduce-reduce conflict"
+  ],
+  "answer": "D",
+  "why": "States with the same core have the same shifts, so a new shift-reduce conflict cannot arise.",
+  "test": true
+ },
+ {
+  "id": "p2u08-077",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "A bottom-up parser traces",
+  "options": [
+   "A leftmost derivation",
+   "A leftmost derivation in reverse",
+   "A rightmost derivation from the start symbol",
+   "A rightmost derivation in reverse"
+  ],
+  "answer": "D",
+  "why": "It begins from the string and reduces handles. Top-down parsers produce leftmost derivations.",
+  "test": true
+ },
+ {
+  "id": "p2u08-084",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "Which statements are correct?<br>\nI. Every LL(1) grammar is unambiguous.<br>\nII. A left-recursive grammar can be LL(1).<br>\nIII. Yacc generates LALR(1) parsers.",
+  "options": [
+   "I, II and III",
+   "II and III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "answer": "D",
+  "why": "Left recursion causes overlapping FIRST sets or endless expansion, so II is false.",
+  "test": true
+ },
+ {
+  "id": "p2u08-092",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "The grammar S → SS | a is",
+  "options": [
+   "Unambiguous",
+   "Ambiguous",
+   "Not context-free",
+   "LL(1)"
+  ],
+  "answer": "B",
+  "why": "aaa has two parse trees. It is also left-recursive, so it is not LL(1).",
+  "test": true
+ },
+ {
+  "id": "p2u08-094",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "For S → Aa | b, A → c | ε, FIRST(S) is",
+  "options": [
+   "{a, b, c}",
+   "{b, c, ε}",
+   "{a, b, c, ε}",
+   "{b, c}"
+  ],
+  "answer": "A",
+  "why": "A may vanish, so a can come first. S itself cannot produce ε.",
+  "test": true
+ },
+ {
+  "id": "p2u08-095",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "A shift-reduce parser's handle is",
+  "options": [
+   "The start symbol",
+   "Any terminal symbol",
+   "A substring that matches a right side and whose reduction is a step of the reverse rightmost derivation",
+   "The first token only"
+  ],
+  "answer": "C",
+  "why": "Matching a right side alone is not sufficient.",
+  "test": true
+ },
+ {
+  "id": "p2u08-103",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "The grammar S → aS | aSbS | ε is",
+  "options": [
+   "LL(1)",
+   "Unable to generate ε",
+   "Regular",
+   "Ambiguous"
+  ],
+  "answer": "D",
+  "why": "The string aab has two parse trees, because b may match either a.",
+  "test": true
+ },
+ {
+  "id": "p2u08-104",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "Input to the syntax analyser is",
+  "options": [
+   "Three-address code",
+   "Machine code",
+   "A stream of tokens",
+   "A stream of characters"
+  ],
+  "answer": "C",
+  "why": "Characters are the input of the lexical analyser.",
+  "test": true
+ },
+ {
+  "id": "p2u08-118",
+  "topic": "paper-2/unit-08/06-lexical-and-syntax-analysis",
+  "q": "What is FOLLOW(S) for the grammar S → (S)S ∣ ε?",
+  "options": [
+   "{ $ }",
+   "{ (, ε }",
+   "{ ), $ }",
+   "{ (, ), $ }"
+  ],
+  "answer": "C",
+  "why": "S is the start, so $ belongs to it. Inside the brackets \")\" comes after S. The last S only repeats FOLLOW(S).",
+  "test": true
+ },
+ {
+  "id": "p2u08-046",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "label": "Attributes",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Synthesised attribute | **I** | Comes from the parent or from brothers |\n| **B** | Inherited attribute | **II** | Comes from the children |\n| **C** | S-attributed | **III** | Only synthesised attributes |\n| **D** | L-attributed | **IV** | Can be worked out from left to right |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "Every S-attributed definition is also L-attributed."
+ },
+ {
+  "id": "p2u08-047",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "label": "Value",
+  "q": "E → E₁ + T {E.v = E₁.v + 2 × T.v} ∣ T {E.v = T.v}, and T is a number. What is the value of 3 + 4 + 1?",
+  "options": [
+   "8",
+   "16",
+   "11",
+   "13"
+  ],
+  "answer": "D",
+  "why": "3, then 3 + 8 = 11, then 11 + 2 = 13."
+ },
+ {
+  "id": "p2u08-048",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "label": "Semantic error",
+  "q": "Which mistake is found by **semantic** analysis?",
+  "options": [
+   "A letter that the language does not know",
+   "A missing semicolon",
+   "Adding a number to an array",
+   "An unclosed bracket"
+  ],
+  "answer": "C",
+  "why": "Lexical analysis finds the unknown letter. The parser finds the other two."
+ },
+ {
+  "id": "p2u08-049",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "label": "Dependency graph",
+  "q": "Put the steps of working out attributes in order.\n\n- **A.** Work out the values\n- **B.** Build the parse tree\n- **C.** Draw arrows between attributes\n- **D.** Find an order without contradictions",
+  "options": [
+   "B, C, A, D",
+   "B, C, D, A",
+   "C, D, B, A",
+   "B, D, C, A"
+  ],
+  "answer": "B",
+  "why": "The third step is a topological sort. A cycle makes it impossible."
+ },
+ {
+  "id": "p2u08-050",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "label": "Dependency graph",
+  "q": "The dependency graph of the attributes in a parse tree contains a cycle. Then",
+  "options": [
+   "A postorder walk evaluates them",
+   "No order of evaluation exists for them",
+   "Only synthesised attributes are used",
+   "The grammar must be ambiguous"
+  ],
+  "answer": "B",
+  "why": "Evaluation follows a topological order, and a cyclic graph has none. With only synthesised attributes, a postorder walk is sufficient.\n\n"
+ },
+ {
+  "id": "p2u08-078",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "q": "An attribute whose value is computed from the attributes of a node's children is",
+  "options": [
+   "Dynamic",
+   "Synthesised",
+   "Inherited",
+   "L-attributed only"
+  ],
+  "answer": "B",
+  "why": "Inherited attributes come from the parent or siblings.",
+  "test": true
+ },
+ {
+  "id": "p2u08-093",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "q": "Which compiler phase reports the use of an undeclared variable?",
+  "options": [
+   "Syntax analysis",
+   "Lexical analysis",
+   "Semantic analysis",
+   "Code optimisation"
+  ],
+  "answer": "C",
+  "why": "The statement is syntactically correct. Its meaning needs the symbol table.",
+  "test": true
+ },
+ {
+  "id": "p2u08-106",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "q": "Which attribute definition can be evaluated during a single bottom-up LR parse most directly?",
+  "options": [
+   "One with circular dependencies",
+   "One with inherited attributes from right siblings",
+   "One with attributes from later statements",
+   "S-attributed"
+  ],
+  "answer": "D",
+  "why": "It uses only synthesised attributes, available at each reduction.",
+  "test": true
+ },
+ {
+  "id": "p2u08-117",
+  "topic": "paper-2/unit-08/07-semantic-analysis",
+  "q": "Which statements are true?\n\n- **A.** A synthesised attribute is worked out from the children\n- **B.** An inherited attribute can come from the parent or from brothers\n- **C.** An S-attributed definition has only synthesised attributes\n- **D.** An L-attributed definition may use brothers on the right",
+  "options": [
+   "A and B only",
+   "A, C and D only",
+   "A only",
+   "A, B and C only"
+  ],
+  "answer": "D",
+  "why": "L-attributed means that information flows from **left** to right. So one pass from left to right is enough.",
+  "test": true
+ },
+ {
+  "id": "p2u08-051",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Memory areas",
+  "q": "Match each area with its content.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Code | **I** | Instructions |\n| **B** | Static | **II** | Activation records |\n| **C** | Stack | **III** | Global variables |\n| **D** | Heap | **IV** | Memory asked for while running |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-III, C-I, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "B",
+  "why": "Stack and heap usually grow towards each other."
+ },
+ {
+  "id": "p2u08-052",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Quadruple",
+  "q": "Which quadruples belong to a = b + c × d?",
+  "options": [
+   "(×, c, d, t1), (+, b, t1, t2), (=, t2, –, a)",
+   "(=, a, b, t1), (+, t1, c, t2), (×, t2, d, a)",
+   "(×, c, d, a), (+, a, b, a), (=, a, –, a)",
+   "(+, b, c, t1), (×, t1, d, t2), (=, t2, –, a)"
+  ],
+  "answer": "A",
+  "why": "Multiplication comes first. Its result gets the name t1."
+ },
+ {
+  "id": "p2u08-053",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Activation record",
+  "q": "Which is **not** in an activation record?",
+  "options": [
+   "The local variables",
+   "The return address",
+   "The code of the function",
+   "The parameters"
+  ],
+  "answer": "C",
+  "why": "The code exists only once, however often the function is called."
+ },
+ {
+  "id": "p2u08-054",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "DAG",
+  "q": "How many inner nodes (operations) has the DAG of (a + b) × (a + b)?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": "D",
+  "why": "The repeated part a + b is drawn only once: one + and one ×."
+ },
+ {
+  "id": "p2u08-055",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Backpatching",
+  "q": "Backpatching is used mainly to",
+  "options": [
+   "Find the live variables in a block",
+   "Allocate registers by graph colouring",
+   "Fill in jump targets that were unknown when the jump was generated",
+   "Remove left recursion from a grammar"
+  ],
+  "answer": "C",
+  "why": "Lists of incomplete jumps are kept and completed later, so code can be made in one pass.\n\n"
+ },
+ {
+  "id": "p2u08-056",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Array addressing",
+  "q": "An array A[5..20] of 4-byte elements has base address 1000. In the form i × 4 + c, the compile-time constant c is",
+  "options": [
+   "980",
+   "1020",
+   "995",
+   "1000"
+  ],
+  "answer": "A",
+  "why": "c = base − low × width = 1000 − 5 × 4 = 980. Check: A[5] is at 20 + 980 = 1000.\n\n"
+ },
+ {
+  "id": "p2u08-057",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "label": "Activation tree",
+  "q": "At any moment, the activation records on the run-time stack correspond to",
+  "options": [
+   "A path from the root of the activation tree",
+   "All the leaves of the activation tree",
+   "All the children of the root",
+   "The whole activation tree"
+  ],
+  "answer": "A",
+  "why": "They are the calls that have begun and not finished: the current call and its ancestors.\n\n"
+ },
+ {
+  "id": "p2u08-082",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "The expression a + b + a + b is compiled with left associativity: ((a+b)+a)+b. How many three-address operations are needed without algebraic rearrangement?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "B",
+  "why": "t1 = a+b, t2 = t1+a, t3 = t2+b. The second a+b is not a subexpression in this grouping.",
+  "test": true
+ },
+ {
+  "id": "p2u08-085",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "Recursion in a programming language requires",
+  "options": [
+   "Static allocation only",
+   "Stack allocation of activation records",
+   "Heap allocation of all variables",
+   "No run-time storage"
+  ],
+  "answer": "B",
+  "why": "Several activations of one procedure exist together, so a single static record is insufficient.",
+  "test": true
+ },
+ {
+  "id": "p2u08-086",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "Which intermediate representation contains an explicit field for the result?",
+  "options": [
+   "Syntax tree",
+   "Indirect triple",
+   "Triple",
+   "Quadruple"
+  ],
+  "answer": "D",
+  "why": "Triples refer to a result by position.",
+  "test": true
+ },
+ {
+  "id": "p2u08-105",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "The three-address code a = b[i] is an example of",
+  "options": [
+   "A procedure call",
+   "An indexed copy statement",
+   "A binary arithmetic statement",
+   "An unconditional jump"
+  ],
+  "answer": "B",
+  "why": "It loads a value from a location determined by an index.",
+  "test": true
+ },
+ {
+  "id": "p2u08-115",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "Match each form with its fact.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Quadruple | **I** | Has fields for operator, two operands and result |\n| **B** | Triple | **II** | Needs no brackets |\n| **C** | DAG | **III** | Refers to a result by the number of its line |\n| **D** | Postfix | **IV** | Draws a repeated part only once |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-IV, B-III, C-II, D-I",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "Quadruples are easier to move around during optimisation, because results have names.",
+  "test": true
+ },
+ {
+  "id": "p2u08-116",
+  "topic": "paper-2/unit-08/08-run-time-system-and-intermediate-code",
+  "q": "Match each way with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | By value | **I** | Copied in at the start and copied back at the end |\n| **B** | By reference | **II** | The text of the argument is worked out at each use |\n| **C** | By value-result | **III** | The function gets the address |\n| **D** | By name | **IV** | The function gets a copy |",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "B",
+  "why": "C passes by value. C++ also has references.",
+  "test": true
+ },
+ {
+  "id": "p2u08-058",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "label": "Optimisations",
+  "q": "Match each name with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Constant folding | **I** | × 2 becomes a shift |\n| **B** | Dead code removal | **II** | 3 × 4 becomes 12 |\n| **C** | Loop-invariant motion | **III** | A fixed sum moves out of the loop |\n| **D** | Strength reduction | **IV** | A line whose result is never used goes away |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "Common subexpressions are also worked out only once."
+ },
+ {
+  "id": "p2u08-059",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "label": "Leaders",
+  "q": "1: i = 1; 2: t = i × 4; 3: i = i + 1; 4: if i &lt; 10 goto 2; 5: x = t. How many basic blocks are there?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": "A",
+  "why": "Leaders are line 1 (start), 2 (target of the jump) and 5 (after the jump)."
+ },
+ {
+  "id": "p2u08-060",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "label": "Peephole",
+  "q": "Which can a peephole optimiser do?\n\n- **A.** Remove a load directly after a store of the same value\n- **B.** Remove a jump to the next line\n- **C.** Move code between far-away functions\n- **D.** Drop x = x + 0",
+  "options": [
+   "A, C and D only",
+   "B and D only",
+   "A, B and D only",
+   "A, B and C only"
+  ],
+  "answer": "C",
+  "why": "It looks only at a small window of neighbouring instructions."
+ },
+ {
+  "id": "p2u08-061",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "label": "Registers",
+  "q": "Two values can share a register if",
+  "options": [
+   "they have the same type",
+   "they are never needed at the same time",
+   "they have similar names",
+   "they are used in the same loop"
+  ],
+  "answer": "B",
+  "why": "In graph colouring, values that are alive together get an edge and so different colours."
+ },
+ {
+  "id": "p2u08-062",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "label": "Natural loop",
+  "q": "In a flow graph, the edge n → d is a back edge that defines a natural loop when",
+  "options": [
+   "n is the entry node",
+   "n dominates d",
+   "d has only one successor",
+   "d dominates n"
+  ],
+  "answer": "D",
+  "why": "Then every path to n passes through the header d, so the loop has a single entry.\n\n"
+ },
+ {
+  "id": "p2u08-079",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "Replacing i \\* 4 inside a loop by a variable that is increased by 4 is",
+  "options": [
+   "Dead code elimination",
+   "Loop unrolling",
+   "Strength reduction",
+   "Constant folding"
+  ],
+  "answer": "C",
+  "why": "A costly multiplication becomes an addition. Folding evaluates constants at compile time.",
+  "test": true
+ },
+ {
+  "id": "p2u08-080",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "Which is a backward data-flow analysis?",
+  "options": [
+   "Available expressions",
+   "Live variable analysis",
+   "Reaching definitions",
+   "Constant propagation"
+  ],
+  "answer": "B",
+  "why": "Liveness depends on future use. The others carry facts forward.",
+  "test": true
+ },
+ {
+  "id": "p2u08-096",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "Replacing x = 2 \\* 8 by x = 16 at compile time is",
+  "options": [
+   "Code motion",
+   "Constant folding",
+   "Copy propagation",
+   "Strength reduction"
+  ],
+  "answer": "B",
+  "why": "The constant expression is evaluated early.",
+  "test": true
+ },
+ {
+  "id": "p2u08-097",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "The number of leaders in this code is\n\n```text\n1: i = 1\n2: t = i * 4\n3: i = i + 1\n4: if i <= 10 goto 2\n5: x = t\n```",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": "A",
+  "why": "Statement 1 (first), 2 (jump target) and 5 (after a jump).",
+  "test": true
+ },
+ {
+  "id": "p2u08-107",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "A register allocator that uses graph colouring puts an edge between two variables when",
+  "options": [
+   "They are both constants",
+   "They are in the same file",
+   "They have the same type",
+   "They are live at the same time"
+  ],
+  "answer": "D",
+  "why": "Such variables cannot share a register.",
+  "test": true
+ },
+ {
+  "id": "p2u08-113",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "Put the tools in the order in which a C program passes through them.\n\n- **A.** Assembler\n- **B.** Preprocessor\n- **C.** Compiler\n- **D.** Linker\n- **E.** Loader",
+  "options": [
+   "D, C, E, B, A",
+   "C, E, B, D, A",
+   "B, C, E, A, D",
+   "B, C, A, D, E"
+  ],
+  "answer": "D",
+  "why": "The first four make the program file. The loader brings it into memory when you start it.",
+  "test": true
+ },
+ {
+  "id": "p2u08-114",
+  "topic": "paper-2/unit-08/09-code-generation-and-optimization",
+  "q": "A compiler replaces x \\* 8 by x &lt;&lt; 3. What is this called?",
+  "options": [
+   "Loop unrolling",
+   "Strength reduction",
+   "Constant folding",
+   "Dead code removal"
+  ],
+  "answer": "B",
+  "why": "A dear operation is replaced by a cheaper one with the same result. Constant folding would work out something like 4 \\* 8 beforehand.",
+  "test": true
+ }
+]

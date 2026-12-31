@@ -1,0 +1,744 @@
+[
+ {
+  "id": "p1u08-001",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Memory units",
+  "q": "Match each unit with its size.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | 1 byte | **I** | 1024 bytes |\n| **B** | 1 KB | **II** | 1024 KB |\n| **C** | 1 MB | **III** | 8 bits |\n| **D** | 1 nibble | **IV** | 4 bits |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-I, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "In networks and on disks, kilo often means 1000."
+ },
+ {
+  "id": "p1u08-002",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Number system",
+  "q": "The binary form of decimal 45 is",
+  "options": [
+   "110101",
+   "101101",
+   "101011",
+   "100101"
+  ],
+  "answer": "B",
+  "why": "32 + 8 + 4 + 1 = 45."
+ },
+ {
+  "id": "p1u08-003",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Software",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | System software | **I** | Operating system |\n| **B** | Application software | **II** | Compiler |\n| **C** | Utility | **III** | Word processor |\n| **D** | Programming tool | **IV** | Virus scanner |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "answer": "D",
+  "why": "Utilities look after the computer itself."
+ },
+ {
+  "id": "p1u08-004",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Full forms",
+  "q": "Match each short form with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | ROM | **I** | Universal serial bus |\n| **B** | CPU | **II** | Portable document format |\n| **C** | USB | **III** | Central processing unit |\n| **D** | PDF | **IV** | Read only memory |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "B",
+  "why": "RAM is random access memory and loses its content without power."
+ },
+ {
+  "id": "p1u08-005",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Input or output",
+  "q": "Which device is used for both input **and** output?",
+  "options": [
+   "Touch screen",
+   "Mouse",
+   "Scanner",
+   "Printer"
+  ],
+  "answer": "A",
+  "why": "It shows a picture and accepts touches."
+ },
+ {
+  "id": "p1u08-006",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Types of computers",
+  "q": "Match each computer with its use.\n\n| List I | List II |\n|---|---|\n| A. Supercomputer | I. One person’s daily work |\n| B. Mainframe | II. Weather forecast |\n| C. Microcomputer | III. Lakhs of bank payments a day |\n| D. Embedded computer | IV. Inside a washing machine |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "A",
+  "why": "One huge calculation needs a supercomputer; very many small jobs need a mainframe."
+ },
+ {
+  "id": "p1u08-007",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Hybrid",
+  "q": "A machine measures blood pressure as a smooth signal, changes it to digits and stores the readings. It is best described as",
+  "options": [
+   "An analog computer",
+   "A digital computer",
+   "A hybrid computer",
+   "A mainframe"
+  ],
+  "answer": "C",
+  "why": "It joins the measuring part of an analog computer with the calculating and storing part of a digital one."
+ },
+ {
+  "id": "p1u08-008",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Order",
+  "q": "Which list goes from least to most powerful?",
+  "options": [
+   "Mini, micro, mainframe, super",
+   "Micro, mini, mainframe, super",
+   "Micro, mainframe, mini, super",
+   "Micro, mini, super, mainframe"
+  ],
+  "answer": "B",
+  "why": "Micro is smaller than mini, although \"mini\" sounds small."
+ },
+ {
+  "id": "p1u08-009",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "label": "Speed unit",
+  "q": "The speed of a supercomputer is usually given in",
+  "options": [
+   "DPI",
+   "FLOPS",
+   "Baud",
+   "RPM"
+  ],
+  "answer": "B",
+  "why": "FLOPS counts floating-point operations per second. DPI is for printers, baud for signals and RPM for disks."
+ },
+ {
+  "id": "p1u08-021",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The decimal value of the binary number 110110 is",
+  "options": [
+   "54",
+   "52",
+   "55",
+   "46"
+  ],
+  "answer": "A",
+  "why": "32+16+4+2 = 54.",
+  "test": true
+ },
+ {
+  "id": "p1u08-022",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The hexadecimal form of decimal 175 is",
+  "options": [
+   "A15",
+   "FA",
+   "AF",
+   "9F"
+  ],
+  "answer": "C",
+  "why": "175 = 10×16 + 15, so AF. A15 fails to convert 15 to F, and FA is 250.",
+  "test": true
+ },
+ {
+  "id": "p1u08-024",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "Arrange from fastest to slowest access.<br>\nA. Hard disk, B. Cache, C. Register, D. RAM",
+  "options": [
+   "C, B, D, A",
+   "C, D, B, A",
+   "C, B, A, D",
+   "B, C, D, A"
+  ],
+  "answer": "A",
+  "why": "Registers are inside the CPU, followed by cache, RAM and disk.",
+  "test": true
+ },
+ {
+  "id": "p1u08-027",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "Which is volatile memory?",
+  "options": [
+   "DVD",
+   "EEPROM",
+   "Flash memory",
+   "DRAM"
+  ],
+  "answer": "D",
+  "why": "DRAM loses data without power. The others keep it.",
+  "test": true
+ },
+ {
+  "id": "p1u08-034",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "How long will it take to transfer a 30 MB file at 12 Mbps? (Take 1 MB = 8 megabits.)",
+  "options": [
+   "2.5 seconds",
+   "25 seconds",
+   "20 seconds",
+   "36 seconds"
+  ],
+  "answer": "C",
+  "why": "240/12 = 20. Forgetting to convert bytes to bits gives 2.5.",
+  "test": true
+ },
+ {
+  "id": "p1u08-035",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "Which device is used for reading answer sheets with darkened circles?",
+  "options": [
+   "MICR",
+   "OCR",
+   "Plotter",
+   "OMR"
+  ],
+  "answer": "D",
+  "why": "OMR detects marks. OCR reads characters, MICR reads cheque ink, and a plotter is for output.",
+  "test": true
+ },
+ {
+  "id": "p1u08-037",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The third generation of computers used",
+  "options": [
+   "Vacuum tubes",
+   "Integrated circuits",
+   "Transistors",
+   "Microprocessors"
+  ],
+  "answer": "B",
+  "why": "Vacuum tubes were first, transistors second and microprocessors fourth.",
+  "test": true
+ },
+ {
+  "id": "p1u08-043",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The number of different values that can be represented with 10 bits is",
+  "options": [
+   "100",
+   "1024",
+   "512",
+   "1000"
+  ],
+  "answer": "B",
+  "why": "2¹⁰ = 1024. The value 512 is for 9 bits.",
+  "test": true
+ },
+ {
+  "id": "p1u08-044",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "Which file format is mainly for compressed photographic images?",
+  "options": [
+   "CSV",
+   "JPEG",
+   "MP3",
+   "EXE"
+  ],
+  "answer": "B",
+  "why": "MP3 is audio, CSV tabular text and EXE a program.",
+  "test": true
+ },
+ {
+  "id": "p1u08-045",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The octal equivalent of binary 1101110 is",
+  "options": [
+   "156",
+   "334",
+   "110",
+   "6E"
+  ],
+  "answer": "A",
+  "why": "Group as 001 101 110 = 156. The value 6E is hexadecimal and 110 is decimal.",
+  "test": true
+ },
+ {
+  "id": "p1u08-049",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "Which is NOT an operating system?",
+  "options": [
+   "Android",
+   "macOS",
+   "Linux",
+   "Oracle Database"
+  ],
+  "answer": "D",
+  "why": "It is a database management system.",
+  "test": true
+ },
+ {
+  "id": "p1u08-050",
+  "topic": "paper-1/unit-08/01-computer-basics",
+  "q": "The number of bytes in 2 KB (1 KB = 1024 bytes) is",
+  "options": [
+   "2048",
+   "16384",
+   "1024",
+   "2000"
+  ],
+  "answer": "A",
+  "why": "The value 16384 is the number of bits.",
+  "test": true
+ },
+ {
+  "id": "p1u08-010",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "label": "Internet words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | URL | **I** | Small note that a site keeps in your browser |\n| **B** | Browser | **II** | Address of a page |\n| **C** | Cookie | **III** | Finds pages by words |\n| **D** | Search engine | **IV** | Program that shows pages |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "C",
+  "why": "Chrome and Firefox are browsers. Google is a search engine."
+ },
+ {
+  "id": "p1u08-011",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "label": "E-mail",
+  "q": "In which field do addresses stay hidden from the other receivers?",
+  "options": [
+   "Cc",
+   "Bcc",
+   "Subject",
+   "To"
+  ],
+  "answer": "B",
+  "why": "Bcc means blind carbon copy."
+ },
+ {
+  "id": "p1u08-012",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "label": "Synchronous",
+  "q": "Which are synchronous (at the same time)?\n\n- **A.** Video conference\n- **B.** Discussion forum\n- **C.** Live chat\n- **D.** Recorded lecture",
+  "options": [
+   "A and C only",
+   "C and D only",
+   "A and D only",
+   "A and B only"
+  ],
+  "answer": "A",
+  "why": "Forums and recordings can be used at any time: asynchronous."
+ },
+ {
+  "id": "p1u08-013",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "label": "Networks",
+  "q": "A network that covers one building is a",
+  "options": [
+   "MAN",
+   "WAN",
+   "LAN",
+   "PAN"
+  ],
+  "answer": "C",
+  "why": "From small to large: PAN, LAN, MAN, WAN."
+ },
+ {
+  "id": "p1u08-014",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "label": "Safe address",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The s in https shows that the connection is encrypted.\n- **Reason R:** Every website whose address begins with https is honest.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "Encryption protects the way, not the intention. A false shop can also use https."
+ },
+ {
+  "id": "p1u08-019",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "Which protocol is used to send e-mail from a client to a server?",
+  "options": [
+   "IMAP",
+   "DNS",
+   "SMTP",
+   "POP3"
+  ],
+  "answer": "C",
+  "why": "SMTP sends. POP3 and IMAP retrieve mail, while DNS resolves names.",
+  "test": true
+ },
+ {
+  "id": "p1u08-020",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "A teacher wants to send a notice to 60 students without showing them each other's addresses. The teacher should use",
+  "options": [
+   "BCC",
+   "FTP",
+   "CC",
+   "Reply all"
+  ],
+  "answer": "A",
+  "why": "BCC hides recipients. CC shows them, and Reply all may expose the entire list.",
+  "test": true
+ },
+ {
+  "id": "p1u08-025",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "A program that copies itself through a network without attaching to a file is a",
+  "options": [
+   "Virus",
+   "Trojan horse",
+   "Cookie",
+   "Worm"
+  ],
+  "answer": "D",
+  "why": "Worms are self-contained and self-spreading. A virus needs a host, and a Trojan does not self-replicate.",
+  "test": true
+ },
+ {
+  "id": "p1u08-026",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "DNS is used to",
+  "options": [
+   "Encrypt web pages",
+   "Translate domain names into IP addresses",
+   "Block spam",
+   "Assign physical addresses"
+  ],
+  "answer": "B",
+  "why": "DNS works like a directory. Encryption is done by TLS.",
+  "test": true
+ },
+ {
+  "id": "p1u08-028",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "How many bits are in an IPv6 address?",
+  "options": [
+   "64",
+   "32",
+   "48",
+   "128"
+  ],
+  "answer": "D",
+  "why": "IPv4 has 32 bits and a MAC address has 48.",
+  "test": true
+ },
+ {
+  "id": "p1u08-029",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "An organisation gives selected suppliers access to part of its private network. This is",
+  "options": [
+   "A LAN",
+   "An intranet",
+   "An extranet",
+   "The World Wide Web"
+  ],
+  "answer": "C",
+  "why": "An extranet extends private access to chosen outsiders. An intranet is for insiders only.",
+  "test": true
+ },
+ {
+  "id": "p1u08-030",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "Which statements are correct?<br>\nI. The World Wide Web is a service that runs on the internet.<br>\nII. Tim Berners-Lee is credited with inventing the World Wide Web.<br>\nIII. A browser and a search engine are the same thing.",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answer": "A",
+  "why": "A browser is software for viewing pages; a search engine is a service for finding them.",
+  "test": true
+ },
+ {
+  "id": "p1u08-032",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "**Assertion (A):** IMAP is convenient for a person who reads the same mailbox on several devices.<br>\n**Reason (R):** IMAP keeps messages on the server and synchronises their status.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Server storage and synchronisation are the exact reason it suits several devices.",
+  "test": true
+ },
+ {
+  "id": "p1u08-033",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "**Assertion (A):** Freeware is always open source.<br>\n**Reason (R):** Open-source software makes its source code available under a licence.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Freeware is free of cost but its code may be closed. R is true.",
+  "test": true
+ },
+ {
+  "id": "p1u08-039",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "Which is a synchronous tool?",
+  "options": [
+   "Video conferencing",
+   "E-mail",
+   "Discussion forum",
+   "Recorded lecture"
+  ],
+  "answer": "A",
+  "why": "Participants are present simultaneously. The others can be used at different times.",
+  "test": true
+ },
+ {
+  "id": "p1u08-040",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "A message that looks like it is from a bank asks for your password. This is",
+  "options": [
+   "Encryption",
+   "Defragmentation",
+   "Phishing",
+   "Caching"
+  ],
+  "answer": "C",
+  "why": "It tries to trick the user into giving credentials.",
+  "test": true
+ },
+ {
+  "id": "p1u08-041",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "Which order of network size, from smallest to largest, is correct?",
+  "options": [
+   "WAN, MAN, LAN, PAN",
+   "PAN, MAN, LAN, WAN",
+   "LAN, PAN, MAN, WAN",
+   "PAN, LAN, MAN, WAN"
+  ],
+  "answer": "D",
+  "why": "Personal, local, metropolitan and wide. The reverse list is from largest to smallest.",
+  "test": true
+ },
+ {
+  "id": "p1u08-046",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "Software that encrypts a user's files and demands money is",
+  "options": [
+   "Ransomware",
+   "Freeware",
+   "Spyware",
+   "Adware"
+  ],
+  "answer": "A",
+  "why": "Spyware watches secretly; adware shows advertisements.",
+  "test": true
+ },
+ {
+  "id": "p1u08-048",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "IMAP differs from POP3 mainly because it",
+  "options": [
+   "Keeps and synchronises mail on the server",
+   "Translates domain names",
+   "Encrypts disks",
+   "Sends mail"
+  ],
+  "answer": "A",
+  "why": "Sending is by SMTP and name translation by DNS.",
+  "test": true
+ },
+ {
+  "id": "p1u08-051",
+  "topic": "paper-1/unit-08/02-internet-email-conferencing",
+  "q": "HTTPS differs from HTTP because it",
+  "options": [
+   "Works without a server",
+   "Is always faster",
+   "Is used only for e-mail",
+   "Encrypts communication by TLS"
+  ],
+  "answer": "D",
+  "why": "TLS adds confidentiality, integrity and server authentication.",
+  "test": true
+ },
+ {
+  "id": "p1u08-015",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "label": "Initiatives",
+  "q": "Match each initiative with its purpose.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | SWAYAM | **I** | One search for books and papers |\n| **B** | National Digital Library of India | **II** | Electronic journals for institutions |\n| **C** | Shodhganga | **III** | Online courses |\n| **D** | e-ShodhSindhu | **IV** | Store of Indian PhD theses |",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": "D",
+  "why": "Shodh Shuddhi offers software that finds copied text."
+ },
+ {
+  "id": "p1u08-016",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "label": "E-governance",
+  "q": "Match each short form with its partners.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | G2C | **I** | Government and citizens |\n| **B** | G2B | **II** | Between government offices |\n| **C** | G2G | **III** | Government and companies |\n| **D** | G2E | **IV** | Government and its employees |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-I, C-II, D-III",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "Paying a tax online is G2C. An online tender is G2B."
+ },
+ {
+  "id": "p1u08-017",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "label": "Virtual Labs",
+  "q": "The Virtual Labs project mainly offers",
+  "options": [
+   "money for new buildings",
+   "entrance examinations",
+   "experiments through the internet",
+   "printed laboratory books"
+  ],
+  "answer": "C",
+  "why": "Students of science and engineering can practise without a real laboratory."
+ },
+ {
+  "id": "p1u08-018",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "label": "Benefits",
+  "q": "Which are benefits of e-governance?\n\n- **A.** Services at any time\n- **B.** Less travelling for citizens\n- **C.** An end of the digital divide by itself\n- **D.** More openness about decisions",
+  "options": [
+   "A, B and D only",
+   "A and D only",
+   "B, C and D only",
+   "A, B and C only"
+  ],
+  "answer": "A",
+  "why": "People without access or skills can be left behind unless they get help."
+ },
+ {
+  "id": "p1u08-023",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "Match the initiative with its purpose.<br>\nI. Shodhganga, II. SWAYAM, III. e-Yantra, IV. VIDWAN<br>\na. Robotics education, b. Database of experts, c. Doctoral theses, d. MOOCs",
+  "options": [
+   "I-c, II-d, III-b, IV-a",
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-d, III-a, IV-b",
+   "I-b, II-d, III-a, IV-c"
+  ],
+  "answer": "C",
+  "why": "Shodhganga stores theses, SWAYAM hosts courses, e-Yantra covers robotics and VIDWAN lists experts.",
+  "test": true
+ },
+ {
+  "id": "p1u08-031",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "The passport application portal is an example of",
+  "options": [
+   "G2G",
+   "G2E",
+   "B2B",
+   "G2C"
+  ],
+  "answer": "D",
+  "why": "Government serves the citizen. G2G is between offices and G2E is for employees.",
+  "test": true
+ },
+ {
+  "id": "p1u08-036",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "DigiLocker is mainly used to",
+  "options": [
+   "Conduct video classes",
+   "Store and share verified digital documents",
+   "Search journal articles",
+   "Transfer money"
+  ],
+  "answer": "B",
+  "why": "It holds issued documents. BHIM-UPI transfers money.",
+  "test": true
+ },
+ {
+  "id": "p1u08-038",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "The Academic Bank of Credits is intended to",
+  "options": [
+   "Store academic credits so that they can be accumulated and transferred",
+   "Give education loans",
+   "Rank universities",
+   "Pay scholarships only"
+  ],
+  "answer": "A",
+  "why": "\"Credits\" here means course credits, not money. Ranking is done by NIRF.",
+  "test": true
+ },
+ {
+  "id": "p1u08-042",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "The unequal access to digital technology among groups is called the",
+  "options": [
+   "Digital literacy",
+   "Digital divide",
+   "Digital signature",
+   "Digital footprint"
+  ],
+  "answer": "B",
+  "why": "A footprint is the trace left online, and literacy is the ability to use technology.",
+  "test": true
+ },
+ {
+  "id": "p1u08-047",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "Which platform gives a single search window for digital learning resources in India and was developed by IIT Kharagpur?",
+  "options": [
+   "UMANG",
+   "National Digital Library of India",
+   "SWAYAM Prabha",
+   "NIRF"
+  ],
+  "answer": "B",
+  "why": "SWAYAM Prabha is television, NIRF is a ranking and UMANG offers services.",
+  "test": true
+ },
+ {
+  "id": "p1u08-052",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "Which service is used in India to publish open government datasets?",
+  "options": [
+   "data.gov.in",
+   "VIDWAN",
+   "Shodhganga",
+   "e-Yantra"
+  ],
+  "answer": "A",
+  "why": "Shodhganga is for theses, e-Yantra robotics and VIDWAN experts.",
+  "test": true
+ },
+ {
+  "id": "p1u08-053",
+  "topic": "paper-1/unit-08/03-digital-initiatives-governance",
+  "q": "An example of G2B service is",
+  "options": [
+   "The GST portal used by firms",
+   "A citizen's passport application",
+   "An employee's leave system",
+   "File transfer between two ministries"
+  ],
+  "answer": "A",
+  "why": "It connects government and business.",
+  "test": true
+ }
+]

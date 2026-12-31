@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "p2u06-001",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Choosing a model",
+  "q": "Needs are clear and will not change, and the customer wants strict stages with documents. Which model fits best?",
+  "options": [
+   "Extreme programming",
+   "Prototype",
+   "Spiral",
+   "Waterfall"
+  ],
+  "answer": "D",
+  "why": "Waterfall works when needs are fixed at the start."
+ },
+ {
+  "id": "p2u06-002",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Risk",
+  "q": "Which model looks at risk again in every round?",
+  "options": [
+   "Spiral",
+   "Incremental",
+   "Waterfall",
+   "Prototype"
+  ],
+  "answer": "A",
+  "why": "Each loop of the spiral has a step for risk analysis."
+ },
+ {
+  "id": "p2u06-003",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Scrum words",
+  "q": "Match each Scrum word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Sprint | **I** | Show the result to the customer |\n| **B** | Product backlog | **II** | A fixed short period of work |\n| **C** | Daily scrum | **III** | Ordered list of everything wanted |\n| **D** | Sprint review | **IV** | Short daily meeting of the team |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "The team takes items from the product backlog into each sprint."
+ },
+ {
+  "id": "p2u06-004",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Models by key phrase",
+  "q": "Match.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | RAD | **I** | Several teams, very short cycle, ready parts |\n| **B** | Incremental | **II** | Every design step has a matching test step |\n| **C** | V-model | **III** | The core product is delivered first |\n| **D** | Extreme programming | **IV** | Two people at one computer, tests first |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "Pair programming and test-first work are practices of extreme programming."
+ },
+ {
+  "id": "p2u06-005",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Agile ideas",
+  "q": "Which are ideas of the Agile Manifesto?\n\n- **A.** Working software matters more than thick documents\n- **B.** Answering change matters more than following a plan\n- **C.** Contracts matter more than working with the customer\n- **D.** People and talking matter more than tools",
+  "options": [
+   "A, B and C only",
+   "D only",
+   "A, B and D only",
+   "B only"
+  ],
+  "answer": "C",
+  "why": "Agile values working with the customer more than contracts."
+ },
+ {
+  "id": "p2u06-006",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Prototype model",
+  "q": "Put the steps in order.\n\n- **A.** Make a quick design\n- **B.** Collect the first needs\n- **C.** Customer tries it and comments\n- **D.** Build the prototype",
+  "options": [
+   "B, A, D, C",
+   "B, D, A, C",
+   "D, B, A, C",
+   "C, A, D, B"
+  ],
+  "answer": "A",
+  "why": "The loop repeats until the customer is satisfied. Then the real system is built."
+ },
+ {
+  "id": "p2u06-007",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Prototype",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A throw-away prototype should not simply become the final product.\n- **Reason R:** It is often built quickly, with little care for quality and upkeep.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Shortcuts that are fine for a trial are dangerous in a real product."
+ },
+ {
+  "id": "p2u06-008",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Activities",
+  "q": "Which framework activity comes first in the generic process model?",
+  "options": [
+   "Planning",
+   "Communication",
+   "Construction",
+   "Modelling"
+  ],
+  "answer": "B",
+  "why": "The order is communication, planning, modelling, construction, deployment."
+ },
+ {
+  "id": "p2u06-009",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Adaptive Software Development",
+  "q": "What are the three phases of Adaptive Software Development?",
+  "options": [
+   "Inception, construction, transition",
+   "Predict, measure, control",
+   "Plan, build, test",
+   "Speculate, collaborate, learn"
+  ],
+  "answer": "D",
+  "why": "Speculation replaces rigid planning because the result is uncertain. Inception, construction and transition belong to the Unified Process.\n\n"
+ },
+ {
+  "id": "p2u06-010",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Feature Driven Development",
+  "q": "What is the first activity in Feature Driven Development?",
+  "options": [
+   "Build a feature list",
+   "Develop an overall model",
+   "Build by feature",
+   "Plan by feature"
+  ],
+  "answer": "B",
+  "why": "The order is: overall model, feature list, plan by feature, design by feature, build by feature.\n\n"
+ },
+ {
+  "id": "p2u06-011",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Crystal",
+  "q": "A member of the Crystal family of methods is chosen mainly by",
+  "options": [
+   "Team size and criticality of the system",
+   "The programming language used",
+   "The number of function points only",
+   "The length of the requirements document"
+  ],
+  "answer": "A",
+  "why": "More people and higher risk call for heavier methods, shown by darker colours such as Orange and Red.\n\n"
+ },
+ {
+  "id": "p2u06-012",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "label": "Aspect-oriented development",
+  "q": "Which is the best candidate for a separate aspect?",
+  "options": [
+   "The tax formula used in one class",
+   "A sort routine called from one place",
+   "Logging needed in many unrelated modules",
+   "The main function of a program"
+  ],
+  "answer": "C",
+  "why": "Aspects hold cross-cutting concerns, which would otherwise be repeated across modules.\n\n"
+ },
+ {
+  "id": "p2u06-051",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "q": "Which process model is mainly risk-driven?",
+  "options": [
+   "RAD model",
+   "Waterfall model",
+   "Spiral model",
+   "V-model"
+  ],
+  "answer": "C",
+  "why": "Every spiral loop includes risk analysis. Waterfall and V are sequential, RAD is time-driven.",
+  "test": true
+ },
+ {
+  "id": "p2u06-071",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "q": "Which statements about Scrum are correct?<br>\nI. The Product Owner orders the product backlog.<br>\nII. A sprint is a fixed period of one month or less.<br>\nIII. The Scrum Master is the sole person who writes code.",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": "D",
+  "why": "Developers build the product. The Scrum Master helps the team work effectively.",
+  "test": true
+ },
+ {
+  "id": "p2u06-076",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "q": "A client is unsure of the interface and wants to see screens early. The most suitable approach is",
+  "options": [
+   "Big bang testing",
+   "Formal proof only",
+   "Prototyping",
+   "Waterfall"
+  ],
+  "answer": "C",
+  "why": "Prototypes clarify unclear requirements. Waterfall needs them fixed first.",
+  "test": true
+ },
+ {
+  "id": "p2u06-086",
+  "topic": "paper-2/unit-06/01-software-process-models",
+  "q": "The agile manifesto prefers",
+  "options": [
+   "Documentation over working software",
+   "Responding to change over following a plan",
+   "Contract negotiation over customer collaboration",
+   "Processes over individuals"
+  ],
+  "answer": "B",
+  "why": "The other three reverse the values of the manifesto.",
+  "test": true
+ },
+ {
+  "id": "p2u06-013",
+  "topic": "paper-2/unit-06/02-requirements",
+  "label": "Functional?",
+  "q": "Which is a **functional** requirement?",
+  "options": [
+   "The code follows a house style",
+   "The page opens within 2 seconds",
+   "The system is available 99.9% of the time",
+   "The user can cancel an order"
+  ],
+  "answer": "D",
+  "why": "It says what the system does. The others say how well."
+ },
+ {
+  "id": "p2u06-014",
+  "topic": "paper-2/unit-06/02-requirements",
+  "label": "Finding needs",
+  "q": "Match each technique with its strength.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Interview | **I** | Deep answers from a few people |\n| **B** | Questionnaire | **II** | Shows what people really do |\n| **C** | Observation | **III** | Users see and try an early version |\n| **D** | Prototype | **IV** | Answers from very many people |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": "A",
+  "why": "Good projects mix several techniques."
+ },
+ {
+  "id": "p2u06-015",
+  "topic": "paper-2/unit-06/02-requirements",
+  "label": "Use cases",
+  "q": "Which are true?\n\n- **A.** An actor can be another system\n- **B.** «include» means a part that is always done\n- **C.** «extend» means a part that is always done\n- **D.** A use case describes a goal of the user",
+  "options": [
+   "A, B and C only",
+   "D only",
+   "A, B and D only",
+   "A, C and D only"
+  ],
+  "answer": "C",
+  "why": "«extend» is an extra that happens only sometimes."
+ },
+ {
+  "id": "p2u06-016",
+  "topic": "paper-2/unit-06/02-requirements",
+  "label": "SRS",
+  "q": "\"The system shall be fast.\" What is wrong with this requirement?",
+  "options": [
+   "It is functional",
+   "It cannot be tested",
+   "It is too long",
+   "It names a user"
+  ],
+  "answer": "B",
+  "why": "\"95% of answers within one second\" could be tested."
+ },
+ {
+  "id": "p2u06-017",
+  "topic": "paper-2/unit-06/02-requirements",
+  "label": "Use cases",
+  "q": "The use case \"Apply coupon\" is used only sometimes during \"Pay bill\". The relation is",
+  "options": [
+   "Pay bill includes Apply coupon",
+   "Apply coupon generalises Pay bill",
+   "Apply coupon extends Pay bill",
+   "Pay bill extends Apply coupon"
+  ],
+  "answer": "C",
+  "why": "`extend` is for optional behaviour, and the arrow goes from the optional case to the base case. `include` is for a part that is always used.\n\n"
+ },
+ {
+  "id": "p2u06-066",
+  "topic": "paper-2/unit-06/02-requirements",
+  "q": "\"The system shall handle 500 users at the same time\" is",
+  "options": [
+   "A functional requirement",
+   "A use case actor",
+   "A non-functional requirement",
+   "A design constraint on colour"
+  ],
+  "answer": "C",
+  "why": "It describes performance, not a function.",
+  "test": true
+ },
+ {
+  "id": "p2u06-082",
+  "topic": "paper-2/unit-06/02-requirements",
+  "q": "Which document states what the system should do, for agreement between customer and developer?",
+  "options": [
+   "Test log",
+   "SRS",
+   "Gantt chart",
+   "Source listing"
+  ],
+  "answer": "B",
+  "why": "A Gantt chart shows a schedule.",
+  "test": true
+ },
+ {
+  "id": "p2u06-096",
+  "topic": "paper-2/unit-06/02-requirements",
+  "q": "Put the activities in their usual order.\n\n- **A.** Collect the needs from the people involved\n- **B.** Write the specification\n- **C.** Check it with the customer\n- **D.** Analyse them and settle conflicts",
+  "options": [
+   "C, D, A, B",
+   "A, D, B, C",
+   "B, D, C, A",
+   "A, C, B, D"
+  ],
+  "answer": "B",
+  "why": "In practice the activities overlap and repeat, but this is the main direction.",
+  "test": true
+ },
+ {
+  "id": "p2u06-097",
+  "topic": "paper-2/unit-06/02-requirements",
+  "q": "Match each sentence with its kind.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | The system prints a receipt | **I** | Performance |\n| **B** | 90% of searches end within one second | **II** | Functional |\n| **C** | Passwords are never stored as plain text | **III** | Security |\n| **D** | A new clerk can learn it in two hours | **IV** | Usability |",
+  "options": [
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "C",
+  "why": "The last three are non-functional: they say **how well** the system works, not what it does.",
+  "test": true
+ },
+ {
+  "id": "p2u06-018",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Best cohesion",
+  "q": "Which kind of cohesion is the best?",
+  "options": [
+   "Temporal",
+   "Coincidental",
+   "Logical",
+   "Functional"
+  ],
+  "answer": "D",
+  "why": "All parts of the module work together on exactly one task."
+ },
+ {
+  "id": "p2u06-019",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Worst coupling",
+  "q": "Module A changes a variable **inside** module B directly. Which coupling is this?",
+  "options": [
+   "Control",
+   "Stamp",
+   "Common",
+   "Content"
+  ],
+  "answer": "D",
+  "why": "Content coupling is the strongest and the worst."
+ },
+ {
+  "id": "p2u06-020",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Cohesion",
+  "q": "Order these from weakest to strongest.\n\n- **A.** Coincidental\n- **B.** Temporal\n- **C.** Functional\n- **D.** Communicational",
+  "options": [
+   "A, B, D, C",
+   "C, B, A, D",
+   "D, B, C, A",
+   "A, D, C, B"
+  ],
+  "answer": "A",
+  "why": "The full order is coincidental, logical, temporal, procedural, communicational, sequential, functional."
+ },
+ {
+  "id": "p2u06-021",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Coupling",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Data | **I** | A whole student record is passed, but only the name is used |\n| **B** | Stamp | **II** | print(flag) does different jobs for different flags |\n| **C** | Control | **III** | area(length, width) gets two numbers |\n| **D** | Common | **IV** | Two modules use the same global variable |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": "B",
+  "why": "Pass only the data that is needed: that is data coupling."
+ },
+ {
+  "id": "p2u06-022",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "UML",
+  "q": "Match each diagram with its question.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Class | **I** | Which messages are sent, in which order? |\n| **B** | Sequence | **II** | Which classes exist, and how are they linked? |\n| **C** | State | **III** | How does one object change over time? |\n| **D** | Use case | **IV** | Who uses the system for what? |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": "C",
+  "why": "Class diagrams are static. The others show behaviour."
+ },
+ {
+  "id": "p2u06-023",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Design patterns",
+  "q": "Match each pattern with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Singleton | **I** | Create objects without naming the exact class |\n| **B** | Observer | **II** | Only one object of the class |\n| **C** | Factory | **III** | Tell all listeners about a change |\n| **D** | Adapter | **IV** | Make two unlike interfaces fit |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "C",
+  "why": "Singleton and Factory create objects. Adapter is structural. Observer is about behaviour."
+ },
+ {
+  "id": "p2u06-024",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "Good design",
+  "q": "Which are signs of a good design?\n\n- **A.** High cohesion\n- **B.** High coupling\n- **C.** Information hiding\n- **D.** Clear interfaces",
+  "options": [
+   "C only",
+   "A, B and D only",
+   "A only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "Aim for high cohesion and **low** coupling."
+ },
+ {
+  "id": "p2u06-025",
+  "topic": "paper-2/unit-06/03-software-design",
+  "label": "MVC",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** In MVC the look of a page can be changed without touching the business rules.\n- **Reason R:** The controller receives the actions of the user.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for A is that the view and the model are separate parts."
+ },
+ {
+  "id": "p2u06-052",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "A module performs only one well-defined task. Its cohesion is",
+  "options": [
+   "Coincidental",
+   "Logical",
+   "Temporal",
+   "Functional"
+  ],
+  "answer": "D",
+  "why": "Functional is the strongest. Temporal groups tasks done at the same time, and logical groups similar kinds of tasks.",
+  "test": true
+ },
+ {
+  "id": "p2u06-053",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Two modules read and change the same global data. The coupling is",
+  "options": [
+   "Data",
+   "Content",
+   "Stamp",
+   "Common"
+  ],
+  "answer": "D",
+  "why": "Global data gives common coupling. Content coupling would involve changing the other's internal code.",
+  "test": true
+ },
+ {
+  "id": "p2u06-054",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Arrange coupling from best to worst.<br>\nA. Control, B. Data, C. Content, D. Stamp, E. Common",
+  "options": [
+   "B, D, A, E, C",
+   "B, A, D, E, C",
+   "B, D, A, C, E",
+   "D, B, A, E, C"
+  ],
+  "answer": "A",
+  "why": "Data, stamp, control, (external), common, content.",
+  "test": true
+ },
+ {
+  "id": "p2u06-060",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "**Assertion (A):** A data flow diagram shows the order in which decisions are made.<br>\n**Reason (R):** A data flow diagram shows the movement of data among processes, stores and external entities.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "DFDs have no control flow, so A is false. Flowcharts show decisions.",
+  "test": true
+ },
+ {
+  "id": "p2u06-063",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Match the pattern with its purpose.<br>\nI. Observer, II. Adapter, III. Singleton, IV. Decorator<br>\na. One instance only, b. Notify dependants of a change, c. Add behaviour dynamically, d. Convert an interface",
+  "options": [
+   "I-a, II-d, III-b, IV-c",
+   "I-d, II-b, III-a, IV-c",
+   "I-b, II-d, III-a, IV-c",
+   "I-b, II-c, III-a, IV-d"
+  ],
+  "answer": "C",
+  "why": "Observer is behavioural, Adapter and Decorator structural, and Singleton creational.",
+  "test": true
+ },
+ {
+  "id": "p2u06-073",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "In the context diagram of a system, the number of processes is",
+  "options": [
+   "One",
+   "Seven",
+   "Equal to the number of data stores",
+   "Zero"
+  ],
+  "answer": "A",
+  "why": "The whole system is one process with external entities around it.",
+  "test": true
+ },
+ {
+  "id": "p2u06-074",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "In UML, a filled diamond at the \"House\" end of a line from House to Room means",
+  "options": [
+   "Dependency: a house uses a room briefly",
+   "Inheritance: a room is a house",
+   "Composition: a room does not exist without its house",
+   "Aggregation: a room can exist independently"
+  ],
+  "answer": "C",
+  "why": "The hollow diamond is aggregation and a hollow triangle is inheritance.",
+  "test": true
+ },
+ {
+  "id": "p2u06-077",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "A module formats a date, prints a cheque and sorts names, with no relationship. Its cohesion is",
+  "options": [
+   "Coincidental",
+   "Functional",
+   "Communicational",
+   "Sequential"
+  ],
+  "answer": "A",
+  "why": "Unrelated tasks grouped together are the weakest form.",
+  "test": true
+ },
+ {
+  "id": "p2u06-083",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "The strategy pattern belongs to which category?",
+  "options": [
+   "Behavioural",
+   "Structural",
+   "Concurrency",
+   "Creational"
+  ],
+  "answer": "A",
+  "why": "It lets algorithms be exchanged, which concerns behaviour.",
+  "test": true
+ },
+ {
+  "id": "p2u06-087",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Passing a complete record when only one field is needed is",
+  "options": [
+   "Common coupling",
+   "Data coupling",
+   "Content coupling",
+   "Stamp coupling"
+  ],
+  "answer": "D",
+  "why": "Data coupling passes only what is needed.",
+  "test": true
+ },
+ {
+  "id": "p2u06-092",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Which UML diagram best shows messages between objects in order of time?",
+  "options": [
+   "Component diagram",
+   "Class diagram",
+   "Sequence diagram",
+   "Deployment diagram"
+  ],
+  "answer": "C",
+  "why": "The others show static structure.",
+  "test": true
+ },
+ {
+  "id": "p2u06-093",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Making a class open for extension but closed for modification is",
+  "options": [
+   "Brooks's law",
+   "The single responsibility principle",
+   "The open-closed principle",
+   "The Liskov substitution principle"
+  ],
+  "answer": "C",
+  "why": "It is the \"O\" in SOLID.",
+  "test": true
+ },
+ {
+  "id": "p2u06-103",
+  "topic": "paper-2/unit-06/03-software-design",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Logical cohesion is better than functional cohesion.\n- **Reason R:** In functional cohesion all parts of a module work on one task.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Functional cohesion is the best kind. Logical cohesion only puts similar jobs in one module, and a flag chooses between them.",
+  "test": true
+ },
+ {
+  "id": "p2u06-026",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "Risk exposure",
+  "q": "A risk has the chance 0.3 and would cost ₹2,00,000. What is the exposure?",
+  "options": [
+   "₹2,00,000",
+   "₹60,000",
+   "₹1,40,000",
+   "₹6,667"
+  ],
+  "answer": "B",
+  "why": "0.3 × 2,00,000 = 60,000."
+ },
+ {
+  "id": "p2u06-027",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "CMM levels",
+  "q": "Match each level with its key phrase.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Initial | **I** | Basic project management |\n| **B** | Repeatable | **II** | One written process for the whole organisation |\n| **C** | Defined | **III** | Depends on single heroes |\n| **D** | Managed | **IV** | Measured with numbers |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": "A",
+  "why": "The fifth level, optimising, keeps improving the process."
+ },
+ {
+  "id": "p2u06-028",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "Availability",
+  "q": "A system runs 190 hours on average between failures and needs 10 hours for repair. What is its availability?",
+  "options": [
+   "95%",
+   "90%",
+   "99%",
+   "5.3%"
+  ],
+  "answer": "A",
+  "why": "190/200 = 0.95."
+ },
+ {
+  "id": "p2u06-029",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "Reviews",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Mistakes should be found as early as possible.\n- **Reason R:** A mistake found late costs much more to repair.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A wrong requirement can spoil design, code and tests."
+ },
+ {
+  "id": "p2u06-030",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "ISO 9126",
+  "q": "Which is NOT one of the six main quality characteristics of ISO 9126?",
+  "options": [
+   "Efficiency",
+   "Usability",
+   "Portability",
+   "Testability"
+  ],
+  "answer": "D",
+  "why": "The six are functionality, reliability, usability, efficiency, maintainability and portability. Testability is a sub-characteristic of maintainability.\n\n"
+ },
+ {
+  "id": "p2u06-031",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "label": "Risk exposure",
+  "q": "A project planned to reuse 40 components, but only 75% may be usable. Each missing one needs 100 LOC at ₹15 per LOC. If the probability of this risk is 0.6, the risk exposure is",
+  "options": [
+   "₹27,000",
+   "₹15,000",
+   "₹36,000",
+   "₹9,000"
+  ],
+  "answer": "D",
+  "why": "10 components must be written: 10 × 100 × 15 = ₹15,000. Exposure = 0.6 × 15,000 = ₹9,000.\n\n"
+ },
+ {
+  "id": "p2u06-067",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "q": "Which CMM level is characterised by a documented, standard process across the organisation?",
+  "options": [
+   "Level 1, Initial",
+   "Level 2, Repeatable",
+   "Level 4, Managed",
+   "Level 3, Defined"
+  ],
+  "answer": "D",
+  "why": "Level 2 is about project-level management, and level 4 adds quantitative control.",
+  "test": true
+ },
+ {
+  "id": "p2u06-070",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "q": "A team finds 45 errors before delivery, and users report 5 defects. The defect removal efficiency is",
+  "options": [
+   "0.11",
+   "0.80",
+   "0.45",
+   "0.90"
+  ],
+  "answer": "D",
+  "why": "45/50 = 0.9.",
+  "test": true
+ },
+ {
+  "id": "p2u06-075",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "q": "A system has MTTF 495 hours and MTTR 5 hours. Its availability is",
+  "options": [
+   "99%",
+   "1%",
+   "98%",
+   "95%"
+  ],
+  "answer": "A",
+  "why": "495/500 = 0.99. The value 1% is the unavailability.",
+  "test": true
+ },
+ {
+  "id": "p2u06-100",
+  "topic": "paper-2/unit-06/04-software-quality",
+  "q": "Match each quality with a part of it.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Reliability | **I** | Time behaviour |\n| **B** | Efficiency | **II** | Fault tolerance |\n| **C** | Maintainability | **III** | Changeability |\n| **D** | Portability | **IV** | Installability |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "C",
+  "why": "The other two qualities in ISO 9126 are functionality and usability.",
+  "test": true
+ },
+ {
+  "id": "p2u06-032",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "Function points",
+  "q": "A project has 80 function points and the team makes 5 a week. How long does it take?",
+  "options": [
+   "13 weeks",
+   "20 weeks",
+   "16 weeks",
+   "400 weeks"
+  ],
+  "answer": "C",
+  "why": "80/5 = 16."
+ },
+ {
+  "id": "p2u06-033",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "COCOMO modes",
+  "q": "Match each mode with its project.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Organic | **I** | Small team, familiar problem |\n| **B** | Semi-detached | **II** | Used in intermediate COCOMO |\n| **C** | Embedded | **III** | Mixed team, medium size |\n| **D** | Cost drivers | **IV** | Tight limits of hardware and rules |",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-III, C-IV, D-II",
+   "A-II, B-III, C-I, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "B",
+  "why": "The last line belongs to a stage of the model, not to a mode."
+ },
+ {
+  "id": "p2u06-034",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "Earned value",
+  "q": "BCWP is ₹90,000 and ACWP is ₹1,00,000. What is the cost performance index?",
+  "options": [
+   "1.90",
+   "1.11",
+   "0.10",
+   "0.90"
+  ],
+  "answer": "D",
+  "why": "90/100 = 0.9: below 1, so the project is too dear."
+ },
+ {
+  "id": "p2u06-035",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "Brooks's law",
+  "q": "Adding people to a late project makes it later, because\n\n- **A.** new people must be trained\n- **B.** more people need more talking to each other\n- **C.** new people always work more slowly for ever\n- **D.** work cannot always be split",
+  "options": [
+   "B, C and D only",
+   "A, B and D only",
+   "A and B only",
+   "A only"
+  ],
+  "answer": "B",
+  "why": "With n people there are n(n − 1)/2 possible links."
+ },
+ {
+  "id": "p2u06-036",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "LOC estimation",
+  "q": "The optimistic, most likely and pessimistic sizes of a module are 3000, 5000 and 13,000 LOC. The expected size is",
+  "options": [
+   "5000 LOC",
+   "6000 LOC",
+   "8000 LOC",
+   "7000 LOC"
+  ],
+  "answer": "B",
+  "why": "(3000 + 4 × 5000 + 13,000)/6 = 36,000/6 = 6000.\n\n"
+ },
+ {
+  "id": "p2u06-037",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "label": "Timeline chart",
+  "q": "On a timeline (Gantt) chart, a diamond usually marks",
+  "options": [
+   "A decision",
+   "A risk",
+   "A milestone",
+   "A task on the critical path"
+  ],
+  "answer": "C",
+  "why": "Bars show tasks over the calendar. In a flowchart, a diamond is a decision.\n\n"
+ },
+ {
+  "id": "p2u06-056",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "The unadjusted function point count is 150 and the sum of 14 factors is 35. The function point count is",
+  "options": [
+   "150",
+   "202.5",
+   "97.5",
+   "157.5"
+  ],
+  "answer": "A",
+  "why": "150×(0.65+0.35) = 150. Omitting the factors gives 97.5.",
+  "test": true
+ },
+ {
+  "id": "p2u06-057",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "In basic COCOMO, a small team working on a familiar in-house payroll system is classed as",
+  "options": [
+   "Semi-detached",
+   "Organic",
+   "Real-time",
+   "Embedded"
+  ],
+  "answer": "B",
+  "why": "Organic projects are small with stable needs. Embedded ones have tight hardware or operational constraints.",
+  "test": true
+ },
+ {
+  "id": "p2u06-065",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "PV = ₹200, EV = ₹240, AC = ₹260. The project is",
+  "options": [
+   "Behind schedule and over budget",
+   "Ahead of schedule and over budget",
+   "Ahead of schedule and under budget",
+   "Behind schedule and under budget"
+  ],
+  "answer": "B",
+  "why": "SV = +40 and CV = -20.",
+  "test": true
+ },
+ {
+  "id": "p2u06-068",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "Brooks's law states that",
+  "options": [
+   "Adding people to a late software project makes it later",
+   "Software doubles every two years",
+   "Testing proves that software is correct",
+   "80% of defects come from 20% of modules"
+  ],
+  "answer": "A",
+  "why": "New people need training and increase communication. The 80-20 statement is the Pareto principle.",
+  "test": true
+ },
+ {
+  "id": "p2u06-079",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "A risk has probability 0.2 and a loss of ₹4,00,000. The exposure is",
+  "options": [
+   "₹8,00,000",
+   "₹4,00,200",
+   "₹80,000",
+   "₹20,000"
+  ],
+  "answer": "C",
+  "why": "0.2×400000 = 80000.",
+  "test": true
+ },
+ {
+  "id": "p2u06-085",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "EV = 50, AC = 40, PV = 60. The cost and schedule performance indices are",
+  "options": [
+   "1.25 and 0.83",
+   "1.25 and 1.20",
+   "0.80 and 1.20",
+   "0.83 and 1.25"
+  ],
+  "answer": "A",
+  "why": "CPI = 50/40; SPI = 50/60.",
+  "test": true
+ },
+ {
+  "id": "p2u06-089",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "Effort is 100 person-months and development time 20 months. The average staff size is",
+  "options": [
+   "0.2",
+   "2000",
+   "5",
+   "120"
+  ],
+  "answer": "C",
+  "why": "100/20.",
+  "test": true
+ },
+ {
+  "id": "p2u06-094",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "The number of person-months in organic basic COCOMO for 10 KLOC (10^1.05 ≈ 11.22) is about",
+  "options": [
+   "11.2",
+   "33.7",
+   "24",
+   "26.9"
+  ],
+  "answer": "D",
+  "why": "2.4×11.22 = 26.9. Semi-detached would use 3.0.",
+  "test": true
+ },
+ {
+  "id": "p2u06-098",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "A project has 120 unadjusted function points and the 14 general characteristics add up to 40. How many adjusted function points are there?",
+  "options": [
+   "126",
+   "160",
+   "168",
+   "120"
+  ],
+  "answer": "A",
+  "why": "Factor = 0.65 + 0.01 × 40 = 1.05. 120 × 1.05 = 126.",
+  "test": true
+ },
+ {
+  "id": "p2u06-099",
+  "topic": "paper-2/unit-06/05-estimation-and-scheduling",
+  "q": "Basic COCOMO for an organic project uses E = 2.4 × KLOC^1.05. About how much effort does a project of 10 KLOC need?",
+  "options": [
+   "24 person-months",
+   "36 person-months",
+   "30 person-months",
+   "27 person-months"
+  ],
+  "answer": "D",
+  "why": "10^1.05 ≈ 11.22 and 2.4 × 11.22 ≈ 26.9.",
+  "test": true
+ },
+ {
+  "id": "p2u06-038",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Cyclomatic complexity",
+  "q": "A flow graph has 11 edges and 8 nodes, in one piece. What is its cyclomatic complexity?",
+  "options": [
+   "19",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": "D",
+  "why": "E − N + 2 = 11 − 8 + 2 = 5."
+ },
+ {
+  "id": "p2u06-039",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Boundary values",
+  "q": "A field accepts whole numbers from 18 to 60. Which set tests just inside, on and just outside the limits?",
+  "options": [
+   "17, 18, 19, 59, 60, 61",
+   "18, 19, 59, 60",
+   "17, 61",
+   "18, 39, 60"
+  ],
+  "answer": "A",
+  "why": "Mistakes often sit at the edges, so test on both sides of each edge."
+ },
+ {
+  "id": "p2u06-040",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Tests for coverage",
+  "q": "How many tests are needed at least for 100% **branch** coverage of: if (a > 0) x = 1; if (b > 0) y = 1; ?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "C",
+  "why": "One test with both conditions true and one with both false covers all four branches. Path coverage needs 4."
+ },
+ {
+  "id": "p2u06-041",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Levels",
+  "q": "Match each test with its aim.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Unit | **I** | The whole product against its needs |\n| **B** | Integration | **II** | The customer decides |\n| **C** | System | **III** | The links between modules |\n| **D** | Acceptance | **IV** | One module alone |",
+  "options": [
+   "A-IV, B-II, C-III, D-I",
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "D",
+  "why": "This is also the usual order of testing."
+ },
+ {
+  "id": "p2u06-042",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Which box?",
+  "q": "Match each method with its kind.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Equivalence partitioning | **I** | Plants small mistakes to check the tests |\n| **B** | Boundary value analysis | **II** | Black box, groups of similar inputs |\n| **C** | Basis path testing | **III** | White box, independent paths |\n| **D** | Mutation testing | **IV** | Black box, edges of the groups |",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "A",
+  "why": "White box needs the code. Black box needs only the description."
+ },
+ {
+  "id": "p2u06-043",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Regression and others",
+  "q": "Which statements are true?\n\n- **A.** Regression testing repeats old tests after a change\n- **B.** Beta testing is done at the developer's place\n- **C.** A stub stands in for a module that is called\n- **D.** A driver calls the module under test",
+  "options": [
+   "C and D only",
+   "A, C and D only",
+   "A, B and D only",
+   "A, B and C only"
+  ],
+  "answer": "B",
+  "why": "Alpha testing is at the developer's place; beta testing is at the user's place."
+ },
+ {
+  "id": "p2u06-044",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Testing order",
+  "q": "Put these in the usual order.\n\n- **A.** Acceptance testing\n- **B.** System testing\n- **C.** Integration testing\n- **D.** Unit testing",
+  "options": [
+   "D, A, C, B",
+   "A, C, B, D",
+   "D, C, B, A",
+   "D, A, B, C"
+  ],
+  "answer": "C",
+  "why": "Small parts first, the customer last."
+ },
+ {
+  "id": "p2u06-045",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Exhaustive testing",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Enough testing proves that a normal program has no mistakes.\n- **Reason R:** Trying every possible input would take far too long.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Testing can show that mistakes exist, not that there are none."
+ },
+ {
+  "id": "p2u06-046",
+  "topic": "paper-2/unit-06/06-testing",
+  "label": "Loop testing",
+  "q": "A simple loop allows at most 20 passes. Which set best follows the usual simple-loop tests?",
+  "options": [
+   "1 and 20 passes",
+   "0, 1, 2, 10, 19, 20 and 21 passes",
+   "5, 10 and 15 passes",
+   "Only 10 passes"
+  ],
+  "answer": "B",
+  "why": "The tests are 0, 1, 2, a typical value, n − 1, n and n + 1.\n\n"
+ },
+ {
+  "id": "p2u06-055",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "A connected flow graph has 14 edges and 10 nodes. Its cyclomatic complexity is",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "24"
+  ],
+  "answer": "A",
+  "why": "14 - 10 + 2 = 6. The value 4 forgets to add 2.",
+  "test": true
+ },
+ {
+  "id": "p2u06-058",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Top-down integration testing requires",
+  "options": [
+   "Stubs",
+   "Beta users",
+   "Neither stubs nor drivers",
+   "Drivers"
+  ],
+  "answer": "A",
+  "why": "Lower modules are not ready and must be simulated. Drivers replace higher modules in bottom-up testing.",
+  "test": true
+ },
+ {
+  "id": "p2u06-059",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "**Assertion (A):** 100% statement coverage does not guarantee 100% branch coverage.<br>\n**Reason (R):** An if statement without an else can have all statements executed without testing the false outcome.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "R gives the exact case that proves A.",
+  "test": true
+ },
+ {
+  "id": "p2u06-061",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "The question \"Are we building the right product?\" refers to",
+  "options": [
+   "Regression",
+   "Verification",
+   "Refactoring",
+   "Validation"
+  ],
+  "answer": "D",
+  "why": "Validation checks the user's need. Verification asks whether the product is built right.",
+  "test": true
+ },
+ {
+  "id": "p2u06-064",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Boundary value analysis (not robust) for a function with 4 independent variables gives",
+  "options": [
+   "20 test cases",
+   "17 test cases",
+   "16 test cases",
+   "25 test cases"
+  ],
+  "answer": "B",
+  "why": "4n+1 = 17. Robust testing gives 6n+1 = 25.",
+  "test": true
+ },
+ {
+  "id": "p2u06-072",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Beta testing is carried out by",
+  "options": [
+   "Compiler tools",
+   "The project auditor",
+   "Users at their own sites",
+   "Developers at the developer's site"
+  ],
+  "answer": "C",
+  "why": "Alpha testing is at the developer's site.",
+  "test": true
+ },
+ {
+  "id": "p2u06-078",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "A program has 5 IF statements with simple conditions and 2 WHILE loops with simple conditions. Its cyclomatic complexity is",
+  "options": [
+   "8",
+   "14",
+   "9",
+   "7"
+  ],
+  "answer": "A",
+  "why": "Predicates + 1 = 7+1.",
+  "test": true
+ },
+ {
+  "id": "p2u06-080",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Which is a black-box technique?",
+  "options": [
+   "Data-flow testing",
+   "Equivalence partitioning",
+   "Branch testing",
+   "Basis path testing"
+  ],
+  "answer": "B",
+  "why": "It uses the specification only. The others need the code.",
+  "test": true
+ },
+ {
+  "id": "p2u06-081",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Checking that old features still work after a bug fix is",
+  "options": [
+   "Alpha testing",
+   "Regression testing",
+   "Stress testing",
+   "Usability testing"
+  ],
+  "answer": "B",
+  "why": "Changes may break existing functions.",
+  "test": true
+ },
+ {
+  "id": "p2u06-088",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "A flow graph has 4 regions, including the outer one. Its cyclomatic complexity is",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": "C",
+  "why": "It equals the number of regions.",
+  "test": true
+ },
+ {
+  "id": "p2u06-090",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "In bottom-up integration, a missing calling module is replaced by",
+  "options": [
+   "A mock user",
+   "A baseline",
+   "A driver",
+   "A stub"
+  ],
+  "answer": "C",
+  "why": "Stubs replace called modules.",
+  "test": true
+ },
+ {
+  "id": "p2u06-091",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "Condition: age must be 18 to 60 inclusive. Which test set is boundary value based?",
+  "options": [
+   "17, 18, 60, 61",
+   "25, 35, 45, 55",
+   "30, 30, 30, 30",
+   "0, 100, 200, 300"
+  ],
+  "answer": "A",
+  "why": "Errors tend to occur at the edges.",
+  "test": true
+ },
+ {
+  "id": "p2u06-102",
+  "topic": "paper-2/unit-06/06-testing",
+  "q": "A function has one for loop, one if with the condition (a && b), and a switch with 4 cases and a default. Each simple condition counts. What is its cyclomatic complexity?",
+  "options": [
+   "8",
+   "9",
+   "7",
+   "6"
+  ],
+  "answer": "A",
+  "why": "Decisions: loop 1, a and b 2, cases 4 (the default adds none): 7. Complexity = 7 + 1 = 8.",
+  "test": true
+ },
+ {
+  "id": "p2u06-047",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "label": "Change control",
+  "q": "Put the steps of a change in order.\n\n- **A.** Request for a change\n- **B.** New version is released\n- **C.** Change and test\n- **D.** Study of the effects\n- **E.** Decision by the change board",
+  "options": [
+   "A, D, E, C, B",
+   "A, C, E, B, D",
+   "B, D, A, C, E",
+   "A, B, C, D, E"
+  ],
+  "answer": "A",
+  "why": "The change board (CCB) prevents uncontrolled changes."
+ },
+ {
+  "id": "p2u06-048",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "label": "Words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Baseline | **I** | Agreed state that needs control |\n| **B** | Version | **II** | Version for another platform or customer |\n| **C** | Release | **III** | Version given to customers |\n| **D** | Variant | **IV** | One state in the life of an item |",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-III, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "B",
+  "why": "A tool such as Git keeps all versions."
+ },
+ {
+  "id": "p2u06-049",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "label": "Reverse engineering",
+  "q": "Which belong to reverse engineering?\n\n- **A.** Recovering a class diagram from code\n- **B.** Finding out how a data file is built\n- **C.** Writing new requirements for a new product\n- **D.** Understanding a program without documents",
+  "options": [
+   "All of them",
+   "B only",
+   "A, B and D only",
+   "B, C and D only"
+  ],
+  "answer": "C",
+  "why": "Changing the system afterwards is part of **re-engineering**."
+ },
+ {
+  "id": "p2u06-050",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "label": "Lehman",
+  "q": "One of Lehman's laws says that a program in use",
+  "options": [
+   "becomes simpler by itself",
+   "never needs a change",
+   "loses its bugs with time",
+   "must be changed again and again to stay useful"
+  ],
+  "answer": "D",
+  "why": "Another law says that it grows more complex unless work is done against it."
+ },
+ {
+  "id": "p2u06-062",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "Changing payroll software because the tax portal has moved to a new operating platform is",
+  "options": [
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance"
+  ],
+  "answer": "C",
+  "why": "The environment has changed. No fault is fixed and no new feature is requested.",
+  "test": true
+ },
+ {
+  "id": "p2u06-069",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "A formally reviewed and agreed item that can be changed only through change control is",
+  "options": [
+   "A baseline",
+   "A variant",
+   "A stub",
+   "A prototype"
+  ],
+  "answer": "A",
+  "why": "Baselines are the reference points of configuration management.",
+  "test": true
+ },
+ {
+  "id": "p2u06-084",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "The process of deriving design information from existing code is",
+  "options": [
+   "Forward engineering",
+   "Refactoring",
+   "Reverse engineering",
+   "Regression"
+  ],
+  "answer": "C",
+  "why": "Refactoring improves structure without changing behaviour.",
+  "test": true
+ },
+ {
+  "id": "p2u06-095",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "Improving a report's speed because users ask for it is",
+  "options": [
+   "Adaptive maintenance",
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Preventive maintenance"
+  ],
+  "answer": "C",
+  "why": "It is an improvement, not the repair of a fault.",
+  "test": true
+ },
+ {
+  "id": "p2u06-101",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "Which statements are true?\n\n- **A.** A baseline is changed only through a formal procedure\n- **B.** A branch lets two versions grow side by side\n- **C.** Released versions may be changed without a record\n- **D.** Status accounting reports what changed, when and by whom",
+  "options": [
+   "D only",
+   "A, B and D only",
+   "All of them",
+   "A, B and C only"
+  ],
+  "answer": "B",
+  "why": "The purpose of configuration management is that every change can be traced.",
+  "test": true
+ },
+ {
+  "id": "p2u06-104",
+  "topic": "paper-2/unit-06/07-configuration-management",
+  "q": "Match each kind with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Corrective | **I** | Repair a wrong total |\n| **B** | Adaptive | **II** | Make it run on a new operating system |\n| **C** | Perfective | **III** | Clean up old code to avoid future trouble |\n| **D** | Preventive | **IV** | Add a report the users asked for |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "D",
+  "why": "Over the life of a system, perfective work often takes the largest share.",
+  "test": true
+ }
+]

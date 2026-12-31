@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "p2u10-001",
+  "topic": "paper-2/unit-10/01-approaches-to-ai",
+  "label": "Agents",
+  "q": "Match each kind of agent with its way of deciding.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Simple reflex | **I** | Asks: does this lead to my aim? |\n| **B** | Model-based | **II** | Only by what it sees now |\n| **C** | Goal-based | **III** | Compares how good the results are |\n| **D** | Utility-based | **IV** | Keeps a picture of the world |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "answer": "B",
+  "why": "A learning agent improves any of these."
+ },
+ {
+  "id": "p2u10-002",
+  "topic": "paper-2/unit-10/01-approaches-to-ai",
+  "label": "Turing test",
+  "q": "In the Turing test, a machine passes if",
+  "options": [
+   "it wins a game of chess",
+   "it calculates faster than a human",
+   "a person cannot tell it from a human in conversation",
+   "it knows all facts"
+  ],
+  "answer": "C",
+  "why": "It tests behaviour, not consciousness."
+ },
+ {
+  "id": "p2u10-003",
+  "topic": "paper-2/unit-10/01-approaches-to-ai",
+  "label": "Environment of chess",
+  "q": "Chess (without a clock) is\n\n- **A.** Deterministic\n- **B.** Fully observable\n- **C.** Continuous\n- **D.** Static while a player thinks",
+  "options": [
+   "A, B and D only",
+   "A, B and C only",
+   "D only",
+   "A only"
+  ],
+  "answer": "A",
+  "why": "It is discrete, because there is a countable number of positions."
+ },
+ {
+  "id": "p2u10-004",
+  "topic": "paper-2/unit-10/01-approaches-to-ai",
+  "label": "Rational agent",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A rational agent always reaches the best result.\n- **Reason R:** A rational agent does what is expected to be best with its present knowledge.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Bad luck or hidden facts can still spoil the result."
+ },
+ {
+  "id": "p2u10-111",
+  "topic": "paper-2/unit-10/01-approaches-to-ai",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Many expert systems can explain how they reached their advice.\n- **Reason R:** The knowledge base and the inference engine are one and the same part.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "They are separate parts: the knowledge base holds the rules and the engine uses them. The system can list the rules it used.",
+  "test": true
+ },
+ {
+  "id": "p2u10-005",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "A-star search",
+  "q": "Node P has g = 6, h = 5. Q has g = 9, h = 1. R has g = 4, h = 8. Which node does A\\* open next?",
+  "options": [
+   "R",
+   "P",
+   "P and Q together",
+   "Q"
+  ],
+  "answer": "D",
+  "why": "f = g + h: P 11, Q 10, R 12. The smallest is Q."
+ },
+ {
+  "id": "p2u10-006",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Minimax",
+  "q": "MAX moves first. Three MIN nodes have leaves (4, 9), (6, 7) and (2, 12). What is the value of the root?",
+  "options": [
+   "6",
+   "9",
+   "12",
+   "4"
+  ],
+  "answer": "A",
+  "why": "MIN gives 4, 6 and 2. MAX takes the largest: 6."
+ },
+ {
+  "id": "p2u10-007",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Alpha-beta",
+  "q": "In the tree of leaves (4, 9), (6, 7), (2, 12), read from left to right, which leaf is never looked at?",
+  "options": [
+   "9",
+   "12",
+   "7",
+   "2"
+  ],
+  "answer": "B",
+  "why": "After the second MIN node, MAX already has 6. The third shows 2, so it cannot be better, and 12 is skipped."
+ },
+ {
+  "id": "p2u10-008",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Space of DFS",
+  "q": "Branching factor 3, largest depth 10. How does the memory of depth-first **tree** search grow?",
+  "options": [
+   "With 3 + 10¹⁰",
+   "With 3¹⁰",
+   "With 10³",
+   "With 3 × 10"
+  ],
+  "answer": "D",
+  "why": "DFS stores one path and the brothers along it: O(bm). BFS would need O(bᵈ)."
+ },
+ {
+  "id": "p2u10-009",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Searches",
+  "q": "Match each search with the node it opens next.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Breadth-first | **I** | The smallest g(n) + h(n) |\n| **B** | Uniform cost | **II** | The shallowest |\n| **C** | Greedy best-first | **III** | The smallest h(n) |\n| **D** | A\\* | **IV** | The smallest g(n) |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-IV, C-I, D-III"
+  ],
+  "answer": "C",
+  "why": "g is the cost so far and h is the guess for the rest."
+ },
+ {
+  "id": "p2u10-010",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "A-star facts",
+  "q": "Which statements are true?\n\n- **A.** An admissible h never guesses too much\n- **B.** Every consistent h is admissible\n- **C.** A\\* never needs much memory\n- **D.** With h = 0, A\\* works like uniform cost search",
+  "options": [
+   "A and D only",
+   "A, B and D only",
+   "A only",
+   "A and B only"
+  ],
+  "answer": "B",
+  "why": "A\\* keeps all opened nodes, so memory is often its weak point. (Consistent h has h(goal) = 0.)"
+ },
+ {
+  "id": "p2u10-011",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Hill climbing trouble",
+  "q": "Match each problem with its picture.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Local maximum | **I** | A narrow high path that single steps miss |\n| **B** | Plateau | **II** | Flat ground, no direction looks better |\n| **C** | Ridge | **III** | A small hill, not the highest one |\n| **D** | Random restart | **IV** | Begin again from another place |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-III, C-I, D-II",
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "The last one is a cure, not a problem."
+ },
+ {
+  "id": "p2u10-012",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "label": "Iterative deepening",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Iterative deepening needs as much memory as breadth-first search.\n- **Reason R:** It runs depth-first search again and again with a growing depth limit.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Because it works depth-first, it stores only one path and the brothers along it."
+ },
+ {
+  "id": "p2u10-059",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "A heuristic h is admissible if, for every node, it",
+  "options": [
+   "Equals zero only at the start",
+   "Always equals the true cost",
+   "Never overestimates the true cost to the goal",
+   "Never underestimates the true cost to the goal"
+  ],
+  "answer": "C",
+  "why": "Overestimation may hide the optimal path. An exact heuristic is admissible, but equality is not required.",
+  "test": true
+ },
+ {
+  "id": "p2u10-060",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "Which search combines memory use proportional to depth with completeness for a finite branching factor?",
+  "options": [
+   "Breadth-first search",
+   "Iterative deepening depth-first search",
+   "Uniform cost search",
+   "Depth-first search"
+  ],
+  "answer": "B",
+  "why": "BFS and uniform cost need much memory; plain DFS may never end in an infinite branch.",
+  "test": true
+ },
+ {
+  "id": "p2u10-061",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "In A\\* search, h(n) = 0 for all nodes makes it behave as",
+  "options": [
+   "Depth-first search",
+   "Greedy best-first search",
+   "Uniform cost search",
+   "Hill climbing"
+  ],
+  "answer": "C",
+  "why": "f reduces to g. Greedy search uses only h.",
+  "test": true
+ },
+ {
+  "id": "p2u10-062",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "A MAX node has three MIN children with leaf values (5, 9), (4, 7) and (8, 6). The minimax value is",
+  "options": [
+   "5",
+   "9",
+   "4",
+   "6"
+  ],
+  "answer": "D",
+  "why": "MIN values are 5, 4 and 6; MAX selects 6.",
+  "test": true
+ },
+ {
+  "id": "p2u10-063",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "In alpha-beta pruning, a branch is cut when",
+  "options": [
+   "α = 0 only",
+   "α + β = 0",
+   "α < β",
+   "α ≥ β"
+  ],
+  "answer": "D",
+  "why": "At that point the opponent already has a better alternative, so the rest cannot matter.",
+  "test": true
+ },
+ {
+  "id": "p2u10-064",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "**Assertion (A):** Alpha-beta pruning returns the same root value as minimax.<br>\n**Reason (R):** It ignores only those branches that cannot influence the final decision.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "R is exactly the reason the value remains unchanged.",
+  "test": true
+ },
+ {
+  "id": "p2u10-084",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "BFS uses which data structure for the frontier?",
+  "options": [
+   "Heap ordered by h",
+   "Hash table only",
+   "Stack",
+   "Queue"
+  ],
+  "answer": "D",
+  "why": "FIFO order expands nodes level by level.",
+  "test": true
+ },
+ {
+  "id": "p2u10-085",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "A\\* expands node n with f = 12 and h = 5. The cost g is",
+  "options": [
+   "17",
+   "7",
+   "60",
+   "5"
+  ],
+  "answer": "B",
+  "why": "g = f - h.",
+  "test": true
+ },
+ {
+  "id": "p2u10-086",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "Which is NOT a problem of hill climbing?",
+  "options": [
+   "Exponential memory use",
+   "Ridge",
+   "Plateau",
+   "Local maximum"
+  ],
+  "answer": "A",
+  "why": "It stores only the current state, so it uses little memory.",
+  "test": true
+ },
+ {
+  "id": "p2u10-094",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "In a search tree with branching factor 3, the number of nodes at depth 4 is",
+  "options": [
+   "81",
+   "12",
+   "64",
+   "121"
+  ],
+  "answer": "A",
+  "why": "3⁴ = 81. The value 121 includes all levels from 0 to 4.",
+  "test": true
+ },
+ {
+  "id": "p2u10-095",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "If two heuristics h₁ ≤ h₂ are both admissible, then A\\* with h₂",
+  "options": [
+   "Becomes breadth-first search",
+   "Always expands more nodes",
+   "Expands no more nodes than with h₁, apart from ties",
+   "Loses optimality"
+  ],
+  "answer": "C",
+  "why": "h₂ is better informed (dominates h₁).",
+  "test": true
+ },
+ {
+  "id": "p2u10-096",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "The best-case time complexity of alpha-beta search for depth m is",
+  "options": [
+   "O(bm)",
+   "O(b^(m/2))",
+   "O(m log b)",
+   "O(b^m)"
+  ],
+  "answer": "B",
+  "why": "It needs perfect move ordering, and allows twice the depth in the same time.",
+  "test": true
+ },
+ {
+  "id": "p2u10-104",
+  "topic": "paper-2/unit-10/02-problem-solving-and-search",
+  "q": "Every node has 3 children and the only goal is the **last** node on level 3 (the root is level 0). How many nodes does breadth-first search visit, counting the root and the goal?",
+  "options": [
+   "39",
+   "13",
+   "27",
+   "40"
+  ],
+  "answer": "D",
+  "why": "1 + 3 + 9 + 27 = 40.",
+  "test": true
+ },
+ {
+  "id": "p2u10-013",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Certainty factors",
+  "q": "A rule has the certainty 0.8. Its condition is known with the certainty 0.5. How certain is the conclusion?",
+  "options": [
+   "0.80",
+   "0.50",
+   "0.90",
+   "0.40"
+  ],
+  "answer": "D",
+  "why": "The factor of the condition is multiplied by the factor of the rule: 0.5 × 0.8."
+ },
+ {
+  "id": "p2u10-014",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Two rules agree",
+  "q": "Two rules support the same conclusion with certainty factors 0.6 and 0.5. What is the combined factor?",
+  "options": [
+   "1.10",
+   "0.30",
+   "0.80",
+   "0.55"
+  ],
+  "answer": "C",
+  "why": "For two positive factors: a + b(1 − a) = 0.6 + 0.5 × 0.4 = 0.8. It never goes above 1."
+ },
+ {
+  "id": "p2u10-015",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Joint table",
+  "q": "P(cold and cough) = 0.06, P(cold, no cough) = 0.02, P(no cold, cough) = 0.09. What is P(cold given cough)?",
+  "options": [
+   "0.75",
+   "0.06",
+   "0.40",
+   "0.15"
+  ],
+  "answer": "C",
+  "why": "P(cough) = 0.06 + 0.09 = 0.15 and 0.06/0.15 = 0.4."
+ },
+ {
+  "id": "p2u10-016",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "English to logic",
+  "q": "Which formula says \"Every student likes some subject\"?",
+  "options": [
+   "∀x (Student(x) → ∃y (Subject(y) ∧ Likes(x, y)))",
+   "∃y (Subject(y) ∧ ∀x (Student(x) → Likes(x, y)))",
+   "∀x (Student(x) ∧ ∃y (Subject(y) → Likes(x, y)))",
+   "∃x (Student(x) → ∀y (Subject(y) ∧ Likes(x, y)))"
+  ],
+  "answer": "A",
+  "why": "With ∃y in front, **one** subject would have to be liked by all. With ∧ after ∀x, everything in the world would be a student."
+ },
+ {
+  "id": "p2u10-017",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Reasoning",
+  "q": "Match each kind with its direction.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Forward chaining | **I** | Add the opposite and look for a contradiction |\n| **B** | Backward chaining | **II** | From an effect to a likely cause |\n| **C** | Resolution | **III** | From known facts to new facts |\n| **D** | Abduction | **IV** | From the goal back to facts |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "D",
+  "why": "Doctors often use abduction: fever could mean an infection. It is useful but not certain."
+ },
+ {
+  "id": "p2u10-018",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Clauses",
+  "q": "Which of these are Horn clauses?\n\n- **A.** ¬A ∨ ¬B ∨ C\n- **B.** A ∨ B ∨ ¬C\n- **C.** ¬A ∨ ¬B\n- **D.** A",
+  "options": [
+   "D only",
+   "A, C and D only",
+   "All of them",
+   "C and D only"
+  ],
+  "answer": "B",
+  "why": "A Horn clause has at most one positive literal. A ∨ B ∨ ¬C has two."
+ },
+ {
+  "id": "p2u10-019",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Resolution proof",
+  "q": "Put the steps in order.\n\n- **A.** Write everything in logic\n- **B.** Add the opposite of the goal\n- **C.** Resolve until the empty clause appears\n- **D.** Change it to clauses",
+  "options": [
+   "A, D, C, B",
+   "C, A, B, D",
+   "D, B, A, C",
+   "A, D, B, C"
+  ],
+  "answer": "D",
+  "why": "The empty clause is a contradiction, so the goal must be true."
+ },
+ {
+  "id": "p2u10-020",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Semantic networks",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** In a semantic network a sparrow can inherit \"has wings\" from bird.\n- **Reason R:** The arrow \"is a\" passes properties from the general thing to the special one.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Exceptions, such as a penguin that cannot fly, are stored directly at the special thing."
+ },
+ {
+  "id": "p2u10-021",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Semantic Web",
+  "q": "An RDF statement consists of",
+  "options": [
+   "Entity, table, key",
+   "Header, body, footer",
+   "Class, method, message",
+   "Subject, predicate, object"
+  ],
+  "answer": "D",
+  "why": "Each triple states one relation, for example (Delhi, isCapitalOf, India).\n\n"
+ },
+ {
+  "id": "p2u10-022",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Semantic Web",
+  "q": "Which language is used to query RDF data?",
+  "options": [
+   "SPARQL",
+   "OWL",
+   "KQML",
+   "XSLT"
+  ],
+  "answer": "A",
+  "why": "OWL describes ontologies, XSLT transforms XML and KQML is an agent communication language.\n\n"
+ },
+ {
+  "id": "p2u10-023",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "label": "Conceptual dependency",
+  "q": "In conceptual dependency theory, \"Ravi gave Meera a book\" is represented mainly by the primitive act",
+  "options": [
+   "ATRANS",
+   "PTRANS",
+   "MTRANS",
+   "INGEST"
+  ],
+  "answer": "A",
+  "why": "ATRANS is transfer of possession. PTRANS is change of place, MTRANS is transfer of information and INGEST is taking into the body.\n\n"
+ },
+ {
+  "id": "p2u10-066",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "Match the knowledge representation with its feature.<br>\nI. Frame, II. Script, III. Semantic network, IV. Production rule<br>\na. IF-THEN, b. Slots and fillers, c. Stereotyped sequence of events, d. Nodes and labelled links",
+  "options": [
+   "I-d, II-c, III-b, IV-a",
+   "I-b, II-c, III-a, IV-d",
+   "I-c, II-b, III-d, IV-a",
+   "I-b, II-c, III-d, IV-a"
+  ],
+  "answer": "D",
+  "why": "Frames hold structured objects and scripts describe event sequences.",
+  "test": true
+ },
+ {
+  "id": "p2u10-079",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "Inference that starts from a hypothesis and searches for supporting facts is",
+  "options": [
+   "Unification",
+   "Backward chaining",
+   "Forward chaining",
+   "Hill climbing"
+  ],
+  "answer": "B",
+  "why": "Forward chaining starts from known facts.",
+  "test": true
+ },
+ {
+  "id": "p2u10-082",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "Two rules support a conclusion with certainty factors 0.6 and 0.5. The combined MYCIN certainty factor is",
+  "options": [
+   "0.30",
+   "0.55",
+   "1.10",
+   "0.80"
+  ],
+  "answer": "D",
+  "why": "0.6 + 0.5(1-0.6) = 0.8. Simple addition gives an impossible 1.1.",
+  "test": true
+ },
+ {
+  "id": "p2u10-087",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "The conceptual dependency act for transfer of physical location is",
+  "options": [
+   "MTRANS",
+   "ATRANS",
+   "INGEST",
+   "PTRANS"
+  ],
+  "answer": "D",
+  "why": "ATRANS is transfer of possession and MTRANS of information.",
+  "test": true
+ },
+ {
+  "id": "p2u10-097",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "\"Tom is a cat\" and \"All cats are mammals\" give \"Tom is a mammal\". The inference uses",
+  "options": [
+   "Modus tollens",
+   "Induction",
+   "Universal instantiation and modus ponens",
+   "Abduction"
+  ],
+  "answer": "C",
+  "why": "The rule is applied to Tom, then its consequent follows.",
+  "test": true
+ },
+ {
+  "id": "p2u10-105",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "What makes Knows(x, f(x)) and Knows(Ravi, y) equal? (x and y are variables.)",
+  "options": [
+   "They cannot be made equal",
+   "x = Ravi, y = f(Ravi)",
+   "x = Ravi, y = Ravi",
+   "y = x, x = f(x)"
+  ],
+  "answer": "B",
+  "why": "x must be Ravi. Then f(x) is f(Ravi), and y takes this value.",
+  "test": true
+ },
+ {
+  "id": "p2u10-106",
+  "topic": "paper-2/unit-10/03-knowledge-representation",
+  "q": "Match each form with its example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Frame | **I** | Nodes joined by arrows such as \"is a\" |\n| **B** | Semantic network | **II** | The usual course of a visit to a restaurant |\n| **C** | Script | **III** | IF fever AND cough THEN think of flu |\n| **D** | Production rule | **IV** | A card for \"hotel room\" with slots and usual values |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": "B",
+  "why": "Frames describe things. Scripts describe events that follow one another.",
+  "test": true
+ },
+ {
+  "id": "p2u10-024",
+  "topic": "paper-2/unit-10/04-planning",
+  "label": "Planning words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Precondition | **I** | Must be true before the action |\n| **B** | Add list | **II** | Becomes true by the action |\n| **C** | Delete list | **III** | State that we want |\n| **D** | Goal | **IV** | Is no longer true afterwards |",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "These are the parts of a STRIPS description."
+ },
+ {
+  "id": "p2u10-025",
+  "topic": "paper-2/unit-10/04-planning",
+  "label": "STRIPS",
+  "q": "The state is {At(home), Raining}. The action Go has the delete list {At(home)} and the add list {At(work)}. What is the new state?",
+  "options": [
+   "{At(work), Raining}",
+   "{At(work)}",
+   "{At(home), At(work), Raining}",
+   "{Raining}"
+  ],
+  "answer": "A",
+  "why": "Facts that are not named, such as the rain, stay as they are."
+ },
+ {
+  "id": "p2u10-026",
+  "topic": "paper-2/unit-10/04-planning",
+  "label": "Partial order",
+  "q": "In a partial-order plan, \"put on the left sock\" and \"put on the right sock\"",
+  "options": [
+   "must be done at exactly the same moment",
+   "are the same action",
+   "need no fixed order",
+   "can never be in one plan"
+  ],
+  "answer": "C",
+  "why": "Only necessary orders are fixed: each sock before its shoe."
+ },
+ {
+  "id": "p2u10-027",
+  "topic": "paper-2/unit-10/04-planning",
+  "label": "Hierarchical planning",
+  "q": "Order these from the most general to the most exact.\n\n- **A.** Travel to the hotel\n- **B.** Take the train at nine\n- **C.** Go on holiday\n- **D.** Buy a ticket at the machine",
+  "options": [
+   "B, A, D, C",
+   "C, A, B, D",
+   "A, B, C, D",
+   "C, B, D, A"
+  ],
+  "answer": "B",
+  "why": "Big steps are planned first and then split up."
+ },
+ {
+  "id": "p2u10-028",
+  "topic": "paper-2/unit-10/04-planning",
+  "label": "Partial-order planning",
+  "q": "An action threatens a causal link. The planner removes the threat by",
+  "options": [
+   "Placing the action before or after the link",
+   "Making every action run at the same time",
+   "Deleting the goal",
+   "Adding a second goal state"
+  ],
+  "answer": "A",
+  "why": "Placing it before is demotion and placing it after is promotion.\n\n"
+ },
+ {
+  "id": "p2u10-076",
+  "topic": "paper-2/unit-10/04-planning",
+  "q": "In a STRIPS action, facts that become false after the action are in the",
+  "options": [
+   "Add list",
+   "Delete list",
+   "Precondition list",
+   "Goal stack"
+  ],
+  "answer": "B",
+  "why": "The add list contains the facts that become true.",
+  "test": true
+ },
+ {
+  "id": "p2u10-077",
+  "topic": "paper-2/unit-10/04-planning",
+  "q": "The Sussman anomaly shows a weakness of",
+  "options": [
+   "Alpha-beta pruning",
+   "Perceptron learning",
+   "Planning that treats interacting subgoals one after another",
+   "Fuzzy defuzzification"
+  ],
+  "answer": "C",
+  "why": "Achieving one subgoal undoes another, so interleaving is required.",
+  "test": true
+ },
+ {
+  "id": "p2u10-098",
+  "topic": "paper-2/unit-10/04-planning",
+  "q": "Dividing a complex task into smaller tasks until primitive actions are reached is",
+  "options": [
+   "Hierarchical planning",
+   "Unification",
+   "Defuzzification",
+   "Hill climbing"
+  ],
+  "answer": "A",
+  "why": "It is the idea of hierarchical task networks.",
+  "test": true
+ },
+ {
+  "id": "p2u10-029",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "label": "Levels of language",
+  "q": "Match each level with its question.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Morphology | **I** | How is the word built? |\n| **B** | Syntax | **II** | What does it mean? |\n| **C** | Semantics | **III** | Is the sentence built correctly? |\n| **D** | Pragmatics | **IV** | What does the speaker want? |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "\"Can you open the window?\" is a request, not a question about ability."
+ },
+ {
+  "id": "p2u10-030",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "label": "Kinds of ambiguity",
+  "q": "\"I saw the man with the telescope.\" The sentence is an example of",
+  "options": [
+   "a spelling mistake",
+   "lexical ambiguity only",
+   "a false statement",
+   "structural ambiguity"
+  ],
+  "answer": "D",
+  "why": "It is unclear who has the telescope. Two parse trees are possible."
+ },
+ {
+  "id": "p2u10-031",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "label": "Bigram",
+  "q": "\"tea\" occurs 40 times and \"tea shop\" 10 times in a text. What is P(shop given tea)?",
+  "options": [
+   "0.40",
+   "0.10",
+   "0.25",
+   "4"
+  ],
+  "answer": "C",
+  "why": "10/40."
+ },
+ {
+  "id": "p2u10-032",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "label": "Tasks",
+  "q": "Which are tasks of language processing?\n\n- **A.** Translation\n- **B.** Finding names in a text\n- **C.** Compressing pictures\n- **D.** Judging whether a review is positive",
+  "options": [
+   "A, B and C only",
+   "B only",
+   "A, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The last one is called sentiment analysis."
+ },
+ {
+  "id": "p2u10-078",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "q": "Working out that \"Can you pass the salt?\" is a request and not a question about ability belongs to",
+  "options": [
+   "Pragmatics",
+   "Phonology",
+   "Morphology",
+   "Syntax"
+  ],
+  "answer": "A",
+  "why": "Pragmatics studies meaning in context of use. Syntax concerns structure.",
+  "test": true
+ },
+ {
+  "id": "p2u10-099",
+  "topic": "paper-2/unit-10/05-natural-language-processing",
+  "q": "In NLP, reducing \"studies\" to the dictionary form \"study\" is",
+  "options": [
+   "Lemmatisation",
+   "Tokenisation",
+   "Parsing",
+   "Stop-word removal"
+  ],
+  "answer": "A",
+  "why": "Stemming may cut it to a non-word such as \"studi\".",
+  "test": true
+ },
+ {
+  "id": "p2u10-033",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "label": "Agents",
+  "q": "Which are typical of an agent?\n\n- **A.** It acts by itself\n- **B.** It reacts to its surroundings\n- **C.** It must have a body\n- **D.** It can talk to other agents",
+  "options": [
+   "All of them",
+   "A, B and D only",
+   "B only",
+   "B and D only"
+  ],
+  "answer": "B",
+  "why": "Many agents are only programs."
+ },
+ {
+  "id": "p2u10-034",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "label": "Object or agent?",
+  "q": "What is the main difference between an object and an agent?",
+  "options": [
+   "An agent decides itself whether to do what it is asked",
+   "An agent never sends messages",
+   "An object can hold data and an agent cannot",
+   "There is no difference"
+  ],
+  "answer": "A",
+  "why": "\"Objects do it for free; agents do it because they want to\" is a well-known saying."
+ },
+ {
+  "id": "p2u10-035",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "label": "Contract net",
+  "q": "Put the steps of the contract net in order.\n\n- **A.** The manager chooses one offer\n- **B.** The chosen agent works and reports\n- **C.** Agents make offers\n- **D.** The manager announces a task",
+  "options": [
+   "A, D, C, B",
+   "D, A, B, C",
+   "D, C, A, B",
+   "B, D, A, C"
+  ],
+  "answer": "C",
+  "why": "It works like a call for tenders."
+ },
+ {
+  "id": "p2u10-036",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "label": "Knowledge sharing",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Ontology | **I** | Shared meaning of terms |\n| **B** | KQML | **II** | Brings agents together |\n| **C** | RDF | **III** | Language for messages between agents |\n| **D** | Broker | **IV** | Facts as subject, predicate and object |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-III, C-IV, D-II",
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "answer": "B",
+  "why": "FIPA ACL is another language for messages."
+ },
+ {
+  "id": "p2u10-037",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "label": "Agent communication",
+  "q": "In an agent communication language, the performative of a message states",
+  "options": [
+   "The meaning of the terms used",
+   "The network address of the receiver",
+   "The size of the message",
+   "The purpose of the message, such as ask or tell"
+  ],
+  "answer": "D",
+  "why": "The meaning of the terms comes from the shared ontology.\n\n"
+ },
+ {
+  "id": "p2u10-083",
+  "topic": "paper-2/unit-10/06-multi-agent-systems",
+  "q": "The BDI agent architecture is based on",
+  "options": [
+   "Bias, data and inputs",
+   "Behaviour, decision and imitation",
+   "Beliefs, desires and intentions",
+   "Branch, depth and iteration"
+  ],
+  "answer": "C",
+  "why": "Beliefs are information, desires goals and intentions committed plans.",
+  "test": true
+ },
+ {
+  "id": "p2u10-038",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Union and complement",
+  "q": "x has the membership 0.4 in A and 0.7 in B. What is its membership in (A ∪ B)′ with the standard operations?",
+  "options": [
+   "0.4",
+   "0.6",
+   "0.3",
+   "0.7"
+  ],
+  "answer": "C",
+  "why": "max(0.4, 0.7) = 0.7, and 1 − 0.7 = 0.3."
+ },
+ {
+  "id": "p2u10-039",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Triangle",
+  "q": "A triangular membership function has the corners 10, 20 and 40. What is the membership of 25?",
+  "options": [
+   "0.75",
+   "0.80",
+   "0.25",
+   "0.50"
+  ],
+  "answer": "A",
+  "why": "On the falling side: (40 − 25)/(40 − 20) = 15/20."
+ },
+ {
+  "id": "p2u10-040",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Fuzzy controller",
+  "q": "Put the steps in order.\n\n- **A.** Turn the result into one number\n- **B.** Use the IF–THEN rules\n- **C.** Turn numbers into fuzzy values\n- **D.** Join the results of the rules",
+  "options": [
+   "B, A, D, C",
+   "C, D, A, B",
+   "C, A, B, D",
+   "C, B, D, A"
+  ],
+  "answer": "D",
+  "why": "The first step is fuzzification and the last one defuzzification."
+ },
+ {
+  "id": "p2u10-041",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Fuzzy sets",
+  "q": "Which are true?\n\n- **A.** The membership can be any number from 0 to 1\n- **B.** A ∩ A′ is always empty\n- **C.** Classic sets are a special case\n- **D.** \"Very\" can be modelled by squaring the membership",
+  "options": [
+   "A, B and D only",
+   "D only",
+   "A, C and D only",
+   "A and C only"
+  ],
+  "answer": "C",
+  "why": "With membership 0.5, x belongs to A and to A′ to the degree 0.5."
+ },
+ {
+  "id": "p2u10-042",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Membership function",
+  "q": "A triangular fuzzy set is given by (20, 30, 50). The membership of 44 is",
+  "options": [
+   "0.8",
+   "0.7",
+   "0.6",
+   "0.3"
+  ],
+  "answer": "D",
+  "why": "44 is on the falling side: (50 − 44)/(50 − 30) = 6/20 = 0.3.\n\n"
+ },
+ {
+  "id": "p2u10-043",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Fuzzy implication",
+  "q": "With the Lukasiewicz implication, a = 0.8 and b = 0.5 give a → b equal to",
+  "options": [
+   "0.7",
+   "0.4",
+   "0.5",
+   "1.0"
+  ],
+  "answer": "A",
+  "why": "min(1, 1 − a + b) = min(1, 0.7) = 0.7. Mamdani's min would give 0.5.\n\n"
+ },
+ {
+  "id": "p2u10-044",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "label": "Defuzzification",
+  "q": "Two rules give crisp outputs 20 with strength 0.25 and 40 with strength 0.75. The weighted-average output is",
+  "options": [
+   "30",
+   "40",
+   "25",
+   "35"
+  ],
+  "answer": "D",
+  "why": "(20 × 0.25 + 40 × 0.75)/(0.25 + 0.75) = 5 + 30 = 35.\n\n"
+ },
+ {
+  "id": "p2u10-067",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "Memberships of x in fuzzy sets A and B are 0.3 and 0.8. The membership in A ∩ B' (standard operations) is",
+  "options": [
+   "0.24",
+   "0.3",
+   "0.8",
+   "0.2"
+  ],
+  "answer": "D",
+  "why": "B' = 0.2 and min(0.3, 0.2) = 0.2.",
+  "test": true
+ },
+ {
+  "id": "p2u10-068",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "For a fuzzy set, the set of elements with membership exactly 1 is the",
+  "options": [
+   "Support",
+   "Core",
+   "Boundary",
+   "Crossover set"
+  ],
+  "answer": "B",
+  "why": "Support includes every element with membership above 0. Crossover is at 0.5.",
+  "test": true
+ },
+ {
+  "id": "p2u10-069",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "R = [0.4 0.9] and S = [0.7; 0.6] (a column). The max-min composition R∘S is",
+  "options": [
+   "0.7",
+   "0.4",
+   "0.6",
+   "0.54"
+  ],
+  "answer": "C",
+  "why": "max(min(0.4,0.7), min(0.9,0.6)) = max(0.4, 0.6) = 0.6. Max-product gives 0.54.",
+  "test": true
+ },
+ {
+  "id": "p2u10-088",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "Fuzzy set A has memberships 0.4, 0.9, 0.6. The strong α-cut (μ > 0.6) contains how many elements?",
+  "options": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": "C",
+  "why": "Only 0.9 is above 0.6. The ordinary cut (≥) would also include 0.6.",
+  "test": true
+ },
+ {
+  "id": "p2u10-089",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "The fuzzy value of A ∪ A' for μA(x) = 0.7 with standard operators is",
+  "options": [
+   "0.7",
+   "1",
+   "0",
+   "0.3"
+  ],
+  "answer": "A",
+  "why": "max(0.7, 0.3). In classical sets it would be 1.",
+  "test": true
+ },
+ {
+  "id": "p2u10-100",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "For fuzzy membership μ = 0.64, the standard concentration (\"very\") gives approximately",
+  "options": [
+   "0.41",
+   "1.28",
+   "0.36",
+   "0.80"
+  ],
+  "answer": "A",
+  "why": "0.64² = 0.4096. The value 0.80 is the dilation and 0.36 the complement.",
+  "test": true
+ },
+ {
+  "id": "p2u10-108",
+  "topic": "paper-2/unit-10/07-fuzzy-sets",
+  "q": "A has the memberships 0.2, 0.7, 0.5 and B has 0.6, 0.3, 0.9. With the standard operations, what is the largest membership in A ∩ B′?",
+  "options": [
+   "0.4",
+   "0.3",
+   "0.7",
+   "0.5"
+  ],
+  "answer": "C",
+  "why": "B′ is 0.4, 0.7, 0.1. The smaller of each pair is 0.2, 0.7, 0.1, and the largest of these is 0.7.",
+  "test": true
+ },
+ {
+  "id": "p2u10-045",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "label": "Words",
+  "q": "Match each word with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Chromosome | **I** | One part of the solution |\n| **B** | Gene | **II** | All solutions of one round |\n| **C** | Fitness | **III** | How good the solution is |\n| **D** | Population | **IV** | One possible solution |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "A",
+  "why": "The search works on many solutions at the same time."
+ },
+ {
+  "id": "p2u10-046",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "label": "One-point crossover",
+  "q": "The parents 101100 and 010011 are cut after bit 2. What is the child that begins like the first parent?",
+  "options": [
+   "011100",
+   "101111",
+   "100100",
+   "100011"
+  ],
+  "answer": "D",
+  "why": "10 from the first and 0011 from the second."
+ },
+ {
+  "id": "p2u10-047",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "label": "Encoding",
+  "q": "Which encoding fits the travelling salesman problem best?",
+  "options": [
+   "One bit",
+   "Permutation of the towns",
+   "A single real number",
+   "A tree of formulas"
+  ],
+  "answer": "B",
+  "why": "Each town must occur exactly once. Special crossover keeps this property."
+ },
+ {
+  "id": "p2u10-048",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "label": "Mutation",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A small amount of mutation is useful.\n- **Reason R:** Mutation can bring back genes that the population has lost.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Crossover alone only mixes what is already there. Too much mutation becomes a blind search."
+ },
+ {
+  "id": "p2u10-070",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "Four chromosomes have fitness 10, 30, 40 and 20. In roulette-wheel selection, the probability of the third is",
+  "options": [
+   "0.4",
+   "0.04",
+   "0.3",
+   "0.25"
+  ],
+  "answer": "A",
+  "why": "40/100. The value 0.25 would be uniform selection.",
+  "test": true
+ },
+ {
+  "id": "p2u10-071",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "The order and defining length of the schema \\*1\\*0\\*1\\* are",
+  "options": [
+   "7 and 4",
+   "3 and 5",
+   "3 and 4",
+   "4 and 3"
+  ],
+  "answer": "C",
+  "why": "Fixed positions are 2, 4 and 6, so the order is 3 and the defining length 6-2 = 4.",
+  "test": true
+ },
+ {
+  "id": "p2u10-072",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "The main purpose of mutation in a genetic algorithm is to",
+  "options": [
+   "Compute fitness",
+   "Sort the population",
+   "Remove the best individual",
+   "Maintain diversity"
+  ],
+  "answer": "D",
+  "why": "It introduces new material and helps escape local optima.",
+  "test": true
+ },
+ {
+  "id": "p2u10-080",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "Arrange the steps of a basic genetic algorithm.<br>\nA. Crossover, B. Fitness evaluation, C. Initial population, D. Mutation, E. Selection",
+  "options": [
+   "C, B, E, A, D",
+   "C, B, A, E, D",
+   "B, C, E, A, D",
+   "C, E, B, A, D"
+  ],
+  "answer": "A",
+  "why": "Fitness must be known before selection, and crossover precedes mutation.",
+  "test": true
+ },
+ {
+  "id": "p2u10-090",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "In single-point crossover after bit 2, parents 1011 and 0100 give",
+  "options": [
+   "1100 and 0011",
+   "1010 and 0101",
+   "1000 and 0111",
+   "0100 and 1011"
+  ],
+  "answer": "C",
+  "why": "Tails 11 and 00 are exchanged: 10|00 and 01|11.",
+  "test": true
+ },
+ {
+  "id": "p2u10-101",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "Choosing the best of k randomly picked individuals is",
+  "options": [
+   "Uniform crossover",
+   "Roulette-wheel selection",
+   "Elitism",
+   "Tournament selection"
+  ],
+  "answer": "D",
+  "why": "Elitism copies the best of the entire population.",
+  "test": true
+ },
+ {
+  "id": "p2u10-107",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "Put the steps in order.\n\n- **A.** Make a first population\n- **B.** Work out the fitness\n- **C.** Mutation\n- **D.** Crossover\n- **E.** Choose parents",
+  "options": [
+   "A, B, E, D, C",
+   "D, E, A, B, C",
+   "A, D, E, B, C",
+   "A, D, C, B, E"
+  ],
+  "answer": "A",
+  "why": "Then the new generation is judged, and everything after the first step repeats.",
+  "test": true
+ },
+ {
+  "id": "p2u10-109",
+  "topic": "paper-2/unit-10/08-genetic-algorithms",
+  "q": "Parents 110010 and 001101 change their middle parts after bit 2 and after bit 4. What is the child that begins like the first parent?",
+  "options": [
+   "001110",
+   "110001",
+   "111101",
+   "111110"
+  ],
+  "answer": "D",
+  "why": "Take 11 from the first, 11 from the second and 10 from the first: 11 11 10.",
+  "test": true
+ },
+ {
+  "id": "p2u10-049",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Net input",
+  "q": "Inputs 2, −1, 3; weights 0.5, 1, 0.2; bias 0.4. What is the net input?",
+  "options": [
+   "0.6",
+   "1.0",
+   "1.4",
+   "3.0"
+  ],
+  "answer": "B",
+  "why": "1.0 − 1.0 + 0.6 + 0.4 = 1.0."
+ },
+ {
+  "id": "p2u10-050",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "XOR",
+  "q": "Why can one perceptron not learn XOR?",
+  "options": [
+   "The learning rate is too small",
+   "XOR needs negative inputs",
+   "No single straight line separates the two classes",
+   "XOR has too many inputs"
+  ],
+  "answer": "C",
+  "why": "(0,1) and (1,0) are on one side, (0,0) and (1,1) on the other. One hidden layer solves it."
+ },
+ {
+  "id": "p2u10-051",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Perceptron update",
+  "q": "Weight 0.3, learning rate 0.1, input 2, wanted output 1, given output 0. What is the new weight?",
+  "options": [
+   "0.5",
+   "0.1",
+   "0.4",
+   "0.32"
+  ],
+  "answer": "A",
+  "why": "New = old + rate × (wanted − given) × input = 0.3 + 0.1 × 1 × 2 = 0.5."
+ },
+ {
+  "id": "p2u10-052",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Counting weights",
+  "q": "Layers have 5, 4 and 2 neurons, all fully connected, and each non-input neuron has a bias. How many values are learned?",
+  "options": [
+   "11",
+   "28",
+   "40",
+   "34"
+  ],
+  "answer": "D",
+  "why": "5 × 4 + 4 × 2 = 28 weights and 4 + 2 = 6 biases."
+ },
+ {
+  "id": "p2u10-053",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Networks",
+  "q": "Match each network with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Self-organising map | **I** | Learns by backpropagation |\n| **B** | Hopfield | **II** | Similar inputs light up neighbouring units |\n| **C** | Multi-layer perceptron | **III** | Small filters slide over a picture |\n| **D** | Convolutional | **IV** | Fully joined, recalls stored patterns |",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": "A",
+  "why": "The self-organising map learns without labels."
+ },
+ {
+  "id": "p2u10-054",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Kinds of learning",
+  "q": "Match.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Supervised | **I** | Examples with the right answers |\n| **B** | Unsupervised | **II** | Rewards and penalties for actions |\n| **C** | Reinforcement | **III** | Finds groups without answers |\n| **D** | Hebbian | **IV** | Units active together get a stronger link |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "answer": "C",
+  "why": "Hebb's idea is often said as \"what fires together, wires together\"."
+ },
+ {
+  "id": "p2u10-055",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "One training round",
+  "q": "Put the steps of backpropagation in order.\n\n- **A.** Change the weights\n- **B.** Send the input forward\n- **C.** Send the error backward\n- **D.** Compare the output with the target",
+  "options": [
+   "B, A, D, C",
+   "B, D, C, A",
+   "D, B, C, A",
+   "A, D, C, B"
+  ],
+  "answer": "B",
+  "why": "The four steps repeat for all examples, many times."
+ },
+ {
+  "id": "p2u10-056",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Learning rate",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A very large learning rate can stop a network from settling.\n- **Reason R:** The learning rate is chosen before training starts.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true for plain backpropagation. The reason for A is that big steps jump over the lowest point of the error again and again."
+ },
+ {
+  "id": "p2u10-057",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Hopfield network",
+  "q": "A Hopfield network with zero diagonal stores the single pattern (1, 1, −1). From the state (1, −1, −1), unit 2 is updated. Its net input and new state are",
+  "options": [
+   "0 and −1",
+   "−2 and −1",
+   "2 and 1",
+   "1 and 1"
+  ],
+  "answer": "C",
+  "why": "w₁₂ = 1 and w₂₃ = −1. Net = (1)(1) + (−1)(−1) = 2, so the state becomes 1 and the stored pattern is recalled.\n\n"
+ },
+ {
+  "id": "p2u10-058",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "label": "Backpropagation",
+  "q": "An output unit with sigmoid activation gives y = 0.8 for the target t = 1. Its error term δ = (t − y)·y·(1 − y) is",
+  "options": [
+   "0.032",
+   "0.16",
+   "0.2",
+   "0.04"
+  ],
+  "answer": "A",
+  "why": "0.2 × 0.8 × 0.2 = 0.032.\n\n"
+ },
+ {
+  "id": "p2u10-065",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "**Assertion (A):** A single-layer perceptron can learn the XOR function.<br>\n**Reason (R):** A single-layer perceptron can represent only linearly separable functions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "XOR is not linearly separable, so A is false and R explains why.",
+  "test": true
+ },
+ {
+  "id": "p2u10-073",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "Kohonen's self-organising map uses",
+  "options": [
+   "Supervised error correction",
+   "Rule-based inference",
+   "Unsupervised competitive learning",
+   "Reinforcement by reward"
+  ],
+  "answer": "C",
+  "why": "The winning neuron and neighbours are updated without target outputs.",
+  "test": true
+ },
+ {
+  "id": "p2u10-074",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "The derivative of the sigmoid function f(x) can be written as",
+  "options": [
+   "1 if x > 0, otherwise 0",
+   "f(x)(1 - f(x))",
+   "1 - f(x)²",
+   "f(x)²"
+  ],
+  "answer": "B",
+  "why": "1 - f² is for tanh and the 0/1 step is for ReLU.",
+  "test": true
+ },
+ {
+  "id": "p2u10-075",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "A classifier has TP = 30, FP = 20, FN = 10. Precision and recall are",
+  "options": [
+   "0.60 and 0.75",
+   "0.50 and 0.75",
+   "0.60 and 0.67",
+   "0.75 and 0.60"
+  ],
+  "answer": "A",
+  "why": "30/50 and 30/40. Interchanging the denominators reverses them.",
+  "test": true
+ },
+ {
+  "id": "p2u10-081",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "Which statements about a Hopfield network are correct?<br>\nI. The weights are symmetric.<br>\nII. It can act as an associative memory.<br>\nIII. It is trained with labelled outputs by backpropagation.",
+  "options": [
+   "I and III only",
+   "II and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answer": "D",
+  "why": "It commonly stores patterns with a Hebbian rule, not by backpropagation.",
+  "test": true
+ },
+ {
+  "id": "p2u10-091",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "A neuron has inputs (1, 2), weights (0.5, -1) and bias 1. With ReLU activation, the output is",
+  "options": [
+   "1.5",
+   "0",
+   "0.5",
+   "-0.5"
+  ],
+  "answer": "B",
+  "why": "Net = 0.5-2+1 = -0.5, and ReLU gives 0.",
+  "test": true
+ },
+ {
+  "id": "p2u10-092",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "Learning from rewards and penalties without labelled examples is",
+  "options": [
+   "Reinforcement learning",
+   "Hebbian labelling",
+   "Clustering",
+   "Supervised learning"
+  ],
+  "answer": "A",
+  "why": "Clustering also has no labels but has no reward signal.",
+  "test": true
+ },
+ {
+  "id": "p2u10-093",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "A model has 99% training accuracy and 62% test accuracy. This suggests",
+  "options": [
+   "Overfitting",
+   "Perfect generalisation",
+   "Too little training on the training set",
+   "Underfitting"
+  ],
+  "answer": "A",
+  "why": "It has learned the training data without generalising. Underfitting would give low training accuracy too.",
+  "test": true
+ },
+ {
+  "id": "p2u10-102",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "A Hopfield network with 100 neurons can reliably store about how many random patterns?",
+  "options": [
+   "100",
+   "50",
+   "14",
+   "1000"
+  ],
+  "answer": "C",
+  "why": "The capacity is about 0.138n.",
+  "test": true
+ },
+ {
+  "id": "p2u10-103",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "A convolution layer has input 28 × 28, filter 3 × 3, padding 1 and stride 1. The output size is",
+  "options": [
+   "26 × 26",
+   "14 × 14",
+   "30 × 30",
+   "28 × 28"
+  ],
+  "answer": "D",
+  "why": "(28-3+2)/1 + 1 = 28. Without padding it would be 26.",
+  "test": true
+ },
+ {
+  "id": "p2u10-110",
+  "topic": "paper-2/unit-10/09-artificial-neural-networks",
+  "q": "What helps against overfitting?\n\n- **A.** More training examples\n- **B.** Switching off random neurons during training (dropout)\n- **C.** Training until the training error is zero\n- **D.** Stopping when the error on unseen data starts to rise",
+  "options": [
+   "A and D only",
+   "A, C and D only",
+   "D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "Zero training error often means that the network has learned the examples by heart.",
+  "test": true
+ }
+]

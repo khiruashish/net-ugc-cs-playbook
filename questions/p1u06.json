@@ -1,0 +1,716 @@
+[
+ {
+  "id": "p1u06-001",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "label": "Four propositions",
+  "q": "Match each letter with its form.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | A | **I** | Some S are P |\n| **B** | E | **II** | Some S are not P |\n| **C** | I | **III** | All S are P |\n| **D** | O | **IV** | No S is P |",
+  "options": [
+   "A-I, B-III, C-IV, D-II",
+   "A-IV, B-II, C-I, D-III",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "D",
+  "why": "A and I are positive (from Latin \\*affirmo\\*), E and O negative (from \\*nego\\*)."
+ },
+ {
+  "id": "p1u06-002",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "label": "Distribution",
+  "q": "Which proposition distributes only its **predicate**?",
+  "options": [
+   "I: some S are P",
+   "O: some S are not P",
+   "E: no S is P",
+   "A: all S are P"
+  ],
+  "answer": "B",
+  "why": "A distributes the subject, E both, I none."
+ },
+ {
+  "id": "p1u06-003",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "label": "Opposition",
+  "q": "Match each pair with its relation.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | A and O | **I** | Subaltern: if the first is true, so is the second |\n| **B** | A and E | **II** | Subcontrary: not both false |\n| **C** | I and O | **III** | Contradictory: exactly one is true |\n| **D** | A and I | **IV** | Contrary: not both true |",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": "A",
+  "why": "In the modern view with empty classes, only the contradictories remain."
+ },
+ {
+  "id": "p1u06-004",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "label": "Inductive",
+  "q": "\"The sun has risen every day, so it will rise tomorrow.\" The argument is",
+  "options": [
+   "inductive",
+   "deductive and valid",
+   "deductive and invalid",
+   "circular"
+  ],
+  "answer": "A",
+  "why": "The conclusion is very probable, but it goes beyond the evidence."
+ },
+ {
+  "id": "p1u06-018",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "If \"No planets are stars\" is false, then by the traditional square",
+  "options": [
+   "\"Some planets are not stars\" is true",
+   "\"Some planets are stars\" is true",
+   "\"Some planets are stars\" is false",
+   "\"All planets are stars\" is true"
+  ],
+  "answer": "B",
+  "why": "E and I are contradictories, so a false E makes I true. A and O stay undetermined.",
+  "test": true
+ },
+ {
+  "id": "p1u06-019",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "Which proposition distributes both of its terms?",
+  "options": [
+   "Some S are P",
+   "All S are P",
+   "Some S are not P",
+   "No S are P"
+  ],
+  "answer": "D",
+  "why": "E distributes both. A distributes only the subject, O only the predicate, I neither.",
+  "test": true
+ },
+ {
+  "id": "p1u06-020",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "\"If the server is down, the site fails. The site has failed. So the server is down.\" This is",
+  "options": [
+   "Denying the antecedent",
+   "Affirming the consequent",
+   "Modus tollens",
+   "Modus ponens"
+  ],
+  "answer": "B",
+  "why": "The second premise affirms the \"then\" part. The site may have failed for another reason.",
+  "test": true
+ },
+ {
+  "id": "p1u06-021",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "A deductive argument is sound when",
+  "options": [
+   "Most people accept it",
+   "It is valid, whatever its premises",
+   "It is valid and all its premises are true",
+   "Its conclusion is true"
+  ],
+  "answer": "C",
+  "why": "Soundness needs both conditions. A valid argument with a false premise is not sound.",
+  "test": true
+ },
+ {
+  "id": "p1u06-032",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "**Assertion (A):** An argument with a false conclusion can be valid.<br>\n**Reason (R):** Validity concerns the relation between premises and conclusion, not their actual truth.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A valid argument can have a false premise and false conclusion, precisely because validity concerns form.",
+  "test": true
+ },
+ {
+  "id": "p1u06-033",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "**Assertion (A):** \"Some S are P\" and \"Some S are not P\" cannot both be true.<br>\n**Reason (R):** I and O propositions are subcontraries.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Subcontraries may both be true; they cannot both be false (traditional square). So A is false and R is true.",
+  "test": true
+ },
+ {
+  "id": "p1u06-034",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "The converse of \"No fish are mammals\" is",
+  "options": [
+   "Some mammals are not fish",
+   "No mammals are fish",
+   "All mammals are non-fish",
+   "All mammals are fish"
+  ],
+  "answer": "B",
+  "why": "E converts simply. \"All mammals are non-fish\" is equivalent in meaning but is the obverse of the converse, not the converse itself.",
+  "test": true
+ },
+ {
+  "id": "p1u06-035",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "The obverse of \"All squares are rectangles\" is",
+  "options": [
+   "No rectangles are squares",
+   "Some squares are rectangles",
+   "No squares are non-rectangles",
+   "All rectangles are squares"
+  ],
+  "answer": "C",
+  "why": "Change the quality and negate the predicate. Exchanging the terms is conversion.",
+  "test": true
+ },
+ {
+  "id": "p1u06-036",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "As a term's connotation (intension) becomes richer, its denotation (extension) generally",
+  "options": [
+   "Becomes infinite",
+   "Increases",
+   "Decreases",
+   "Becomes universal"
+  ],
+  "answer": "C",
+  "why": "More required attributes fit fewer objects: \"tree\" covers more than \"tall fruit tree\".",
+  "test": true
+ },
+ {
+  "id": "p1u06-040",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "\"Close the door immediately!\" shows mainly which use of language?",
+  "options": [
+   "Expressive",
+   "Informative",
+   "Descriptive",
+   "Directive"
+  ],
+  "answer": "D",
+  "why": "It aims to cause an action. It reports no fact and does not mainly express feeling.",
+  "test": true
+ },
+ {
+  "id": "p1u06-042",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "The contradictory of \"No politicians are poets\" is",
+  "options": [
+   "No poets are politicians",
+   "Some politicians are poets",
+   "Some politicians are not poets",
+   "All politicians are poets"
+  ],
+  "answer": "B",
+  "why": "E and I are contradictories. \"All politicians are poets\" is only the contrary.",
+  "test": true
+ },
+ {
+  "id": "p1u06-044",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "\"If it is a square, it is a rectangle. It is not a rectangle. So it is not a square.\" The form is",
+  "options": [
+   "Denying the antecedent, invalid",
+   "Modus ponens, valid",
+   "Modus tollens, valid",
+   "Affirming the consequent, invalid"
+  ],
+  "answer": "C",
+  "why": "It denies the consequent, which is a valid form.",
+  "test": true
+ },
+ {
+  "id": "p1u06-047",
+  "topic": "paper-1/unit-06/01-arguments-and-propositions",
+  "q": "Which pair of statements can both be false but cannot both be true (traditional square)?",
+  "options": [
+   "All S are P; Some S are not P",
+   "No S are P; Some S are P",
+   "All S are P; No S are P",
+   "Some S are P; Some S are not P"
+  ],
+  "answer": "C",
+  "why": "These are contraries. All/Some-not and No/Some are contradictories; Some/Some-not are subcontraries.",
+  "test": true
+ },
+ {
+  "id": "p1u06-005",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "label": "Conclusion",
+  "q": "No birds are mammals. All sparrows are birds. What follows?",
+  "options": [
+   "All mammals are birds",
+   "No sparrows are mammals",
+   "Nothing follows",
+   "Some sparrows are mammals"
+  ],
+  "answer": "B",
+  "why": "This is the valid form EAE of the first figure."
+ },
+ {
+  "id": "p1u06-006",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "label": "Rules of the syllogism",
+  "q": "Which are true?\n\n- **A.** The middle term must be distributed at least once\n- **B.** Two negative premises give no conclusion\n- **C.** Two particular premises can give a valid conclusion\n- **D.** If one premise is negative, the conclusion is negative",
+  "options": [
+   "A only",
+   "A and B only",
+   "A, B and D only",
+   "All of them"
+  ],
+  "answer": "C",
+  "why": "From \"some … some\" nothing certain follows."
+ },
+ {
+  "id": "p1u06-007",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "label": "Venn",
+  "q": "Of 80 students, 50 play cricket, 40 play football and 20 play both. How many play neither?",
+  "options": [
+   "20",
+   "0",
+   "30",
+   "10"
+  ],
+  "answer": "D",
+  "why": "50 + 40 − 20 = 70 play at least one game. 80 − 70 = 10."
+ },
+ {
+  "id": "p1u06-008",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "label": "Middle term",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The middle term appears in both premises.\n- **Reason R:** The middle term does not appear in the conclusion.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "B",
+  "why": "Both are true. The reason for A is that the middle term has to link the other two terms."
+ },
+ {
+  "id": "p1u06-017",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "If \"All artists are dreamers\" is true, which must be false?",
+  "options": [
+   "Some artists are not dreamers",
+   "Some artists are dreamers",
+   "Some dreamers are not artists",
+   "All dreamers are artists"
+  ],
+  "answer": "A",
+  "why": "A and O are contradictories. \"All dreamers are artists\" is undetermined, not necessarily false.",
+  "test": true
+ },
+ {
+  "id": "p1u06-022",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "Identify the mood and figure: \"All poets are thinkers. Some teachers are poets. So some teachers are thinkers.\"",
+  "options": [
+   "AIO, figure 2",
+   "IAI, figure 1",
+   "AII, figure 1",
+   "AII, figure 3"
+  ],
+  "answer": "C",
+  "why": "Major premise M-P is A, minor S-M is I, conclusion I. Middle is subject then predicate, which is figure 1.",
+  "test": true
+ },
+ {
+  "id": "p1u06-023",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "\"All roses are flowers. All lilies are flowers. So all roses are lilies.\" The formal fallacy is",
+  "options": [
+   "Undistributed middle",
+   "Exclusive premises",
+   "Four terms",
+   "Illicit major"
+  ],
+  "answer": "A",
+  "why": "\"Flowers\" is the predicate of two A statements and is not distributed. There are only three terms.",
+  "test": true
+ },
+ {
+  "id": "p1u06-037",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "In a Venn diagram, a shaded region means that the region",
+  "options": [
+   "Has no members",
+   "Has at least one member",
+   "Has all members",
+   "Is unknown"
+  ],
+  "answer": "A",
+  "why": "Shading denotes emptiness. An x denotes at least one member.",
+  "test": true
+ },
+ {
+  "id": "p1u06-039",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "Which statements are correct?<br>\nI. Two negative premises cannot give a valid syllogism.<br>\nII. Two particular premises cannot give a valid syllogism.<br>\nIII. A term distributed in the conclusion may be undistributed in its premise.",
+  "options": [
+   "I and III only",
+   "I, II and III",
+   "II and III only",
+   "I and II only"
+  ],
+  "answer": "D",
+  "why": "III describes the illicit major or minor. I and II are standard rules.",
+  "test": true
+ },
+ {
+  "id": "p1u06-048",
+  "topic": "paper-1/unit-06/02-syllogism-and-venn",
+  "q": "\"No heroes are cowards. Some soldiers are cowards. So some soldiers are not heroes.\" This syllogism is",
+  "options": [
+   "Invalid because of an undistributed middle",
+   "Invalid because it has four terms",
+   "Invalid because it has two negative premises",
+   "Valid"
+  ],
+  "answer": "D",
+  "why": "It is EIO in figure 2 (P-M, S-M). \"Cowards\" is distributed in the first premise.",
+  "test": true
+ },
+ {
+  "id": "p1u06-009",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "label": "Informal fallacies",
+  "q": "Match each fallacy with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Ad hominem | **I** | \"Everyone buys it, so it is good\" |\n| **B** | Ad populum | **II** | \"One day off, and soon nobody will work\" |\n| **C** | False cause | **III** | \"He is rude, so his theory is wrong\" |\n| **D** | Slippery slope | **IV** | \"I wore a red shirt, so we won\" |",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": "C",
+  "why": "In each case the reason given does not support the claim."
+ },
+ {
+  "id": "p1u06-010",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "label": "Begging the question",
+  "q": "\"This book is true because it says so itself.\" The fallacy is",
+  "options": [
+   "hasty generalisation",
+   "circular reasoning",
+   "straw man",
+   "equivocation"
+  ],
+  "answer": "B",
+  "why": "The claim is used to prove itself."
+ },
+ {
+  "id": "p1u06-011",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "label": "Analogy",
+  "q": "Doctor is to hospital as teacher is to",
+  "options": [
+   "school",
+   "student",
+   "book",
+   "lesson"
+  ],
+  "answer": "A",
+  "why": "Person and place of work."
+ },
+ {
+  "id": "p1u06-012",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "label": "Equivocation",
+  "q": "\"Only man is rational. No woman is a man. So no woman is rational.\" The word **man** is used",
+  "options": [
+   "as a circular proof",
+   "as an appeal to pity",
+   "to attack a person",
+   "in two different meanings"
+  ],
+  "answer": "D",
+  "why": "First it means \"human being\", then \"male person\"."
+ },
+ {
+  "id": "p1u06-024",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "q": "\"Do not accept her budget figures; she failed mathematics in school.\" This is",
+  "options": [
+   "Post hoc",
+   "Straw man",
+   "Ad baculum",
+   "Ad hominem"
+  ],
+  "answer": "D",
+  "why": "It attacks the person, not the figures. No threat is made and no argument is distorted.",
+  "test": true
+ },
+ {
+  "id": "p1u06-025",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "q": "\"Each brick is light, so the wall is light.\" The fallacy is",
+  "options": [
+   "Accident",
+   "Composition",
+   "Division",
+   "Equivocation"
+  ],
+  "answer": "B",
+  "why": "A property of the parts is transferred to the whole. Division goes the other way.",
+  "test": true
+ },
+ {
+  "id": "p1u06-038",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "q": "\"No one has proved that the theory is wrong, so it must be right.\" This is an appeal to",
+  "options": [
+   "Pity",
+   "Force",
+   "Authority",
+   "Ignorance"
+  ],
+  "answer": "D",
+  "why": "Lack of disproof is treated as proof. No expert, sympathy or threat is used.",
+  "test": true
+ },
+ {
+  "id": "p1u06-043",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "q": "\"Either we ban all phones or education will collapse.\" The fallacy is",
+  "options": [
+   "False dilemma",
+   "Post hoc",
+   "Composition",
+   "Ad hominem"
+  ],
+  "answer": "A",
+  "why": "It ignores the many choices between the two extremes.",
+  "test": true
+ },
+ {
+  "id": "p1u06-049",
+  "topic": "paper-1/unit-06/03-fallacies",
+  "q": "\"This medicine is natural, so it is safe; after all, natural things are safe because they come from nature.\" The main fault is",
+  "options": [
+   "Straw man",
+   "Begging the question",
+   "Appeal to force",
+   "Division"
+  ],
+  "answer": "B",
+  "why": "The conclusion is supported by a restatement of itself.",
+  "test": true
+ },
+ {
+  "id": "p1u06-013",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "label": "Pramanas",
+  "q": "Match each means of knowledge with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Pratyaksha | **I** | Reliable word |\n| **B** | Anumana | **II** | Inference |\n| **C** | Upamana | **III** | Comparison |\n| **D** | Shabda | **IV** | Perception by the senses |",
+  "options": [
+   "A-IV, B-II, C-I, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "C",
+  "why": "The Nyaya school accepts these four. Mimamsa and Vedanta (Bhatta and Advaita) add Arthapatti and Anupalabdhi."
+ },
+ {
+  "id": "p1u06-014",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "label": "Arthapatti",
+  "q": "\"Devadatta is fat but does not eat by day. So he must eat at night.\" This is",
+  "options": [
+   "Arthapatti (postulation)",
+   "Anupalabdhi (non-perception)",
+   "Pratyaksha (perception)",
+   "Upamana (comparison)"
+  ],
+  "answer": "A",
+  "why": "Something not seen is assumed, because the facts cannot be explained without it."
+ },
+ {
+  "id": "p1u06-015",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "label": "Anupalabdhi",
+  "q": "\"There is no jar on the table, because I do not see one.\" This knowledge of absence is",
+  "options": [
+   "Upamana",
+   "Smriti",
+   "Shabda",
+   "Anupalabdhi"
+  ],
+  "answer": "D",
+  "why": "What could be seen if it were there, and is not seen, is known to be absent."
+ },
+ {
+  "id": "p1u06-016",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "label": "Inference",
+  "q": "Which terms belong to the structure of anumana?\n\n- **A.** Paksha (the place in question)\n- **B.** Sadhya (what is to be proved)\n- **C.** Hetu (the reason)\n- **D.** Shabda (testimony)",
+  "options": [
+   "A and C only",
+   "A, B and C only",
+   "A only",
+   "A, C and D only"
+  ],
+  "answer": "B",
+  "why": "Vyapti is the constant link between hetu and sadhya. Shabda is a separate means of knowledge."
+ },
+ {
+  "id": "p1u06-026",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "Match the pramana with its example.<br>\nI. Upamana, II. Arthapatti, III. Anupalabdhi, IV. Anumana<br>\na. Knowing the absence of a book on a table<br>\nb. Knowing fire from smoke<br>\nc. Knowing an unseen animal by its likeness to a cow<br>\nd. Assuming that a person who fasts by day but stays fat eats at night",
+  "options": [
+   "I-c, II-d, III-a, IV-b",
+   "I-a, II-d, III-c, IV-b",
+   "I-c, II-b, III-a, IV-d",
+   "I-d, II-c, III-a, IV-b"
+  ],
+  "answer": "A",
+  "why": "Comparison, postulation, non-apprehension and inference respectively.",
+  "test": true
+ },
+ {
+  "id": "p1u06-027",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "In \"The hill has fire because it has smoke\", the hill is the",
+  "options": [
+   "Vyapti",
+   "Paksha",
+   "Sadhya",
+   "Hetu"
+  ],
+  "answer": "B",
+  "why": "Paksha is the subject. Fire is sadhya and smoke is hetu.",
+  "test": true
+ },
+ {
+  "id": "p1u06-028",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "Arrange the five members of Nyaya inference.<br>\nA. Upanaya, B. Hetu, C. Nigamana, D. Pratijna, E. Udaharana",
+  "options": [
+   "D, E, B, A, C",
+   "D, B, E, A, C",
+   "D, B, A, E, C",
+   "B, D, E, A, C"
+  ],
+  "answer": "B",
+  "why": "Claim, reason, example with rule, application, conclusion.",
+  "test": true
+ },
+ {
+  "id": "p1u06-029",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "The Charvaka school accepts as a valid means of knowledge",
+  "options": [
+   "Perception and inference",
+   "Perception, inference and testimony",
+   "Perception only",
+   "All six pramanas"
+  ],
+  "answer": "C",
+  "why": "Charvakas reject inference because vyapti cannot be fully established. Buddhists accept two pramanas.",
+  "test": true
+ },
+ {
+  "id": "p1u06-030",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "\"Sound is eternal because it is produced.\" The hetvabhasa is",
+  "options": [
+   "Satpratipaksha",
+   "Asiddha",
+   "Viruddha",
+   "Badhita"
+  ],
+  "answer": "C",
+  "why": "Being produced proves non-eternity, the opposite of the claim. In asiddha the reason would be absent from the subject.",
+  "test": true
+ },
+ {
+  "id": "p1u06-031",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "Inferring past rain from a swollen river is",
+  "options": [
+   "Purvavat",
+   "Upamana",
+   "Sheshavat",
+   "Kevalanvayi"
+  ],
+  "answer": "C",
+  "why": "It moves from effect to cause. Purvavat goes from cause (clouds) to effect (rain).",
+  "test": true
+ },
+ {
+  "id": "p1u06-041",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "The invariable relation between smoke and fire on which an inference depends is",
+  "options": [
+   "Vyapti",
+   "Pratijna",
+   "Paramarsha",
+   "Upamana"
+  ],
+  "answer": "A",
+  "why": "Vyapti is universal concomitance. Paramarsha applies it to the present subject.",
+  "test": true
+ },
+ {
+  "id": "p1u06-045",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "In Indian logic, presuming that a person who stays healthy without eating by day eats at night is",
+  "options": [
+   "Upamana",
+   "Shabda",
+   "Arthapatti",
+   "Pratyaksha"
+  ],
+  "answer": "C",
+  "why": "It postulates a fact to explain an otherwise puzzling one.",
+  "test": true
+ },
+ {
+  "id": "p1u06-046",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "The reason (hetu) in the hill-fire inference is",
+  "options": [
+   "Kitchen",
+   "Hill",
+   "Smoke",
+   "Fire"
+  ],
+  "answer": "C",
+  "why": "Fire is the sadhya, the hill the paksha and the kitchen the example.",
+  "test": true
+ },
+ {
+  "id": "p1u06-050",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "Inferring coming rain from dark clouds is, in Nyaya,",
+  "options": [
+   "Arthapatti",
+   "Sheshavat",
+   "Samanyatodrishta",
+   "Purvavat"
+  ],
+  "answer": "D",
+  "why": "It goes from cause to effect.",
+  "test": true
+ },
+ {
+  "id": "p1u06-051",
+  "topic": "paper-1/unit-06/04-indian-logic",
+  "q": "The relation \"wherever there is smoke, there is fire\" is called",
+  "options": [
+   "Prama",
+   "Upanaya",
+   "Paksha",
+   "Vyapti"
+  ],
+  "answer": "D",
+  "why": "Paksha is the subject and prama valid knowledge.",
+  "test": true
+ }
+]

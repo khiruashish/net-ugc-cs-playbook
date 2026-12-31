@@ -1,0 +1,723 @@
+[
+ {
+  "id": "p1u07-001",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Data",
+  "q": "Match each kind of data with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Primary | **I** | Answers from your own survey |\n| **B** | Secondary | **II** | Colours of cars |\n| **C** | Qualitative | **III** | Height of students |\n| **D** | Continuous | **IV** | Numbers from a Census report |",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "Discrete data can only be counted, such as the number of books."
+ },
+ {
+  "id": "p1u07-002",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Collecting data",
+  "q": "Which are true?\n\n- **A.** A pilot study tests the questions on a few people\n- **B.** An interview can explain an unclear question\n- **C.** Secondary data are always cheaper **and** always more exact\n- **D.** Leading questions make the answers unreliable",
+  "options": [
+   "A, C and D only",
+   "A and B only",
+   "A, B and D only",
+   "A only"
+  ],
+  "answer": "C",
+  "why": "Secondary data are cheap, but they were collected for another purpose."
+ },
+ {
+  "id": "p1u07-003",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Class interval",
+  "q": "In the exclusive classes 10–20, 20–30, 30–40, where does the value 20 belong?",
+  "options": [
+   "Both",
+   "20–30",
+   "10–20",
+   "Neither"
+  ],
+  "answer": "B",
+  "why": "In the exclusive method the upper limit does not belong to the class."
+ },
+ {
+  "id": "p1u07-004",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Census",
+  "q": "The Census of India is normally taken every",
+  "options": [
+   "4 years",
+   "5 years",
+   "10 years",
+   "20 years"
+  ],
+  "answer": "C",
+  "why": "The first complete one was in 1881. The round planned for 2021 was postponed."
+ },
+ {
+  "id": "p1u07-005",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Purpose",
+  "q": "Which use of data is **governance** in the best sense?",
+  "options": [
+   "Collecting data without any purpose",
+   "Hiding numbers that look bad",
+   "Selling private addresses",
+   "Finding villages without a school and planning new ones"
+  ],
+  "answer": "D",
+  "why": "Data should guide decisions and make them open to checking."
+ },
+ {
+  "id": "p1u07-006",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "label": "Good use",
+  "q": "Which support open and fair use of public data?\n\n- **A.** Publishing in a machine-readable form\n- **B.** Removing names of private persons\n- **C.** Changing old figures without a note\n- **D.** Stating how the data were collected",
+  "options": [
+   "A, B and D only",
+   "B only",
+   "All of them",
+   "B, C and D only"
+  ],
+  "answer": "A",
+  "why": "Users must be able to trust the figures and to see their limits."
+ },
+ {
+  "id": "p1u07-022",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "A histogram is most suitable for",
+  "options": [
+   "Heights of 200 students grouped into class intervals",
+   "Capitals of states",
+   "Share of a family budget",
+   "Number of books in five languages"
+  ],
+  "answer": "A",
+  "why": "Height is continuous. Languages need a bar chart and budget shares a pie chart.",
+  "test": true
+ },
+ {
+  "id": "p1u07-025",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "For a researcher using a published Census table, the data are",
+  "options": [
+   "Experimental",
+   "Primary",
+   "Secondary",
+   "Personal"
+  ],
+  "answer": "C",
+  "why": "They were collected by another agency. They were primary for that agency.",
+  "test": true
+ },
+ {
+  "id": "p1u07-026",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "Which is discrete quantitative data?",
+  "options": [
+   "Length of a room",
+   "Number of chairs in a room",
+   "Colour of a chair",
+   "Weight of a chair"
+  ],
+  "answer": "B",
+  "why": "Chairs are counted. Weight and length are continuous; colour is qualitative.",
+  "test": true
+ },
+ {
+  "id": "p1u07-033",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "India's Open Government Data platform is",
+  "options": [
+   "data.gov.in",
+   "mygov.in",
+   "swayam.gov.in",
+   "umang.gov.in"
+  ],
+  "answer": "A",
+  "why": "It publishes datasets. SWAYAM is for courses, UMANG for services and MyGov for citizen engagement.",
+  "test": true
+ },
+ {
+  "id": "p1u07-035",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "The values 4, 7, 7, 9, 13 have",
+  "options": [
+   "Mean 8, median 7, mode 13",
+   "Mean 8, median 7, mode 7",
+   "Mean 7, median 8, mode 7",
+   "Mean 8, median 9, mode 7"
+  ],
+  "answer": "B",
+  "why": "The sum is 40, so the mean is 8; the middle and most frequent value is 7.",
+  "test": true
+ },
+ {
+  "id": "p1u07-036",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "Which is NOT normally counted among the Vs of big data?",
+  "options": [
+   "Validity period",
+   "Volume",
+   "Velocity",
+   "Variety"
+  ],
+  "answer": "A",
+  "why": "Volume, velocity and variety are the original three. Veracity and value were added later.",
+  "test": true
+ },
+ {
+  "id": "p1u07-037",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "For a moderately skewed distribution, mean = 30 and median = 28. The estimated mode is",
+  "options": [
+   "32",
+   "24",
+   "29",
+   "26"
+  ],
+  "answer": "B",
+  "why": "Mode ≈ 3×28 - 2×30 = 24. Averaging gives 29, which is not the rule.",
+  "test": true
+ },
+ {
+  "id": "p1u07-038",
+  "topic": "paper-1/unit-07/01-data-and-classification",
+  "q": "The Act of 2023 that regulates the processing of digital personal data in India is the",
+  "options": [
+   "Digital Personal Data Protection Act",
+   "Right to Information Act",
+   "Aadhaar Act",
+   "Information Technology Act"
+  ],
+  "answer": "A",
+  "why": "RTI is 2005, the IT Act is 2000 and the Aadhaar Act is 2016.",
+  "test": true
+ },
+ {
+  "id": "p1u07-007",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "label": "Charts",
+  "q": "Match each chart with its best use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Pie chart | **I** | Link between two measured things |\n| **B** | Line chart | **II** | Shares of a whole |\n| **C** | Histogram | **III** | How often values fall into classes |\n| **D** | Scatter plot | **IV** | Change over time |",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "D",
+  "why": "A bar chart compares separate things."
+ },
+ {
+  "id": "p1u07-008",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "label": "Pie chart",
+  "q": "Of 720 students, 180 study science. What angle does science get in a pie chart?",
+  "options": [
+   "25°",
+   "90°",
+   "45°",
+   "180°"
+  ],
+  "answer": "B",
+  "why": "180/720 = 1/4 of 360°."
+ },
+ {
+  "id": "p1u07-009",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "label": "Ogive",
+  "q": "A curve of cumulative frequencies (ogive) is useful for reading",
+  "options": [
+   "the mode only",
+   "the range only",
+   "the correlation",
+   "the median"
+  ],
+  "answer": "D",
+  "why": "Go to half of the total on the vertical axis and read the value below."
+ },
+ {
+  "id": "p1u07-010",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "label": "Histogram",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** A bar chart has gaps between the bars and a histogram has none.\n- **Reason R:** A histogram shows continuous classes that touch each other.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "In a bar chart the things are separate, so the gaps are right."
+ },
+ {
+  "id": "p1u07-023",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "The median of grouped data can be found graphically from",
+  "options": [
+   "A pie chart",
+   "A histogram peak",
+   "An ogive",
+   "A scatter plot"
+  ],
+  "answer": "C",
+  "why": "The cumulative curve is read at n/2. The peak of a histogram estimates the mode.",
+  "test": true
+ },
+ {
+  "id": "p1u07-027",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "Which chart is best for showing yearly temperature change over fifty years?",
+  "options": [
+   "Venn diagram",
+   "Pictogram of one year",
+   "Pie chart",
+   "Line chart"
+  ],
+  "answer": "D",
+  "why": "A line shows trend over time. A pie shows parts of one whole.",
+  "test": true
+ },
+ {
+  "id": "p1u07-028",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "**Assertion (A):** Bars in a histogram are drawn without gaps.<br>\n**Reason (R):** The class intervals in a histogram represent continuous data.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Adjacent intervals share boundaries, which is why the bars touch.",
+  "test": true
+ },
+ {
+  "id": "p1u07-029",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "**Assertion (A):** The mean is the best average for highly unequal incomes.<br>\n**Reason (R):** The mean is strongly affected by extreme values.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "The median is preferred for skewed income. R is true and is the reason A is false.",
+  "test": true
+ },
+ {
+  "id": "p1u07-030",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "In a pie chart, a sector of 54° represents ₹27,000. The total is",
+  "options": [
+   "₹1,62,000",
+   "₹2,70,000",
+   "₹1,80,000",
+   "₹1,45,800"
+  ],
+  "answer": "C",
+  "why": "54/360 = 15%; 27000/0.15 = 180000.",
+  "test": true
+ },
+ {
+  "id": "p1u07-032",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "Match the display with its use.<br>\nI. Scatter plot, II. Choropleth map, III. Pie chart, IV. Stacked bar<br>\na. Share of a whole, b. Relation of two variables, c. Regional values, d. Parts and totals of several groups",
+  "options": [
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-b, III-a, IV-d",
+   "I-b, II-c, III-d, IV-a",
+   "I-b, II-c, III-a, IV-d"
+  ],
+  "answer": "D",
+  "why": "A scatter plot shows relation, a choropleth uses shades by region, a pie shows one whole, and stacked bars show parts with totals.",
+  "test": true
+ },
+ {
+  "id": "p1u07-040",
+  "topic": "paper-1/unit-07/02-charts-and-mapping",
+  "q": "A bar chart's vertical axis starts at 90 instead of 0. The likely effect is that",
+  "options": [
+   "Differences look smaller than they are",
+   "The bars become a histogram",
+   "Differences look larger than they are",
+   "The data become qualitative"
+  ],
+  "answer": "C",
+  "why": "Cutting the axis exaggerates the visible gaps between the bars.",
+  "test": true
+ },
+ {
+  "id": "p1u07-011",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "label": "Total",
+  "passage": "**Visitors to three museums**\n\nThe table shows the visitors in thousands.\n\n| Year | Art | Science | Rail |\n|---|---|---|---|\n| 2022 | 40 | 60 | 20 |\n| 2023 | 50 | 66 | 24 |\n| 2024 | 60 | 54 | 36 |",
+  "q": "What was the total number of visitors in 2023, in thousands?",
+  "options": [
+   "140",
+   "136",
+   "150",
+   "120"
+  ],
+  "answer": "A",
+  "why": "50 + 66 + 24 = 140."
+ },
+ {
+  "id": "p1u07-012",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "label": "Growth",
+  "passage": "**Visitors to three museums**\n\nThe table shows the visitors in thousands.\n\n| Year | Art | Science | Rail |\n|---|---|---|---|\n| 2022 | 40 | 60 | 20 |\n| 2023 | 50 | 66 | 24 |\n| 2024 | 60 | 54 | 36 |",
+  "q": "By what percentage did the visitors of the Rail museum grow from 2022 to 2024?",
+  "options": [
+   "180%",
+   "16%",
+   "80%",
+   "44%"
+  ],
+  "answer": "C",
+  "why": "(36 − 20)/20 = 0.8."
+ },
+ {
+  "id": "p1u07-013",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "label": "Share",
+  "passage": "**Visitors to three museums**\n\nThe table shows the visitors in thousands.\n\n| Year | Art | Science | Rail |\n|---|---|---|---|\n| 2022 | 40 | 60 | 20 |\n| 2023 | 50 | 66 | 24 |\n| 2024 | 60 | 54 | 36 |",
+  "q": "What was the share of Science in the visitors of 2024?",
+  "options": [
+   "36%",
+   "33%",
+   "54%",
+   "40%"
+  ],
+  "answer": "A",
+  "why": "54 of 150 = 0.36."
+ },
+ {
+  "id": "p1u07-014",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "label": "Ratio",
+  "passage": "**Visitors to three museums**\n\nThe table shows the visitors in thousands.\n\n| Year | Art | Science | Rail |\n|---|---|---|---|\n| 2022 | 40 | 60 | 20 |\n| 2023 | 50 | 66 | 24 |\n| 2024 | 60 | 54 | 36 |",
+  "q": "What is the ratio of Art to Science over all three years?",
+  "options": [
+   "10 : 11",
+   "5 : 6",
+   "2 : 3",
+   "6 : 5"
+  ],
+  "answer": "B",
+  "why": "150 : 180 = 5 : 6."
+ },
+ {
+  "id": "p1u07-015",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "label": "Largest change",
+  "passage": "**Visitors to three museums**\n\nThe table shows the visitors in thousands.\n\n| Year | Art | Science | Rail |\n|---|---|---|---|\n| 2022 | 40 | 60 | 20 |\n| 2023 | 50 | 66 | 24 |\n| 2024 | 60 | 54 | 36 |",
+  "q": "Which museum had the largest **percentage** rise from 2023 to 2024?",
+  "options": [
+   "Art",
+   "Art and Rail were equal",
+   "Science",
+   "Rail"
+  ],
+  "answer": "D",
+  "why": "Rail: 12/24 = 50%. Art: 10/50 = 20%. Science fell."
+ },
+ {
+  "id": "p1u07-016",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "What were the total sales in 2023?",
+  "options": [
+   "₹250",
+   "₹2,10,000",
+   "₹2,50,000",
+   "₹3,50,000"
+  ],
+  "answer": "C",
+  "why": "150+60+40 = 250 thousand rupees. Writing ₹250 ignores the unit.",
+  "test": true
+ },
+ {
+  "id": "p1u07-017",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "By what percentage did textbook sales rise from 2022 to 2024?",
+  "options": [
+   "33.3%",
+   "50%",
+   "60%",
+   "150%"
+  ],
+  "answer": "B",
+  "why": "60/120 = 50%. Dividing by the new value 180 gives the wrong 33.3%.",
+  "test": true
+ },
+ {
+  "id": "p1u07-018",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "What share of 2022 sales came from novels?",
+  "options": [
+   "40%",
+   "80%",
+   "28%",
+   "32%"
+  ],
+  "answer": "D",
+  "why": "80/250 = 32%. The figure 80 is an amount, not a share.",
+  "test": true
+ },
+ {
+  "id": "p1u07-019",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "Which item had the highest percentage growth from 2023 to 2024?",
+  "options": [
+   "Stationery",
+   "Novels and stationery equally",
+   "Textbooks",
+   "Novels"
+  ],
+  "answer": "A",
+  "why": "Stationery doubled (100%). Novels rose 50% and textbooks 20%.",
+  "test": true
+ },
+ {
+  "id": "p1u07-020",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "The angle for textbooks in a pie chart of 2023 sales is",
+  "options": [
+   "216°",
+   "150°",
+   "180°",
+   "60°"
+  ],
+  "answer": "A",
+  "why": "150/250×360 = 216. The value 60 is the percentage.",
+  "test": true
+ },
+ {
+  "id": "p1u07-021",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table B: sales of a bookshop in thousands of rupees**\n\n| Year | Textbooks | Novels | Stationery |\n|---|---|---|---|\n| 2022 | 120 | 80 | 50 |\n| 2023 | 150 | 60 | 40 |\n| 2024 | 180 | 90 | 80 |",
+  "q": "The average yearly sales of novels in thousands of rupees were approximately",
+  "options": [
+   "76.7",
+   "70",
+   "85",
+   "80"
+  ],
+  "answer": "A",
+  "why": "(80+60+90)/3 = 76.67. The value 80 is the median.",
+  "test": true
+ },
+ {
+  "id": "p1u07-024",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "q": "A literacy rate rises from 60% to 75%. The rise is",
+  "options": [
+   "15 percent only",
+   "20 percent",
+   "15 percentage points, or 25 percent",
+   "15 percent, or 25 percentage points"
+  ],
+  "answer": "C",
+  "why": "The difference is 15 points and 15/60 = 25%. Using 75 as the base gives the wrong 20%.",
+  "test": true
+ },
+ {
+  "id": "p1u07-031",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "q": "A company's profit falls from ₹80 lakh to ₹60 lakh. The percentage fall is",
+  "options": [
+   "20%",
+   "33.3%",
+   "75%",
+   "25%"
+  ],
+  "answer": "D",
+  "why": "20/80 = 25%. Dividing by 60 gives 33.3%, the rise needed to recover.",
+  "test": true
+ },
+ {
+  "id": "p1u07-034",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "q": "A city's share of a state's population rose, yet its own population fell. This is possible if",
+  "options": [
+   "The city's population doubled",
+   "The state's population rose",
+   "The state's population stayed the same",
+   "The state's population fell by a larger percentage"
+  ],
+  "answer": "D",
+  "why": "The share is city/state, so it rises when the denominator shrinks faster.",
+  "test": true
+ },
+ {
+  "id": "p1u07-039",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "q": "Production rises from 100 to 144 units in two years at a constant annual rate. The rate is",
+  "options": [
+   "22%",
+   "20%",
+   "12%",
+   "44%"
+  ],
+  "answer": "B",
+  "why": "√1.44 = 1.2. Halving 44% gives 22%, which ignores compounding.",
+  "test": true
+ },
+ {
+  "id": "p1u07-041",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: visitors to a museum (in hundreds)**\n\n| Month | Adults | Children |\n|---|---|---|\n| Jan | 40 | 20 |\n| Feb | 50 | 30 |\n| Mar | 60 | 60 |",
+  "q": "The total number of visitors in February was",
+  "options": [
+   "5,000",
+   "800",
+   "80",
+   "8,000"
+  ],
+  "answer": "D",
+  "why": "(50+30)×100 = 8000. The table is in hundreds.",
+  "test": true
+ },
+ {
+  "id": "p1u07-042",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: visitors to a museum (in hundreds)**\n\n| Month | Adults | Children |\n|---|---|---|\n| Jan | 40 | 20 |\n| Feb | 50 | 30 |\n| Mar | 60 | 60 |",
+  "q": "The percentage increase in children from February to March was",
+  "options": [
+   "100%",
+   "200%",
+   "30%",
+   "50%"
+  ],
+  "answer": "A",
+  "why": "From 30 to 60 is an increase of 30 on 30.",
+  "test": true
+ },
+ {
+  "id": "p1u07-043",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: visitors to a museum (in hundreds)**\n\n| Month | Adults | Children |\n|---|---|---|\n| Jan | 40 | 20 |\n| Feb | 50 | 30 |\n| Mar | 60 | 60 |",
+  "q": "In March, children formed what share of all visitors?",
+  "options": [
+   "50%",
+   "60%",
+   "100%",
+   "33.3%"
+  ],
+  "answer": "A",
+  "why": "60 out of 120.",
+  "test": true
+ },
+ {
+  "id": "p1u07-044",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: visitors to a museum (in hundreds)**\n\n| Month | Adults | Children |\n|---|---|---|\n| Jan | 40 | 20 |\n| Feb | 50 | 30 |\n| Mar | 60 | 60 |",
+  "q": "The ratio of adults to children over the three months was",
+  "options": [
+   "15 : 11",
+   "11 : 15",
+   "5 : 3",
+   "3 : 2"
+  ],
+  "answer": "A",
+  "why": "150 : 110 = 15 : 11.",
+  "test": true
+ },
+ {
+  "id": "p1u07-045",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: visitors to a museum (in hundreds)**\n\n| Month | Adults | Children |\n|---|---|---|\n| Jan | 40 | 20 |\n| Feb | 50 | 30 |\n| Mar | 60 | 60 |",
+  "q": "If a pie chart shows January's visitors, the angle for adults is",
+  "options": [
+   "240°",
+   "144°",
+   "200°",
+   "120°"
+  ],
+  "answer": "A",
+  "why": "40/60×360 = 240. The remaining 120° is for children.",
+  "test": true
+ },
+ {
+  "id": "p1u07-046",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: number of papers published by three colleges**\n\n| College | 2022 | 2023 | 2024 |\n|---|---|---|---|\n| P | 20 | 30 | 45 |\n| Q | 50 | 40 | 60 |\n| R | 30 | 50 | 45 |",
+  "q": "Which college had steady growth every year?",
+  "options": [
+   "Q",
+   "P",
+   "R",
+   "Q and R"
+  ],
+  "answer": "B",
+  "why": "Q fell in 2023 and R fell in 2024.",
+  "test": true
+ },
+ {
+  "id": "p1u07-047",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: number of papers published by three colleges**\n\n| College | 2022 | 2023 | 2024 |\n|---|---|---|---|\n| P | 20 | 30 | 45 |\n| Q | 50 | 40 | 60 |\n| R | 30 | 50 | 45 |",
+  "q": "The percentage growth of P in 2024 over 2023 was",
+  "options": [
+   "50%",
+   "125%",
+   "33.3%",
+   "15%"
+  ],
+  "answer": "A",
+  "why": "15/30 = 50%.",
+  "test": true
+ },
+ {
+  "id": "p1u07-048",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: number of papers published by three colleges**\n\n| College | 2022 | 2023 | 2024 |\n|---|---|---|---|\n| P | 20 | 30 | 45 |\n| Q | 50 | 40 | 60 |\n| R | 30 | 50 | 45 |",
+  "q": "The share of Q in 2024 publications was",
+  "options": [
+   "40%",
+   "50%",
+   "60%",
+   "45%"
+  ],
+  "answer": "A",
+  "why": "60/150 = 40%.",
+  "test": true
+ },
+ {
+  "id": "p1u07-049",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: number of papers published by three colleges**\n\n| College | 2022 | 2023 | 2024 |\n|---|---|---|---|\n| P | 20 | 30 | 45 |\n| Q | 50 | 40 | 60 |\n| R | 30 | 50 | 45 |",
+  "q": "The average annual output of R was approximately",
+  "options": [
+   "37.5",
+   "50",
+   "45",
+   "41.7"
+  ],
+  "answer": "D",
+  "why": "125/3 = 41.67.",
+  "test": true
+ },
+ {
+  "id": "p1u07-050",
+  "topic": "paper-1/unit-07/03-solved-sets",
+  "passage": "**Table: number of papers published by three colleges**\n\n| College | 2022 | 2023 | 2024 |\n|---|---|---|---|\n| P | 20 | 30 | 45 |\n| Q | 50 | 40 | 60 |\n| R | 30 | 50 | 45 |",
+  "q": "In which year was the total the highest?",
+  "options": [
+   "2022",
+   "2023",
+   "2022 and 2023 equally",
+   "2024"
+  ],
+  "answer": "D",
+  "why": "Totals are 100, 120 and 150.",
+  "test": true
+ }
+]

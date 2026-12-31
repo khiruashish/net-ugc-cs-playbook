@@ -1,0 +1,674 @@
+[
+ {
+  "id": "p1u04-001",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "label": "Process",
+  "q": "Put the parts of the process in order.\n\n- **A.** The message travels through a channel\n- **B.** The sender has an idea\n- **C.** The idea is put into words\n- **D.** The receiver reacts\n- **E.** The receiver finds the meaning",
+  "options": [
+   "B, C, A, E, D",
+   "C, A, D, E, B",
+   "C, A, B, E, D",
+   "E, C, A, B, D"
+  ],
+  "answer": "A",
+  "why": "The steps are idea, encoding, channel, decoding and feedback."
+ },
+ {
+  "id": "p1u04-002",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "label": "Types by number of people",
+  "q": "Match each type with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Intrapersonal | **I** | Two friends talk |\n| **B** | Interpersonal | **II** | A meeting of a committee |\n| **C** | Group | **III** | Thinking before you speak |\n| **D** | Mass | **IV** | A radio programme |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-III, B-I, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "Extrapersonal communication is with something that is not human, such as a pet."
+ },
+ {
+  "id": "p1u04-003",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "label": "Fields of non-verbal communication",
+  "q": "Match each term with what it studies.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Kinesics | **I** | Touch |\n| **B** | Proxemics | **II** | Distance between people |\n| **C** | Haptics | **III** | Tone, speed and pauses |\n| **D** | Paralanguage | **IV** | Movements of the body |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "D",
+  "why": "Chronemics studies the use of time."
+ },
+ {
+  "id": "p1u04-004",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "label": "Directions",
+  "q": "A circular from the principal to all teachers is",
+  "options": [
+   "horizontal communication",
+   "downward communication",
+   "the grapevine",
+   "upward communication"
+  ],
+  "answer": "B",
+  "why": "It goes from a higher to a lower level. The **grapevine** is the informal way."
+ },
+ {
+  "id": "p1u04-005",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "label": "Feedback",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Face-to-face talk usually gives the quickest feedback.\n- **Reason R:** The speaker can see and hear the listener's reaction at once.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "In letters or on television the reaction comes late."
+ },
+ {
+  "id": "p1u04-014",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "In communication, converting an idea into words or symbols is called",
+  "options": [
+   "Feedback",
+   "Decoding",
+   "Filtering",
+   "Encoding"
+  ],
+  "answer": "D",
+  "why": "The sender encodes. The receiver decodes; feedback is the response and filtering is distortion by the sender.",
+  "test": true
+ },
+ {
+  "id": "p1u04-017",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "Planning silently what to say in an interview is",
+  "options": [
+   "Group communication",
+   "Intrapersonal communication",
+   "Mass communication",
+   "Interpersonal communication"
+  ],
+  "answer": "B",
+  "why": "It occurs within one person. Interpersonal needs at least two.",
+  "test": true
+ },
+ {
+  "id": "p1u04-022",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "A note from a teacher to the vice-chancellor about laboratory problems is",
+  "options": [
+   "Horizontal communication",
+   "Downward communication",
+   "Grapevine",
+   "Upward communication"
+  ],
+  "answer": "D",
+  "why": "It moves from a lower to a higher level. Grapevine is informal; this is an official note.",
+  "test": true
+ },
+ {
+  "id": "p1u04-024",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "The transactional model differs from the linear model because it treats participants as",
+  "options": [
+   "Senders only",
+   "Passive listeners only",
+   "Senders and receivers simultaneously",
+   "Machines without context"
+  ],
+  "answer": "C",
+  "why": "Barnlund's model sees sending and receiving as simultaneous. The linear model moves in one direction.",
+  "test": true
+ },
+ {
+  "id": "p1u04-028",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "Arrange the process in order.<br>\nA. Decoding, B. Feedback, C. Encoding, D. Transmission through channel",
+  "options": [
+   "C, D, A, B",
+   "C, A, D, B",
+   "A, D, C, B",
+   "D, C, A, B"
+  ],
+  "answer": "A",
+  "why": "The sender encodes and transmits; the receiver decodes and gives feedback.",
+  "test": true
+ },
+ {
+  "id": "p1u04-033",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "In Aristotle's rhetoric, the credibility of the speaker is",
+  "options": [
+   "Pathos",
+   "Chronos",
+   "Logos",
+   "Ethos"
+  ],
+  "answer": "D",
+  "why": "Ethos is character, pathos emotion and logos logic.",
+  "test": true
+ },
+ {
+  "id": "p1u04-040",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "In the Shannon-Weaver model, a crackling telephone line is",
+  "options": [
+   "Feedback",
+   "Noise",
+   "A receiver",
+   "Encoding"
+  ],
+  "answer": "B",
+  "why": "It interferes with the signal in the channel.",
+  "test": true
+ },
+ {
+  "id": "p1u04-041",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "An official message from one department head to another at the same level is",
+  "options": [
+   "Upward",
+   "Downward",
+   "Grapevine",
+   "Horizontal"
+  ],
+  "answer": "D",
+  "why": "Both have equal rank, and the channel is formal.",
+  "test": true
+ },
+ {
+  "id": "p1u04-045",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "Berlo's model of communication has the components",
+  "options": [
+   "Sender, medium, code, reaction",
+   "Source, message, channel, receiver",
+   "Signal, message, context, response",
+   "Speaker, media, crowd, reply"
+  ],
+  "answer": "B",
+  "why": "SMCR is the exact expansion.",
+  "test": true
+ },
+ {
+  "id": "p1u04-047",
+  "topic": "paper-1/unit-04/01-meaning-types-models",
+  "q": "Which communication is most formal?",
+  "options": [
+   "Chat between friends",
+   "Gossip about promotions",
+   "Talk in the canteen",
+   "A notice signed by the registrar"
+  ],
+  "answer": "D",
+  "why": "It uses an official channel. The others are informal.",
+  "test": true
+ },
+ {
+  "id": "p1u04-006",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "label": "Barriers",
+  "q": "Match each barrier with an example.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Physical | **I** | Fear of the examiner |\n| **B** | Semantic | **II** | A gesture that is polite here and rude there |\n| **C** | Psychological | **III** | A word with two meanings |\n| **D** | Cultural | **IV** | A noisy fan in the room |",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": "A",
+  "why": "Semantic means \"about meaning\"."
+ },
+ {
+  "id": "p1u04-007",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "label": "The seven Cs",
+  "q": "Which belong to the seven Cs of communication?\n\n- **A.** Clear\n- **B.** Concise\n- **C.** Complicated\n- **D.** Courteous",
+  "options": [
+   "A, B and D only",
+   "B, C and D only",
+   "A and D only",
+   "A, C and D only"
+  ],
+  "answer": "A",
+  "why": "The others are complete, concrete, correct and considerate. (Lists differ a little from book to book.)"
+ },
+ {
+  "id": "p1u04-008",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "label": "Classroom",
+  "q": "A student gives a wrong answer. Which reaction helps communication most?",
+  "options": [
+   "Laughing kindly",
+   "Asking how the student reached it",
+   "Moving on without a word",
+   "Naming the student as an example for the class"
+  ],
+  "answer": "B",
+  "why": "It shows respect and uncovers the misunderstanding."
+ },
+ {
+  "id": "p1u04-009",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "label": "Empathy",
+  "q": "Empathy in communication means",
+  "options": [
+   "agreeing with everything",
+   "giving quick advice",
+   "feeling sorry for the other person",
+   "seeing the matter from the other person's side"
+  ],
+  "answer": "D",
+  "why": "Feeling sorry is sympathy. One can understand a view without sharing it."
+ },
+ {
+  "id": "p1u04-015",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Match the term with its field.<br>\nI. Proxemics, II. Chronemics, III. Haptics, IV. Kinesics<br>\na. Touch, b. Body movement, c. Time, d. Space",
+  "options": [
+   "I-d, II-c, III-b, IV-a",
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-d, III-a, IV-b",
+   "I-a, II-c, III-d, IV-b"
+  ],
+  "answer": "B",
+  "why": "Proxemics is space, chronemics time, haptics touch and kinesics movement.",
+  "test": true
+ },
+ {
+  "id": "p1u04-019",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "A doctor says \"myocardial infarction\" to a patient who does not know the term. The barrier is",
+  "options": [
+   "Physiological",
+   "Semantic",
+   "Organisational",
+   "Physical"
+  ],
+  "answer": "B",
+  "why": "The problem is the meaning of words. There is no noise, hierarchy or hearing problem.",
+  "test": true
+ },
+ {
+  "id": "p1u04-021",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "How many communication channels are possible in a fully connected group of 8 persons?",
+  "options": [
+   "28",
+   "16",
+   "56",
+   "64"
+  ],
+  "answer": "A",
+  "why": "8×7/2 = 28. The value 56 counts each pair twice.",
+  "test": true
+ },
+ {
+  "id": "p1u04-023",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Consider statements about non-verbal communication.<br>\nI. It includes tone of voice.<br>\nII. It can contradict spoken words.<br>\nIII. Its meaning is identical in every culture.",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I only"
+  ],
+  "answer": "A",
+  "why": "Tone is paralanguage and contradiction is common. Gestures vary among cultures, so III is false.",
+  "test": true
+ },
+ {
+  "id": "p1u04-026",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Judging another culture only by the standards of one's own is",
+  "options": [
+   "Paraphrasing",
+   "Empathy",
+   "Synergy",
+   "Ethnocentrism"
+  ],
+  "answer": "D",
+  "why": "Ethnocentrism is a barrier in inter-cultural communication. Empathy tries to understand the other's view.",
+  "test": true
+ },
+ {
+  "id": "p1u04-027",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "A subordinate hides bad news to please the manager. This is",
+  "options": [
+   "Active listening",
+   "Overloading",
+   "Filtering",
+   "Encoding noise"
+  ],
+  "answer": "C",
+  "why": "Filtering is deliberate alteration by the sender. Overload is excess quantity.",
+  "test": true
+ },
+ {
+  "id": "p1u04-030",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Which classroom behaviour best shows active listening by a teacher?",
+  "options": [
+   "Restating a student's question to confirm its meaning",
+   "Looking at the phone while nodding",
+   "Preparing a reply before the student finishes",
+   "Answering a different, easier question"
+  ],
+  "answer": "A",
+  "why": "Paraphrasing checks understanding. The other behaviours show divided or careless attention.",
+  "test": true
+ },
+ {
+  "id": "p1u04-032",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "**Assertion (A):** Hearing and listening are the same activity.<br>\n**Reason (R):** Listening requires attention and interpretation.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "Hearing is a physical process, so A is false. R states correctly what makes listening different.",
+  "test": true
+ },
+ {
+  "id": "p1u04-034",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "A speaker's pitch, speed and pauses belong to",
+  "options": [
+   "Semantics",
+   "Proxemics",
+   "Artifactics",
+   "Paralanguage"
+  ],
+  "answer": "D",
+  "why": "These are vocal features apart from words. Semantics is about word meaning.",
+  "test": true
+ },
+ {
+  "id": "p1u04-037",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Which message best satisfies the principle of concreteness?",
+  "options": [
+   "Try to complete the work properly",
+   "Submit it soon",
+   "Kindly do the needful at the earliest",
+   "Submit the lab record by 4 p.m. on Friday in Room 12"
+  ],
+  "answer": "D",
+  "why": "It gives definite time and place. The other messages are vague.",
+  "test": true
+ },
+ {
+  "id": "p1u04-039",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "A teacher's sarcastic tone contradicts the polite words used. The students respond to",
+  "options": [
+   "Proxemics",
+   "Semantics alone",
+   "Chronemics",
+   "Paralanguage"
+  ],
+  "answer": "D",
+  "why": "Tone of voice is paralanguage; proxemics concerns distance.",
+  "test": true
+ },
+ {
+  "id": "p1u04-042",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Which one is an open question?",
+  "options": [
+   "Did you finish the experiment?",
+   "Was the class at ten?",
+   "Is 7 a prime number?",
+   "What factors might explain this result?"
+  ],
+  "answer": "D",
+  "why": "It invites explanation; the others need one word.",
+  "test": true
+ },
+ {
+  "id": "p1u04-044",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "Which term refers to the study of time in communication, such as arriving late?",
+  "options": [
+   "Chronemics",
+   "Kinesics",
+   "Oculesics",
+   "Haptics"
+  ],
+  "answer": "A",
+  "why": "Haptics is touch, oculesics the eyes and kinesics the body.",
+  "test": true
+ },
+ {
+  "id": "p1u04-046",
+  "topic": "paper-1/unit-04/02-effective-and-classroom-communication",
+  "q": "A listener hears only the parts of a speech that support their opinion. This is",
+  "options": [
+   "Encoding",
+   "Selective perception",
+   "Empathetic listening",
+   "Paraphrasing"
+  ],
+  "answer": "B",
+  "why": "It is a psychological barrier.",
+  "test": true
+ },
+ {
+  "id": "p1u04-010",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "label": "Theories",
+  "q": "Match each theory with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Agenda setting | **I** | Media act directly on everyone |\n| **B** | Magic bullet | **II** | People choose media for their own needs |\n| **C** | Uses and gratifications | **III** | Media decide what we think **about** |\n| **D** | Cultivation | **IV** | Heavy viewers see the world as TV shows it |",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "C",
+  "why": "The magic bullet idea is the oldest and is now seen as too simple."
+ },
+ {
+  "id": "p1u04-011",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "label": "Gatekeeping",
+  "q": "An editor picks 10 of 100 reports for the morning news. This is",
+  "options": [
+   "noise",
+   "encoding",
+   "cultivation",
+   "gatekeeping"
+  ],
+  "answer": "D",
+  "why": "The term was used by Kurt Lewin and brought to news by David Manning White."
+ },
+ {
+  "id": "p1u04-012",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "label": "New media",
+  "q": "Compared with a printed newspaper, a social network\n\n- **A.** lets users publish themselves\n- **B.** gives quick feedback\n- **C.** always checks facts before publishing\n- **D.** can spread false news quickly",
+  "options": [
+   "B, C and D only",
+   "A and B only",
+   "A, B and D only",
+   "All of them"
+  ],
+  "answer": "C",
+  "why": "Missing checks are one reason why media literacy matters."
+ },
+ {
+  "id": "p1u04-013",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "label": "Mass communication",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The audience of mass communication is large and mixed.\n- **Reason R:** Mass communication always gives immediate feedback.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "Feedback is usually late and indirect, for example by ratings or letters."
+ },
+ {
+  "id": "p1u04-016",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "\"Who says what, in which channel, to whom, with what effect\" was proposed by",
+  "options": [
+   "Harold Lasswell",
+   "Marshall McLuhan",
+   "George Gerbner",
+   "David Berlo"
+  ],
+  "answer": "A",
+  "why": "This is Lasswell's formula. Berlo gave SMCR, McLuhan studied media and Gerbner proposed cultivation theory.",
+  "test": true
+ },
+ {
+  "id": "p1u04-018",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "**Assertion (A):** Feedback in traditional mass communication is usually delayed.<br>\n**Reason (R):** The audience is large, scattered and separated from the sender by a medium.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "Distance and separation by a medium are why an immediate response is difficult.",
+  "test": true
+ },
+ {
+  "id": "p1u04-020",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "Media may not tell people what to think, but it tells them what to think about. This is",
+  "options": [
+   "Agenda setting",
+   "Knowledge gap",
+   "Spiral of silence",
+   "Magic bullet theory"
+  ],
+  "answer": "A",
+  "why": "Agenda setting concerns the importance given to issues. The magic bullet claims direct strong influence on everyone.",
+  "test": true
+ },
+ {
+  "id": "p1u04-025",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "The two-step flow theory gives a special role to",
+  "options": [
+   "Censors",
+   "Printers",
+   "Opinion leaders",
+   "Advertisers only"
+  ],
+  "answer": "C",
+  "why": "Media ideas pass first to opinion leaders and then to others. The other groups are not the middle step.",
+  "test": true
+ },
+ {
+  "id": "p1u04-029",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "\"The medium is the message\" is a statement by",
+  "options": [
+   "Marshall McLuhan",
+   "Claude Shannon",
+   "Wilbur Schramm",
+   "Edward Hall"
+  ],
+  "answer": "A",
+  "why": "McLuhan argued that the medium itself shapes society. Hall is linked with proxemics and Shannon with information theory.",
+  "test": true
+ },
+ {
+  "id": "p1u04-031",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "In the phrase \"fourth estate\", the reference is to",
+  "options": [
+   "The judiciary",
+   "The army",
+   "The universities",
+   "The press"
+  ],
+  "answer": "D",
+  "why": "The press is seen as a watchdog beside the legislature, executive and judiciary.",
+  "test": true
+ },
+ {
+  "id": "p1u04-035",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "The theory that people stay silent when they believe their opinion is unpopular is by",
+  "options": [
+   "Elisabeth Noelle-Neumann",
+   "Irving Janis",
+   "McCombs and Shaw",
+   "Katz and Lazarsfeld"
+  ],
+  "answer": "A",
+  "why": "It is the spiral of silence. Janis described groupthink, which concerns decisions within a group.",
+  "test": true
+ },
+ {
+  "id": "p1u04-036",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "Which body is India's public service broadcaster?",
+  "options": [
+   "Central Board of Film Certification",
+   "Prasar Bharati",
+   "Press Council of India",
+   "Press Information Bureau"
+  ],
+  "answer": "B",
+  "why": "Prasar Bharati runs Akashvani and Doordarshan. The others regulate the press, certify films and release government news.",
+  "test": true
+ },
+ {
+  "id": "p1u04-038",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "A viewer deliberately chooses a comedy show to relax after work. This is best explained by",
+  "options": [
+   "Gatekeeping theory",
+   "Cultivation theory",
+   "Uses and gratifications theory",
+   "Hypodermic needle theory"
+  ],
+  "answer": "C",
+  "why": "The audience is active and chooses media for a need. The needle theory treats the audience as passive.",
+  "test": true
+ },
+ {
+  "id": "p1u04-043",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "The \"global village\" is an idea of",
+  "options": [
+   "Paul Lazarsfeld",
+   "Harold Lasswell",
+   "Wilbur Schramm",
+   "Marshall McLuhan"
+  ],
+  "answer": "D",
+  "why": "McLuhan argued that electronic media connect the world closely.",
+  "test": true
+ },
+ {
+  "id": "p1u04-048",
+  "topic": "paper-1/unit-04/03-mass-media-and-society",
+  "q": "A newspaper editor chooses which stories will be printed. The editor acts as",
+  "options": [
+   "A receiver",
+   "Physical noise",
+   "A gatekeeper",
+   "An echo"
+  ],
+  "answer": "C",
+  "why": "Gatekeeping is control over what passes to the public.",
+  "test": true
+ }
+]

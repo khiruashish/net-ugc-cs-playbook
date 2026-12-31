@@ -1,0 +1,675 @@
+[
+ {
+  "id": "p1u03-001",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "label": "Main idea",
+  "passage": "**The quiet library**\n\n> \"For a long time, a good library was a silent one. Notices asked for quiet, and a cough could turn heads. In many towns this has changed. Libraries now lend tools, run evening classes and offer rooms where groups may talk. Some readers complain that the calm has gone. Yet the number of visitors has risen, and among them are people who had never held a library card. Perhaps the question is not whether a library should be silent, but whether it can be silent **somewhere**. A building with a quiet floor and a lively floor serves both the student before an exam and the pensioner who comes mainly for company. What it cannot do is serve everyone with one rule.\"",
+  "q": "What is the main idea of the passage?",
+  "options": [
+   "Libraries can serve different needs by having different spaces",
+   "Pensioners should not use libraries for company",
+   "Libraries should go back to complete silence",
+   "Tools are more useful than books"
+  ],
+  "answer": "A",
+  "why": "The writer accepts both quiet and lively use, if each has its own place."
+ },
+ {
+  "id": "p1u03-002",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "label": "Fact in the text",
+  "passage": "**The quiet library**\n\n> \"For a long time, a good library was a silent one. Notices asked for quiet, and a cough could turn heads. In many towns this has changed. Libraries now lend tools, run evening classes and offer rooms where groups may talk. Some readers complain that the calm has gone. Yet the number of visitors has risen, and among them are people who had never held a library card. Perhaps the question is not whether a library should be silent, but whether it can be silent **somewhere**. A building with a quiet floor and a lively floor serves both the student before an exam and the pensioner who comes mainly for company. What it cannot do is serve everyone with one rule.\"",
+  "q": "According to the passage, who is among the new visitors?",
+  "options": [
+   "People who complain about noise",
+   "Only students before exams",
+   "Teachers of evening classes",
+   "People who had never had a library card"
+  ],
+  "answer": "D",
+  "why": "It is stated directly after \"the number of visitors has risen\"."
+ },
+ {
+  "id": "p1u03-003",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "label": "Inference",
+  "passage": "**The quiet library**\n\n> \"For a long time, a good library was a silent one. Notices asked for quiet, and a cough could turn heads. In many towns this has changed. Libraries now lend tools, run evening classes and offer rooms where groups may talk. Some readers complain that the calm has gone. Yet the number of visitors has risen, and among them are people who had never held a library card. Perhaps the question is not whether a library should be silent, but whether it can be silent **somewhere**. A building with a quiet floor and a lively floor serves both the student before an exam and the pensioner who comes mainly for company. What it cannot do is serve everyone with one rule.\"",
+  "q": "Which can be inferred?",
+  "options": [
+   "All old readers have left the libraries",
+   "Libraries no longer lend books",
+   "One rule for the whole building would disappoint some users",
+   "Every town has built a new library"
+  ],
+  "answer": "C",
+  "why": "The last sentence says that one rule cannot serve everyone."
+ },
+ {
+  "id": "p1u03-004",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "label": "Tone",
+  "passage": "**The quiet library**\n\n> \"For a long time, a good library was a silent one. Notices asked for quiet, and a cough could turn heads. In many towns this has changed. Libraries now lend tools, run evening classes and offer rooms where groups may talk. Some readers complain that the calm has gone. Yet the number of visitors has risen, and among them are people who had never held a library card. Perhaps the question is not whether a library should be silent, but whether it can be silent **somewhere**. A building with a quiet floor and a lively floor serves both the student before an exam and the pensioner who comes mainly for company. What it cannot do is serve everyone with one rule.\"",
+  "q": "The attitude of the writer is best described as",
+  "options": [
+   "hopeless",
+   "balanced",
+   "mocking",
+   "angry"
+  ],
+  "answer": "B",
+  "why": "Both sides are given a fair hearing, and a middle way is offered."
+ },
+ {
+  "id": "p1u03-005",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "label": "Word in context",
+  "passage": "**The quiet library**\n\n> \"For a long time, a good library was a silent one. Notices asked for quiet, and a cough could turn heads. In many towns this has changed. Libraries now lend tools, run evening classes and offer rooms where groups may talk. Some readers complain that the calm has gone. Yet the number of visitors has risen, and among them are people who had never held a library card. Perhaps the question is not whether a library should be silent, but whether it can be silent **somewhere**. A building with a quiet floor and a lively floor serves both the student before an exam and the pensioner who comes mainly for company. What it cannot do is serve everyone with one rule.\"",
+  "q": "In \"a cough could turn heads\", the phrase shows that",
+  "options": [
+   "many readers were ill",
+   "coughing was forbidden by law",
+   "even a small noise was noticed",
+   "readers were friendly to each other"
+  ],
+  "answer": "C",
+  "why": "It pictures how strict the silence was."
+ },
+ {
+  "id": "p1u03-034",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "q": "Which type of option should be rejected in an inference question?",
+  "options": [
+   "One that uses moderate wording",
+   "One that uses a synonym",
+   "One that is true in general but not supported by the passage",
+   "One that restates a consequence of the passage"
+  ],
+  "answer": "C",
+  "why": "Outside knowledge is not evidence. Moderate wording and synonyms are often present in correct options.",
+  "test": true
+ },
+ {
+  "id": "p1u03-035",
+  "topic": "paper-1/unit-03/01-reading-method",
+  "q": "In a passage, the word \"consequently\" most clearly signals",
+  "options": [
+   "A contrast",
+   "A definition",
+   "A result",
+   "An example"
+  ],
+  "answer": "C",
+  "why": "It links a cause with its result. \"However\" would signal contrast and \"for instance\" an example.",
+  "test": true
+ },
+ {
+  "id": "p1u03-006",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "label": "Purpose",
+  "passage": "**Learning to estimate**\n\n> \"Ask a child how many beans are in a jar and you will get a number at once. Ask an engineer and you will get a question: how big is the jar? The second answer is slower but better, because it breaks the unknown into parts that can be judged. Schools reward the exact answer and seldom the sensible guess. This is a pity. Most decisions in life, from buying paint to planning a journey, need a figure that is good enough and soon enough. An estimate is not a careless calculation. It is a careful one that knows its own limits.\"",
+  "q": "The writer mainly wants to",
+  "options": [
+   "argue that estimating deserves more attention",
+   "explain how paint is bought",
+   "prove that exact answers are useless",
+   "show that children are poor at arithmetic"
+  ],
+  "answer": "A",
+  "why": "\"This is a pity\" shows the writer's wish. Exact answers are not called useless."
+ },
+ {
+  "id": "p1u03-007",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "label": "Assumption",
+  "passage": "**Learning to estimate**\n\n> \"Ask a child how many beans are in a jar and you will get a number at once. Ask an engineer and you will get a question: how big is the jar? The second answer is slower but better, because it breaks the unknown into parts that can be judged. Schools reward the exact answer and seldom the sensible guess. This is a pity. Most decisions in life, from buying paint to planning a journey, need a figure that is good enough and soon enough. An estimate is not a careless calculation. It is a careful one that knows its own limits.\"",
+  "q": "Which assumption lies behind the argument?",
+  "options": [
+   "Every jar has the same size",
+   "Children always refuse to guess",
+   "Engineers never make exact calculations",
+   "Estimating can be improved by training"
+  ],
+  "answer": "D",
+  "why": "If it could not be learned, there would be no reason to blame the schools."
+ },
+ {
+  "id": "p1u03-008",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "label": "Contrast",
+  "passage": "**Learning to estimate**\n\n> \"Ask a child how many beans are in a jar and you will get a number at once. Ask an engineer and you will get a question: how big is the jar? The second answer is slower but better, because it breaks the unknown into parts that can be judged. Schools reward the exact answer and seldom the sensible guess. This is a pity. Most decisions in life, from buying paint to planning a journey, need a figure that is good enough and soon enough. An estimate is not a careless calculation. It is a careful one that knows its own limits.\"",
+  "q": "The child and the engineer are compared in order to show",
+  "options": [
+   "that children should become engineers",
+   "that jars are hard to measure",
+   "the difference between a quick guess and a reasoned estimate",
+   "that questions are impolite"
+  ],
+  "answer": "C",
+  "why": "The engineer first asks for facts that make the judgement better."
+ },
+ {
+  "id": "p1u03-009",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "label": "Last sentence",
+  "passage": "**Learning to estimate**\n\n> \"Ask a child how many beans are in a jar and you will get a number at once. Ask an engineer and you will get a question: how big is the jar? The second answer is slower but better, because it breaks the unknown into parts that can be judged. Schools reward the exact answer and seldom the sensible guess. This is a pity. Most decisions in life, from buying paint to planning a journey, need a figure that is good enough and soon enough. An estimate is not a careless calculation. It is a careful one that knows its own limits.\"",
+  "q": "\"It knows its own limits\" means that an estimate",
+  "options": [
+   "is limited by law",
+   "can be used only by experts",
+   "should never be written down",
+   "includes an idea of how wrong it may be"
+  ],
+  "answer": "D",
+  "why": "A good estimate says, for example, \"about 400, perhaps 50 more or less\"."
+ },
+ {
+  "id": "p1u03-010",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "label": "Title",
+  "passage": "**Learning to estimate**\n\n> \"Ask a child how many beans are in a jar and you will get a number at once. Ask an engineer and you will get a question: how big is the jar? The second answer is slower but better, because it breaks the unknown into parts that can be judged. Schools reward the exact answer and seldom the sensible guess. This is a pity. Most decisions in life, from buying paint to planning a journey, need a figure that is good enough and soon enough. An estimate is not a careless calculation. It is a careful one that knows its own limits.\"",
+  "q": "Which title fits best?",
+  "options": [
+   "The Life of an Engineer",
+   "In Praise of the Good Guess",
+   "How to Count Beans",
+   "Why Schools Teach Exact Sums"
+  ],
+  "answer": "B",
+  "why": "It covers the whole argument. The others pick only one detail."
+ },
+ {
+  "id": "p1u03-011",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "The passage is mainly about",
+  "options": [
+   "How to construct roads in villages",
+   "Why road widening alone rarely solves city congestion for long",
+   "The history of parking charges",
+   "Why all road building should stop"
+  ],
+  "answer": "B",
+  "why": "The whole passage develops the limits of widening. Village roads and parking are details, and the author expressly rejects a total ban.",
+  "test": true
+ },
+ {
+  "id": "p1u03-012",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "\"Induced demand\" refers to",
+  "options": [
+   "Demand for new buses",
+   "The need of villages for roads",
+   "Extra traffic that appears because road capacity has increased",
+   "Government pressure on people to buy cars"
+  ],
+  "answer": "C",
+  "why": "The preceding lines describe drivers returning and moving because the road became quicker. The other ideas are not called induced demand.",
+  "test": true
+ },
+ {
+  "id": "p1u03-013",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "Why does the author mention a village without a road?",
+  "options": [
+   "To argue that cities should copy villages",
+   "To show that engineers ignore villages",
+   "To prove that villages have more traffic",
+   "To show that the argument has limits"
+  ],
+  "answer": "D",
+  "why": "The example qualifies the claim: some roads do bring great gains. Nothing is said about traffic volume in villages or engineers ignoring them.",
+  "test": true
+ },
+ {
+  "id": "p1u03-014",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "Which can be inferred about buses combined with parking charges?",
+  "options": [
+   "They work only in villages",
+   "They are cheaper than all roads",
+   "They may face early public opposition",
+   "They always fail"
+  ],
+  "answer": "C",
+  "why": "\"Seldom popular at the start\" supports early opposition. Cost is not discussed and \"always fail\" contradicts \"more durable results\".",
+  "test": true
+ },
+ {
+  "id": "p1u03-015",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "The word \"durable\" is closest in meaning to",
+  "options": [
+   "Immediate",
+   "Popular",
+   "Long-lasting",
+   "Expensive"
+  ],
+  "answer": "C",
+  "why": "It parallels \"lasting relief\". Popularity is mentioned separately as something these measures lack at first.",
+  "test": true
+ },
+ {
+  "id": "p1u03-016",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage A.** \"Cities often respond to traffic by widening roads. For a few months, the journey becomes quicker. Then drivers who had avoided the road return, others move farther from work, and the road fills again. Engineers call this induced demand. It does not mean that no road should ever be built; a village without a road gains greatly from its first one. It means that in a crowded city, extra lanes rarely provide lasting relief by themselves. Cities that combined better buses with parking charges have usually had more durable results, though such measures are seldom popular at the start.\"",
+  "q": "The tone of the author is",
+  "options": [
+   "Completely indifferent",
+   "Angry and accusing",
+   "Nostalgic",
+   "Reasoned and qualified"
+  ],
+  "answer": "D",
+  "why": "Words such as \"rarely\", \"usually\" and \"does not mean\" show measured judgement. There is no anger or longing for the past.",
+  "test": true
+ },
+ {
+  "id": "p1u03-017",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "According to the passage, the main weakness of accuracy scores is that they",
+  "options": [
+   "Are always calculated incorrectly",
+   "Treat all errors as equally serious",
+   "Cannot be applied to menus",
+   "Are too costly to produce"
+  ],
+  "answer": "B",
+  "why": "The text says they \"count each mistake equally\". It does not claim miscalculation or cost.",
+  "test": true
+ },
+ {
+  "id": "p1u03-018",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "The contrast between a legal notice and a menu shows that",
+  "options": [
+   "The consequences of an error depend on context",
+   "Menus are more difficult to translate",
+   "Machines make errors only in legal texts",
+   "Families should not read notices"
+  ],
+  "answer": "A",
+  "why": "The same error is harmful in one place and funny in another. Difficulty is not compared.",
+  "test": true
+ },
+ {
+  "id": "p1u03-019",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "The author considers the most important benefit of the courts' rule to be",
+  "options": [
+   "Entertainment",
+   "Speed",
+   "Low cost",
+   "Accountability"
+  ],
+  "answer": "D",
+  "why": "\"It makes somebody answerable\" is the real advantage. Speed and cost are explicitly put aside.",
+  "test": true
+ },
+ {
+  "id": "p1u03-020",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "Compared with full human translation, the described rule is",
+  "options": [
+   "More expensive",
+   "Banned",
+   "Less answerable than full automation",
+   "Cheaper"
+  ],
+  "answer": "D",
+  "why": "The text says it is \"cheaper than full human translation\". It increases answerability compared with automation.",
+  "test": true
+ },
+ {
+  "id": "p1u03-021",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "Which statement would the author most likely accept?",
+  "options": [
+   "Human checking has no value",
+   "A 98% score proves complete safety",
+   "Machine translation should never be used",
+   "A high average score is not enough to judge a tool used in serious matters"
+  ],
+  "answer": "D",
+  "why": "The question \"which two sentences went wrong\" supports this. The author accepts machine drafts, so \"never\" is too extreme.",
+  "test": true
+ },
+ {
+  "id": "p1u03-022",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage B.** \"When a machine translates a legal notice, a small error can cost a family its home. When it translates a restaurant menu, the same error is merely funny. Accuracy scores hide this difference because they count each mistake equally. A tool that is right ninety-eight times out of a hundred sounds dependable until we ask which two sentences went wrong. For this reason, some courts permit machine drafts but require a qualified person to check them. The rule is slower than full automation and cheaper than full human translation. Its real advantage, however, is neither speed nor cost: it makes somebody answerable.\"",
+  "q": "The best title is",
+  "options": [
+   "Who Answers for the Error?",
+   "The End of Human Translators",
+   "How to Print a Menu",
+   "A History of Courts"
+  ],
+  "answer": "A",
+  "why": "It covers serious errors and accountability. The others are narrow, contradicted or outside the passage.",
+  "test": true
+ },
+ {
+  "id": "p1u03-023",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "The passage argues that memory is best understood as",
+  "options": [
+   "A perfect recording",
+   "A fixed store that never changes",
+   "A process of reconstruction",
+   "A useless ability"
+  ],
+  "answer": "C",
+  "why": "\"Closer to rebuilding\" is the central claim. The store image is what the author rejects.",
+  "test": true
+ },
+ {
+  "id": "p1u03-024",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "Which is NOT mentioned as something that may enter a recalled memory?",
+  "options": [
+   "A friend's version",
+   "Present mood",
+   "A leading question",
+   "The person's income"
+  ],
+  "answer": "D",
+  "why": "Income never appears. The other three are listed together in the passage.",
+  "test": true
+ },
+ {
+  "id": "p1u03-025",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "The flexibility of memory has which stated advantage?",
+  "options": [
+   "It removes the need for evidence",
+   "It helps us imagine the future",
+   "It prevents all false beliefs",
+   "It makes every memory accurate"
+  ],
+  "answer": "B",
+  "why": "The author says it lets us \"imagine tomorrow\". Accuracy is exactly what flexibility does not guarantee.",
+  "test": true
+ },
+ {
+  "id": "p1u03-026",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "It can be inferred that a very confident witness",
+  "options": [
+   "Is always right",
+   "May still be mistaken",
+   "Has no memory of the event",
+   "Is always lying"
+  ],
+  "answer": "B",
+  "why": "Confidence shows strength of feeling, not accuracy. Being mistaken is different from lying.",
+  "test": true
+ },
+ {
+  "id": "p1u03-027",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "\"It should make us modest\" means that we should",
+  "options": [
+   "Speak less in public",
+   "Avoid thinking about the past",
+   "Be careful in trusting our own memories",
+   "Feel ashamed of forgetting"
+  ],
+  "answer": "C",
+  "why": "The following clause separates confidence from accuracy. Public speaking and shame are not discussed.",
+  "test": true
+ },
+ {
+  "id": "p1u03-028",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage C.** \"Memory is commonly pictured as a store from which we take out records. Laboratory work suggests something closer to rebuilding. Each time we recall an event, we assemble it from fragments, and the present mood, a leading question or a friend's version may slip into the result. The rebuilt memory can then feel as vivid as the original. This is not simply a defect. The same flexibility lets us imagine tomorrow by recombining pieces of yesterday. Yet it should make us modest: confidence tells us how strongly a memory is felt, not how accurate it is.\"",
+  "q": "The word \"Yet\" introduces",
+  "options": [
+   "A sequence of events",
+   "A caution after an advantage",
+   "A definition",
+   "A further example of imagination"
+  ],
+  "answer": "B",
+  "why": "The author first gives a benefit, then warns about accuracy. \"Yet\" signals contrast, not addition.",
+  "test": true
+ },
+ {
+  "id": "p1u03-029",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage D.** \"In dry regions, farmers have long dug shallow pits to catch the few heavy showers of the year. The pits are cheap, need no fuel and can be repaired by hand. Their weakness is labour: digging them takes many days before the rains, exactly when many young people leave for work in towns. A development project that counted only the rise in yield declared the pits a success. A later visit found half of them abandoned. The method had worked; the arrangement around it had not.\"",
+  "q": "The project's first judgement was incomplete because it ignored",
+  "options": [
+   "The colour of the soil",
+   "The use of heavy machines",
+   "The price of fuel",
+   "The availability of labour"
+  ],
+  "answer": "D",
+  "why": "Young people leaving made digging hard to sustain. Fuel is not needed at all.",
+  "test": true
+ },
+ {
+  "id": "p1u03-030",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage D.** \"In dry regions, farmers have long dug shallow pits to catch the few heavy showers of the year. The pits are cheap, need no fuel and can be repaired by hand. Their weakness is labour: digging them takes many days before the rains, exactly when many young people leave for work in towns. A development project that counted only the rise in yield declared the pits a success. A later visit found half of them abandoned. The method had worked; the arrangement around it had not.\"",
+  "q": "\"The arrangement around it\" refers to",
+  "options": [
+   "The office of the project",
+   "The pattern of rainfall",
+   "The shape of the pits",
+   "The social and labour conditions needed to maintain the pits"
+  ],
+  "answer": "D",
+  "why": "The sentence contrasts the technique, which worked, with the circumstances that caused abandonment.",
+  "test": true
+ },
+ {
+  "id": "p1u03-031",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage D.** \"In dry regions, farmers have long dug shallow pits to catch the few heavy showers of the year. The pits are cheap, need no fuel and can be repaired by hand. Their weakness is labour: digging them takes many days before the rains, exactly when many young people leave for work in towns. A development project that counted only the rise in yield declared the pits a success. A later visit found half of them abandoned. The method had worked; the arrangement around it had not.\"",
+  "q": "Which is a stated advantage of the pits?",
+  "options": [
+   "They bring more rainfall",
+   "They create jobs in towns",
+   "They need only one hour to dig",
+   "They can be repaired by hand"
+  ],
+  "answer": "D",
+  "why": "Hand repair is stated. Digging takes many days, and the rest are not claimed.",
+  "test": true
+ },
+ {
+  "id": "p1u03-032",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage D.** \"In dry regions, farmers have long dug shallow pits to catch the few heavy showers of the year. The pits are cheap, need no fuel and can be repaired by hand. Their weakness is labour: digging them takes many days before the rains, exactly when many young people leave for work in towns. A development project that counted only the rise in yield declared the pits a success. A later visit found half of them abandoned. The method had worked; the arrangement around it had not.\"",
+  "q": "Which conclusion is best supported?",
+  "options": [
+   "Yield is never worth measuring",
+   "A technically sound method can still fail in practice",
+   "Traditional methods always fail",
+   "Farmers should leave dry regions"
+  ],
+  "answer": "B",
+  "why": "The final sentence states exactly this contrast. \"Always\" and \"never\" go beyond the text.",
+  "test": true
+ },
+ {
+  "id": "p1u03-033",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage D.** \"In dry regions, farmers have long dug shallow pits to catch the few heavy showers of the year. The pits are cheap, need no fuel and can be repaired by hand. Their weakness is labour: digging them takes many days before the rains, exactly when many young people leave for work in towns. A development project that counted only the rise in yield declared the pits a success. A later visit found half of them abandoned. The method had worked; the arrangement around it had not.\"",
+  "q": "When does the digging take place?",
+  "options": [
+   "Throughout the monsoon",
+   "After young people return",
+   "Before the rains",
+   "During the harvest"
+  ],
+  "answer": "C",
+  "why": "\"Many days before the rains\" is stated directly. The harvest is not mentioned.",
+  "test": true
+ },
+ {
+  "id": "p1u03-036",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"A map is useful because it leaves things out. A street plan that recorded every stone would be as large as the street. Yet each omission is a decision, and someone makes it. Early surveyors of one river delta left out seasonal fishing camps, noting only that the land was 'vacant'. The word later supported claims that nobody would be harmed by a dam. No line on the map was false. The fault lay in what readers assumed about the blank spaces.\"",
+  "q": "The central idea of the passage is that",
+  "options": [
+   "Dams should never be built",
+   "Omissions in a map are necessary but may have consequences",
+   "Surveyors always lie",
+   "Maps should include every detail"
+  ],
+  "answer": "B",
+  "why": "The passage accepts the need for omission and then shows its danger. The other options are extreme or outside it.",
+  "test": true
+ },
+ {
+  "id": "p1u03-037",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"A map is useful because it leaves things out. A street plan that recorded every stone would be as large as the street. Yet each omission is a decision, and someone makes it. Early surveyors of one river delta left out seasonal fishing camps, noting only that the land was 'vacant'. The word later supported claims that nobody would be harmed by a dam. No line on the map was false. The fault lay in what readers assumed about the blank spaces.\"",
+  "q": "Why would a map with every stone be useless?",
+  "options": [
+   "It would contain false lines",
+   "It would cost less",
+   "It would be printed in colour",
+   "It would be as large as the place itself"
+  ],
+  "answer": "D",
+  "why": "This is stated directly in the second sentence.",
+  "test": true
+ },
+ {
+  "id": "p1u03-038",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"A map is useful because it leaves things out. A street plan that recorded every stone would be as large as the street. Yet each omission is a decision, and someone makes it. Early surveyors of one river delta left out seasonal fishing camps, noting only that the land was 'vacant'. The word later supported claims that nobody would be harmed by a dam. No line on the map was false. The fault lay in what readers assumed about the blank spaces.\"",
+  "q": "The fishing camps were",
+  "options": [
+   "Permanent cities",
+   "Used only during part of the year",
+   "Built after the dam",
+   "Shown clearly on the map"
+  ],
+  "answer": "B",
+  "why": "They are called \"seasonal\". They were left out, not shown.",
+  "test": true
+ },
+ {
+  "id": "p1u03-039",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"A map is useful because it leaves things out. A street plan that recorded every stone would be as large as the street. Yet each omission is a decision, and someone makes it. Early surveyors of one river delta left out seasonal fishing camps, noting only that the land was 'vacant'. The word later supported claims that nobody would be harmed by a dam. No line on the map was false. The fault lay in what readers assumed about the blank spaces.\"",
+  "q": "\"No line on the map was false\" implies that",
+  "options": [
+   "The surveyors apologised",
+   "Readers made no mistake",
+   "A document can mislead without stating an untruth",
+   "The map was perfect"
+  ],
+  "answer": "C",
+  "why": "The final sentence blames assumptions about blanks. So the map was not harmless.",
+  "test": true
+ },
+ {
+  "id": "p1u03-040",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"A map is useful because it leaves things out. A street plan that recorded every stone would be as large as the street. Yet each omission is a decision, and someone makes it. Early surveyors of one river delta left out seasonal fishing camps, noting only that the land was 'vacant'. The word later supported claims that nobody would be harmed by a dam. No line on the map was false. The fault lay in what readers assumed about the blank spaces.\"",
+  "q": "The word \"vacant\" was harmful because it",
+  "options": [
+   "Praised the fishermen",
+   "Described the fishing season",
+   "Suggested that nobody used the land",
+   "Was difficult to spell"
+  ],
+  "answer": "C",
+  "why": "This suggestion supported the claim that the dam would harm nobody.",
+  "test": true
+ },
+ {
+  "id": "p1u03-041",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"The refrigerator changed cooking less than it changed shopping. Before it, a household bought food daily and spoke daily to the people who sold it. Afterwards one large weekly trip was enough. The saving of time was real and few would return it. But the daily errand had carried other things: news, small loans, notice that an old neighbour had not appeared. Nobody decided to give these up. They went out with the errand, unlisted, because nobody had listed them in the first place.\"",
+  "q": "The author's main point is that new technology may",
+  "options": [
+   "Make cooking impossible",
+   "Always harm families",
+   "Increase the price of food",
+   "Remove unnoticed social benefits along with a task"
+  ],
+  "answer": "D",
+  "why": "The passage explains losses that nobody had listed. It does not say technology is always harmful.",
+  "test": true
+ },
+ {
+  "id": "p1u03-042",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"The refrigerator changed cooking less than it changed shopping. Before it, a household bought food daily and spoke daily to the people who sold it. Afterwards one large weekly trip was enough. The saving of time was real and few would return it. But the daily errand had carried other things: news, small loans, notice that an old neighbour had not appeared. Nobody decided to give these up. They went out with the errand, unlisted, because nobody had listed them in the first place.\"",
+  "q": "According to the author, the refrigerator had the greater effect on",
+  "options": [
+   "Farming",
+   "Cooking",
+   "Shopping",
+   "Lending"
+  ],
+  "answer": "C",
+  "why": "The first sentence says so.",
+  "test": true
+ },
+ {
+  "id": "p1u03-043",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"The refrigerator changed cooking less than it changed shopping. Before it, a household bought food daily and spoke daily to the people who sold it. Afterwards one large weekly trip was enough. The saving of time was real and few would return it. But the daily errand had carried other things: news, small loans, notice that an old neighbour had not appeared. Nobody decided to give these up. They went out with the errand, unlisted, because nobody had listed them in the first place.\"",
+  "q": "The author's attitude to the time saved is that it",
+  "options": [
+   "Was imaginary",
+   "Was a genuine benefit",
+   "Was planned by neighbours",
+   "Should be returned"
+  ],
+  "answer": "B",
+  "why": "\"The saving of time was real and few would return it.\"",
+  "test": true
+ },
+ {
+  "id": "p1u03-044",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"The refrigerator changed cooking less than it changed shopping. Before it, a household bought food daily and spoke daily to the people who sold it. Afterwards one large weekly trip was enough. The saving of time was real and few would return it. But the daily errand had carried other things: news, small loans, notice that an old neighbour had not appeared. Nobody decided to give these up. They went out with the errand, unlisted, because nobody had listed them in the first place.\"",
+  "q": "The absent old neighbour is mentioned as an example of",
+  "options": [
+   "Informal care that daily contact made possible",
+   "The cost of small loans",
+   "The dangers of refrigerators",
+   "Poor cooking habits"
+  ],
+  "answer": "A",
+  "why": "Daily meetings allowed people to notice that someone was missing.",
+  "test": true
+ },
+ {
+  "id": "p1u03-045",
+  "topic": "paper-1/unit-03/02-solved-passages",
+  "passage": "**Passage.** \"The refrigerator changed cooking less than it changed shopping. Before it, a household bought food daily and spoke daily to the people who sold it. Afterwards one large weekly trip was enough. The saving of time was real and few would return it. But the daily errand had carried other things: news, small loans, notice that an old neighbour had not appeared. Nobody decided to give these up. They went out with the errand, unlisted, because nobody had listed them in the first place.\"",
+  "q": "\"Unlisted\" suggests that the benefits were",
+  "options": [
+   "Too expensive",
+   "Printed in the wrong order",
+   "Not recognised or recorded",
+   "Illegal"
+  ],
+  "answer": "C",
+  "why": "The sentence explains that nobody had listed them.",
+  "test": true
+ }
+]

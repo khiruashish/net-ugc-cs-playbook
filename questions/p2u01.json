@@ -1,0 +1,1542 @@
+[
+ {
+  "id": "p2u01-001",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Contrapositive",
+  "q": "What is the contrapositive of \"If it rains, the match stops\"?",
+  "options": [
+   "If the match stops, it rains",
+   "It rains and the match does not stop",
+   "If it does not rain, the match does not stop",
+   "If the match does not stop, it does not rain"
+  ],
+  "answer": "D",
+  "why": "Turn p → q round and put \"not\" on both sides: ¬q → ¬p. It always has the same truth value as the sentence itself."
+ },
+ {
+  "id": "p2u01-002",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Models",
+  "q": "How many of the 16 rows make (p ∨ q) ∧ (r ∨ s) true?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "12"
+  ],
+  "answer": "B",
+  "why": "Each bracket is true in 3 of 4 cases: 3 × 3 = 9."
+ },
+ {
+  "id": "p2u01-003",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Simplify",
+  "q": "¬(p → q) ∨ (p ∧ q) is equivalent to",
+  "options": [
+   "p",
+   "p ∨ q",
+   "q",
+   "p → q"
+  ],
+  "answer": "A",
+  "why": "¬(p → q) is p ∧ ¬q. Together with p ∧ q this gives p ∧ (¬q ∨ q) = p."
+ },
+ {
+  "id": "p2u01-004",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Quantifiers",
+  "q": "The letters stand for whole numbers (positive, negative or zero). Which are true?\n\n- **A.** ∀x ∃y (y = x + 3)\n- **B.** ∃y ∀x (y > x)\n- **C.** ∃x ∀y (xy = x)\n- **D.** ∀x (x² > x)",
+  "options": [
+   "A only",
+   "A, B and C only",
+   "A and B only",
+   "A and C only"
+  ],
+  "answer": "D",
+  "why": "No number is larger than all others, so the second is false. In the third, x = 0 works. In the fourth, x = 0 and x = 1 fail."
+ },
+ {
+  "id": "p2u01-005",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Everyday sentences",
+  "q": "B(x) means \"x is a bird\" and F(x) means \"x can fly\". Match.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | All birds can fly | **I** | ∀x (B(x) → ¬F(x)) |\n| **B** | Some birds can fly | **II** | ∃x (B(x) ∧ ¬F(x)) |\n| **C** | No bird can fly | **III** | ∃x (B(x) ∧ F(x)) |\n| **D** | Some birds cannot fly | **IV** | ∀x (B(x) → F(x)) |",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": "C",
+  "why": "\"All\" goes with →. \"Some\" goes with ∧."
+ },
+ {
+  "id": "p2u01-006",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Rules of inference",
+  "q": "Match each name with its pattern.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Modus ponens | **I** | ¬q, p → q, so ¬p |\n| **B** | Modus tollens | **II** | p → q, q → r, so p → r |\n| **C** | Disjunctive syllogism | **III** | p, p → q, so q |\n| **D** | Hypothetical syllogism | **IV** | p ∨ q, ¬p, so q |",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-IV, C-III, D-II"
+  ],
+  "answer": "C",
+  "why": "Modus ponens goes forward through the arrow. Modus tollens goes backwards with \"not\"."
+ },
+ {
+  "id": "p2u01-007",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Tautologies",
+  "q": "Which formulas are always true?\n\n- **A.** p → (p ∨ q)\n- **B.** (p ∨ q) → p\n- **C.** (p ∧ q) → p\n- **D.** p ∨ ¬p",
+  "options": [
+   "D only",
+   "A only",
+   "C and D only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "The second fails when p is false and q is true."
+ },
+ {
+  "id": "p2u01-008",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "label": "Wrong converse",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** From \"p → q\" and \"q\" we can conclude p.\n- **Reason R:** p → q is true whenever p is false.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "With p false and q true, both given statements hold, but p does not. This wrong step is called affirming the conclusion."
+ },
+ {
+  "id": "p2u01-055",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "The proposition p → q is logically equivalent to",
+  "options": [
+   "q → p",
+   "p ∨ ¬q",
+   "¬p → ¬q",
+   "¬p ∨ q"
+  ],
+  "answer": "D",
+  "why": "Both are false only for p true, q false. q → p is the converse and ¬p → ¬q the inverse.",
+  "test": true
+ },
+ {
+  "id": "p2u01-057",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "Which formula correctly states \"Every student has passed some course\"?",
+  "options": [
+   "∃x (S(x) → ∀y (C(y) ∧ P(x, y)))",
+   "∃y ∀x (S(x) ∧ C(y) ∧ P(x, y))",
+   "∀x (S(x) → ∃y (C(y) ∧ P(x, y)))",
+   "∀x (S(x) ∧ ∃y (C(y) ∧ P(x, y)))"
+  ],
+  "answer": "C",
+  "why": "The universal quantifier uses an implication. The form with ∀ and ∧ claims that everything is a student.",
+  "test": true
+ },
+ {
+  "id": "p2u01-080",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "The negation of \"p → q\" is",
+  "options": [
+   "¬p ∧ q",
+   "¬p → ¬q",
+   "p ∧ ¬q",
+   "p ∨ ¬q"
+  ],
+  "answer": "C",
+  "why": "An implication fails only when p is true and q false.",
+  "test": true
+ },
+ {
+  "id": "p2u01-090",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "Which formula is a tautology?",
+  "options": [
+   "(p → q) → (q → p)",
+   "(p ∨ q) → p",
+   "(p ∧ (p → q)) → q",
+   "p → (p ∧ q)"
+  ],
+  "answer": "C",
+  "why": "It is modus ponens. Each of the others is false for some assignment.",
+  "test": true
+ },
+ {
+  "id": "p2u01-100",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "What is the negation of ∀x ∃y (x &lt; y ∧ P(y))?",
+  "options": [
+   "∀x ∃y (x ≥ y ∨ ¬P(y))",
+   "∃x ∀y (x &lt; y ∧ ¬P(y))",
+   "∃x ∀y (x ≥ y ∧ ¬P(y))",
+   "∃x ∀y (x ≥ y ∨ ¬P(y))"
+  ],
+  "answer": "D",
+  "why": "The quantifiers change places in kind (∀ and ∃), and De Morgan turns ∧ into ∨. The opposite of x &lt; y is x ≥ y.",
+  "test": true
+ },
+ {
+  "id": "p2u01-101",
+  "topic": "paper-2/unit-01/01-mathematical-logic",
+  "q": "Which formulas are equivalent to (p ∧ q) → r?\n\n- **A.** p → (q → r)\n- **B.** (p → r) ∨ (q → r)\n- **C.** (p → r) ∧ (q → r)\n- **D.** ¬r → (¬p ∨ ¬q)",
+  "options": [
+   "B and D only",
+   "D only",
+   "A, B and D only",
+   "All of them"
+  ],
+  "answer": "C",
+  "why": "(p → r) ∧ (q → r) means (p ∨ q) → r, which is stronger. The one with ¬r is the contrapositive with De Morgan's law.",
+  "test": true
+ },
+ {
+  "id": "p2u01-009",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Equivalence relations",
+  "q": "How many equivalence relations are there on a set of 4 items?",
+  "options": [
+   "12",
+   "15",
+   "24",
+   "16"
+  ],
+  "answer": "B",
+  "why": "Each one is a way to cut the set into groups. The Bell numbers are 1, 2, 5, 15."
+ },
+ {
+  "id": "p2u01-010",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Reflexive and symmetric",
+  "q": "How many relations on 4 items are both reflexive and symmetric?",
+  "options": [
+   "64",
+   "16",
+   "1024",
+   "4096"
+  ],
+  "answer": "A",
+  "why": "The 4 pairs (x, x) must be there. The other 6 unordered pairs are free: 2⁶ = 64."
+ },
+ {
+  "id": "p2u01-011",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Divisor order",
+  "q": "In the set {2, 3, 4, 6, 12} ordered by \"divides\", which items are minimal?",
+  "options": [
+   "12",
+   "2 and 3",
+   "1",
+   "2 only"
+  ],
+  "answer": "B",
+  "why": "Nothing else in the set divides 2 or 3. There are two minimal items, so there is no least item. 12 is the greatest."
+ },
+ {
+  "id": "p2u01-012",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Functions",
+  "q": "A has 3 items and B has 5. How many one-to-one functions go from A to B?",
+  "options": [
+   "10",
+   "243",
+   "60",
+   "125"
+  ],
+  "answer": "C",
+  "why": "5 × 4 × 3 = 60."
+ },
+ {
+  "id": "p2u01-013",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Relation \"divides\"",
+  "q": "On the positive whole numbers, \"a divides b\" is\n\n- **A.** Reflexive\n- **B.** Symmetric\n- **C.** Antisymmetric\n- **D.** Transitive",
+  "options": [
+   "C only",
+   "A, B and C only",
+   "A and C only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "2 divides 6, but 6 does not divide 2. The other three make it a partial order."
+ },
+ {
+  "id": "p2u01-014",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Relations on people",
+  "q": "Match each relation with its property.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Has the same birthday as | **I** | Equivalence relation |\n| **B** | Is taller than | **II** | Transitive, never reflexive |\n| **C** | Is married to | **III** | Reflexive and transitive |\n| **D** | Is at least as old as | **IV** | Symmetric, not transitive |",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "A",
+  "why": "\"Same as\" relations are usually equivalence relations."
+ },
+ {
+  "id": "p2u01-015",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Sets",
+  "q": "A = {1, {2}, 3}. Which are true?\n\n- **A.** {2} ∈ A\n- **B.** 2 ∈ A\n- **C.** {1, 3} ⊆ A\n- **D.** {2} ⊆ A",
+  "options": [
+   "A and C only",
+   "A only",
+   "C and D only",
+   "A, C and D only"
+  ],
+  "answer": "A",
+  "why": "{2} is one item of A. For {2} ⊆ A, the number 2 itself would have to be an item."
+ },
+ {
+  "id": "p2u01-016",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "label": "Transitive closure",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The transitive closure of {(1, 2), (2, 3)} contains (1, 3).\n- **Reason R:** It is the smallest transitive relation that contains the given one.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "(1, 2) and (2, 3) force (1, 3), and nothing else is added."
+ },
+ {
+  "id": "p2u01-056",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "The number of relations on a 3-element set that are reflexive is",
+  "options": [
+   "256",
+   "512",
+   "8",
+   "64"
+  ],
+  "answer": "D",
+  "why": "2^(9-3) = 64. The value 512 counts all relations.",
+  "test": true
+ },
+ {
+  "id": "p2u01-059",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "The number of equivalence relations on a set of 4 elements is",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "24"
+  ],
+  "answer": "B",
+  "why": "It is the Bell number B₄ = 15. The value 14 is a Catalan number.",
+  "test": true
+ },
+ {
+  "id": "p2u01-066",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "**Assertion (A):** A relation that is not symmetric must be antisymmetric.<br>\n**Reason (R):** Antisymmetry means that (a, b) and (b, a) in R together imply a = b.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "{(1,2),(2,1),(2,3)} is neither symmetric nor antisymmetric, so A is false. R is the definition.",
+  "test": true
+ },
+ {
+  "id": "p2u01-081",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "A relation R on integers with aRb if a - b is divisible by 5 has how many equivalence classes?",
+  "options": [
+   "5",
+   "4",
+   "10",
+   "Infinitely many"
+  ],
+  "answer": "A",
+  "why": "One class for each remainder 0 to 4.",
+  "test": true
+ },
+ {
+  "id": "p2u01-091",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "The number of symmetric relations on a set of 3 elements is",
+  "options": [
+   "8",
+   "512",
+   "64",
+   "32"
+  ],
+  "answer": "C",
+  "why": "2^(3·4/2) = 2⁶ = 64.",
+  "test": true
+ },
+ {
+  "id": "p2u01-099",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "A Hasse diagram represents",
+  "options": [
+   "A partial order",
+   "An equivalence relation",
+   "A weighted graph",
+   "Any function"
+  ],
+  "answer": "A",
+  "why": "It omits loops and transitive edges of a poset.",
+  "test": true
+ },
+ {
+  "id": "p2u01-102",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "How many antisymmetric relations are there on a set of 3 elements?",
+  "options": [
+   "64",
+   "216",
+   "512",
+   "27"
+  ],
+  "answer": "B",
+  "why": "Each of the 3 pairs (x, x) is in or out: 2³. Each of the 3 pairs of different items has 3 choices: one way, the other way or neither: 3³. 8 × 27 = 216.",
+  "test": true
+ },
+ {
+  "id": "p2u01-103",
+  "topic": "paper-2/unit-01/02-sets-and-relations",
+  "q": "Match each function from the integers to the integers with its kind.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | f(x) = 2x | **I** | Onto, not one-to-one |\n| **B** | f(x) = ⌊x/2⌋ | **II** | One-to-one and onto |\n| **C** | f(x) = 5 − x | **III** | Neither |\n| **D** | f(x) = x² + 1 | **IV** | One-to-one, not onto |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "A",
+  "why": "2x never gives an odd number. ⌊x/2⌋ gives 1 for both 2 and 3. x² + 1 gives 2 for both 1 and −1, and never gives 0.",
+  "test": true
+ },
+ {
+  "id": "p2u01-017",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Pigeonhole",
+  "q": "How many people must be in a room so that at least 4 were born in the same month?",
+  "options": [
+   "13",
+   "48",
+   "37",
+   "36"
+  ],
+  "answer": "C",
+  "why": "With 36 people every month could have exactly 3. One more gives a fourth: 12 × 3 + 1 = 37."
+ },
+ {
+  "id": "p2u01-018",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Inclusion-exclusion",
+  "q": "How many numbers from 1 to 300 divide by 4 or by 6?",
+  "options": [
+   "75",
+   "125",
+   "112",
+   "100"
+  ],
+  "answer": "D",
+  "why": "75 + 50 − 25 (those that divide by 12) = 100."
+ },
+ {
+  "id": "p2u01-019",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Stars and bars",
+  "q": "In how many ways can 9 equal pens go to 4 children?",
+  "options": [
+   "495",
+   "220",
+   "126",
+   "84"
+  ],
+  "answer": "B",
+  "why": "C(9 + 3, 3) = C(12, 3) = 220."
+ },
+ {
+  "id": "p2u01-020",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Letters",
+  "q": "How many different arrangements has the word LEVEL?",
+  "options": [
+   "20",
+   "60",
+   "30",
+   "120"
+  ],
+  "answer": "C",
+  "why": "5!/(2! × 2!) = 120/4 = 30, because L and E each occur twice."
+ },
+ {
+  "id": "p2u01-021",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Bit strings",
+  "q": "How many 7-bit words begin with 11 or end with 0?",
+  "options": [
+   "64",
+   "80",
+   "96",
+   "112"
+  ],
+  "answer": "B",
+  "why": "32 + 64 − 16 = 80."
+ },
+ {
+  "id": "p2u01-022",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Onto functions",
+  "q": "In how many ways can 5 different tasks go to 2 people if each person gets at least one?",
+  "options": [
+   "10",
+   "25",
+   "32",
+   "30"
+  ],
+  "answer": "D",
+  "why": "2⁵ − 2 = 30. The two cases where one person gets everything are removed."
+ },
+ {
+  "id": "p2u01-023",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Proof by induction",
+  "q": "Put the steps of a proof by induction in order.\n\n- **A.** Show that P(1) is true\n- **B.** Show that P(k + 1) is then true\n- **C.** State what P(n) says\n- **D.** Assume that P(k) is true",
+  "options": [
+   "C, A, D, B",
+   "C, D, B, A",
+   "C, B, D, A",
+   "D, C, A, B"
+  ],
+  "answer": "A",
+  "why": "P(1) starts the chain. The step from k to k + 1 keeps it going."
+ },
+ {
+  "id": "p2u01-024",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "label": "Combinations",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** C(20, 17) = C(20, 3).\n- **Reason R:** C(n, r) = C(n, r + 1) for all n and r.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "Choosing 17 things to take is the same as choosing 3 to leave: C(n, r) = C(n, n − r). R fails for C(4, 1) = 4 and C(4, 2) = 6."
+ },
+ {
+  "id": "p2u01-058",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "How many non-negative integer solutions does x + y + z + w = 8 have?",
+  "options": [
+   "165",
+   "35",
+   "56",
+   "330"
+  ],
+  "answer": "A",
+  "why": "C(11, 3) = 165. C(7, 3) = 35 counts positive solutions.",
+  "test": true
+ },
+ {
+  "id": "p2u01-060",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "In how many ways can 5 letters be placed in 5 addressed envelopes so that none is correct?",
+  "options": [
+   "44",
+   "120",
+   "45",
+   "53"
+  ],
+  "answer": "A",
+  "why": "D₅ = 44. All arrangements number 120.",
+  "test": true
+ },
+ {
+  "id": "p2u01-074",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "The minimum number of students needed to be sure that at least 4 were born in the same month is",
+  "options": [
+   "48",
+   "37",
+   "36",
+   "13"
+  ],
+  "answer": "B",
+  "why": "12×3 + 1 = 37. With 36, each month could have exactly three.",
+  "test": true
+ },
+ {
+  "id": "p2u01-075",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "The number of onto functions from a set of 5 elements to a set of 2 elements is",
+  "options": [
+   "30",
+   "25",
+   "32",
+   "10"
+  ],
+  "answer": "A",
+  "why": "2⁵ - 2 = 30, since the two constant functions are not onto.",
+  "test": true
+ },
+ {
+  "id": "p2u01-076",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "The solution of aₙ = 4aₙ₋₁ - 4aₙ₋₂ with a₀ = 1, a₁ = 4 is",
+  "options": [
+   "2ⁿ + n",
+   "4ⁿ",
+   "(1 + n)2ⁿ",
+   "(1 + 2n)2ⁿ"
+  ],
+  "answer": "C",
+  "why": "The repeated root is 2, so aₙ = (A+Bn)2ⁿ with A = 1 and 2(1+B) = 4, B = 1. Check: a₂ = 12 = 16 - 4.",
+  "test": true
+ },
+ {
+  "id": "p2u01-082",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "How many bit strings of length 8 contain exactly three 1s?",
+  "options": [
+   "40",
+   "336",
+   "56",
+   "24"
+  ],
+  "answer": "C",
+  "why": "C(8,3) = 56. The value 336 counts ordered choices.",
+  "test": true
+ },
+ {
+  "id": "p2u01-092",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "The coefficient of x³ in (1 + 2x)⁵ is",
+  "options": [
+   "80",
+   "10",
+   "40",
+   "160"
+  ],
+  "answer": "A",
+  "why": "C(5,3)·2³ = 10·8.",
+  "test": true
+ },
+ {
+  "id": "p2u01-104",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "How many 4-digit **even** numbers have four different digits? (The first digit is not 0.)",
+  "options": [
+   "2520",
+   "2240",
+   "4536",
+   "2296"
+  ],
+  "answer": "D",
+  "why": "Last digit 0: 9 × 8 × 7 = 504. Last digit 2, 4, 6 or 8: 4 × 8 × 8 × 7 = 1792. Together 2296.",
+  "test": true
+ },
+ {
+  "id": "p2u01-105",
+  "topic": "paper-2/unit-01/03-counting-and-induction",
+  "q": "In how many ways can 5 letters go into 5 addressed envelopes so that **no** letter is in its own envelope?",
+  "options": [
+   "53",
+   "76",
+   "44",
+   "120"
+  ],
+  "answer": "C",
+  "why": "These are derangements: 5! × (1 − 1 + 1/2 − 1/6 + 1/24 − 1/120) = 44.",
+  "test": true
+ },
+ {
+  "id": "p2u01-025",
+  "topic": "paper-2/unit-01/04-probability",
+  "label": "Sample space",
+  "q": "Two dice are thrown. What is the chance that the sum is 9?",
+  "options": [
+   "5/36",
+   "1/6",
+   "1/9",
+   "1/12"
+  ],
+  "answer": "C",
+  "why": "(3,6), (4,5), (5,4), (6,3): 4 of 36."
+ },
+ {
+  "id": "p2u01-026",
+  "topic": "paper-2/unit-01/04-probability",
+  "label": "Events",
+  "q": "Which statements are true?\n\n- **A.** If A and B exclude each other, P(A ∪ B) = P(A) + P(B)\n- **B.** Events that exclude each other are always independent\n- **C.** P(not A) = 1 − P(A)\n- **D.** If A and B are independent, P(A ∩ B) = P(A) × P(B)",
+  "options": [
+   "A and C only",
+   "C and D only",
+   "A only",
+   "A, C and D only"
+  ],
+  "answer": "D",
+  "why": "If one excludes the other, knowing A tells you a lot about B: they are dependent."
+ },
+ {
+  "id": "p2u01-027",
+  "topic": "paper-2/unit-01/04-probability",
+  "label": "Bayes",
+  "q": "30% of e-mails are spam. A word occurs in 40% of the spam and in 10% of the other mails. A mail has this word. What is the chance that it is spam?",
+  "options": [
+   "12/19",
+   "2/5",
+   "4/5",
+   "3/10"
+  ],
+  "answer": "A",
+  "why": "0.12/(0.12 + 0.07) = 12/19 ≈ 0.63."
+ },
+ {
+  "id": "p2u01-028",
+  "topic": "paper-2/unit-01/04-probability",
+  "label": "Expected value",
+  "q": "A game pays ₹60 with the chance 1/4 and nothing otherwise. A ticket costs ₹20. What is the average result for each game?",
+  "options": [
+   "A gain of ₹5",
+   "A loss of ₹5",
+   "Zero",
+   "A gain of ₹40"
+  ],
+  "answer": "B",
+  "why": "60/4 − 20 = 15 − 20 = −5."
+ },
+ {
+  "id": "p2u01-073",
+  "topic": "paper-2/unit-01/04-probability",
+  "q": "Two fair dice are thrown. Given that the sum is 8, the probability that one die shows 3 is",
+  "options": [
+   "2/5",
+   "1/18",
+   "2/11",
+   "1/3"
+  ],
+  "answer": "A",
+  "why": "Sum 8: (2,6),(3,5),(4,4),(5,3),(6,2). Two of five contain a 3.",
+  "test": true
+ },
+ {
+  "id": "p2u01-086",
+  "topic": "paper-2/unit-01/04-probability",
+  "q": "If P(A) = 0.5, P(B) = 0.4 and A, B are independent, P(A ∪ B) is",
+  "options": [
+   "0.2",
+   "0.7",
+   "0.9",
+   "0.1"
+  ],
+  "answer": "B",
+  "why": "0.5+0.4-0.2 = 0.7. Adding without subtracting gives 0.9.",
+  "test": true
+ },
+ {
+  "id": "p2u01-096",
+  "topic": "paper-2/unit-01/04-probability",
+  "q": "A fair coin is tossed 4 times. The probability of exactly 2 heads is",
+  "options": [
+   "3/8",
+   "1/16",
+   "1/2",
+   "1/4"
+  ],
+  "answer": "A",
+  "why": "6/16.",
+  "test": true
+ },
+ {
+  "id": "p2u01-106",
+  "topic": "paper-2/unit-01/04-probability",
+  "q": "Machine A makes 60% of the bulbs and 2% of them are bad. Machine B makes 40% and 5% are bad. A bulb is bad. What is the chance that B made it?",
+  "options": [
+   "0.625",
+   "0.714",
+   "0.500",
+   "0.400"
+  ],
+  "answer": "A",
+  "why": "Bad from A: 0.012. Bad from B: 0.020. So 0.020/0.032 = 0.625.",
+  "test": true
+ },
+ {
+  "id": "p2u01-029",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Structures",
+  "q": "Match each structure with what it adds to the one before.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Semigroup | **I** | The order of two elements does not matter |\n| **B** | Monoid | **II** | Has an identity |\n| **C** | Group | **III** | Associative |\n| **D** | Abelian group | **IV** | Every element has an inverse |",
+  "options": [
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-II, C-IV, D-I",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": "C",
+  "why": "Each line keeps all the properties of the lines above it."
+ },
+ {
+  "id": "p2u01-030",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Lagrange",
+  "q": "A group has 24 elements. Which can **not** be the size of a subgroup?",
+  "options": [
+   "9",
+   "12",
+   "8",
+   "6"
+  ],
+  "answer": "A",
+  "why": "The size of a subgroup must divide 24."
+ },
+ {
+  "id": "p2u01-031",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Order of an element",
+  "q": "What is the order of 3 in the group of the numbers 1 to 6 under multiplication mod 7?",
+  "options": [
+   "2",
+   "7",
+   "3",
+   "6"
+  ],
+  "answer": "D",
+  "why": "The powers are 3, 2, 6, 4, 5, 1. It takes six steps to reach 1, so 3 generates the group."
+ },
+ {
+  "id": "p2u01-032",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Fields",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** The integers with + and × form a field.\n- **Reason R:** In a field every non-zero element has a multiplicative inverse.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "2 has no inverse among the integers, so they form only an integral domain."
+ },
+ {
+  "id": "p2u01-033",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Direct product",
+  "q": "Which group is cyclic?",
+  "options": [
+   "Z₆ × Z₉",
+   "Z₄ × Z₉",
+   "Z₂ × Z₈",
+   "Z₄ × Z₆"
+  ],
+  "answer": "B",
+  "why": "Z_m × Z_n is cyclic exactly when gcd(m, n) = 1. Only 4 and 9 have no common factor above 1.\n\n"
+ },
+ {
+  "id": "p2u01-034",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Integral domain",
+  "q": "Which ring is an integral domain but not a field?",
+  "options": [
+   "All 2 × 2 real matrices",
+   "Z₇",
+   "Z₆",
+   "The integers Z"
+  ],
+  "answer": "D",
+  "why": "In Z, ab = 0 forces a = 0 or b = 0, but 2 has no inverse. Z₆ has zero divisors (2·3 = 0), Z₇ is a field, and matrix multiplication is not commutative and has zero divisors.\n\n"
+ },
+ {
+  "id": "p2u01-035",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Automorphism",
+  "q": "How many automorphisms does a cyclic group of order 12 have?",
+  "options": [
+   "2",
+   "4",
+   "12",
+   "6"
+  ],
+  "answer": "B",
+  "why": "An automorphism sends a generator to a generator, so the number is φ(12) = 4 (generators 1, 5, 7, 11).\n\n"
+ },
+ {
+  "id": "p2u01-036",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "label": "Quotient group",
+  "q": "H is the subgroup of Z₂₄ generated by 4. The order of the quotient group Z₂₄/H is",
+  "options": [
+   "20",
+   "6",
+   "4",
+   "8"
+  ],
+  "answer": "C",
+  "why": "H = {0, 4, 8, 12, 16, 20} has 6 elements, and 24/6 = 4.\n\n"
+ },
+ {
+  "id": "p2u01-063",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "The number of generators of a cyclic group of order 20 is",
+  "options": [
+   "10",
+   "20",
+   "6",
+   "8"
+  ],
+  "answer": "D",
+  "why": "φ(20) = 20×(1/2)×(4/5) = 8. The value 6 is the number of subgroups (divisors of 20).",
+  "test": true
+ },
+ {
+  "id": "p2u01-064",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "G is a group of order 35. Which can NOT be the order of a subgroup?",
+  "options": [
+   "1",
+   "5",
+   "15",
+   "7"
+  ],
+  "answer": "C",
+  "why": "By Lagrange, the order must divide 35. 15 does not.",
+  "test": true
+ },
+ {
+  "id": "p2u01-065",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "**Assertion (A):** Every group of prime order is abelian.<br>\n**Reason (R):** Every group of prime order is cyclic, and every cyclic group is abelian.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "By Lagrange, any non-identity element generates the group, so it is cyclic and therefore abelian.",
+  "test": true
+ },
+ {
+  "id": "p2u01-079",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "Which statements are correct?<br>\nI. (Z₇, +, ×) is a field.<br>\nII. (Z₆, +, ×) is a field.<br>\nIII. Every field is an integral domain.",
+  "options": [
+   "I, II and III",
+   "II and III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "answer": "D",
+  "why": "In Z₆, 2×3 = 0, so it has zero divisors. Zₙ is a field only for prime n.",
+  "test": true
+ },
+ {
+  "id": "p2u01-084",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "Which algebraic structure must have an inverse for each element?",
+  "options": [
+   "Semigroup",
+   "Lattice",
+   "Monoid",
+   "Group"
+  ],
+  "answer": "D",
+  "why": "A monoid needs only an identity in addition to associativity.",
+  "test": true
+ },
+ {
+  "id": "p2u01-094",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "The order of element 4 in the group (Z₁₀, +) is",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "10"
+  ],
+  "answer": "A",
+  "why": "4k is a multiple of 10 first when k = 5.",
+  "test": true
+ },
+ {
+  "id": "p2u01-107",
+  "topic": "paper-2/unit-01/05-group-theory",
+  "q": "How many elements of the group (ℤ₂₀, +) generate the whole group?",
+  "options": [
+   "19",
+   "8",
+   "5",
+   "10"
+  ],
+  "answer": "B",
+  "why": "An element k generates ℤ₂₀ when gcd(k, 20) = 1: 1, 3, 7, 9, 11, 13, 17, 19.",
+  "test": true
+ },
+ {
+  "id": "p2u01-037",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Handshaking",
+  "q": "A simple graph has the degrees 4, 3, 3, 2, 2, 2. How many edges has it?",
+  "options": [
+   "6",
+   "8",
+   "16",
+   "9"
+  ],
+  "answer": "B",
+  "why": "The sum 16 counts each edge twice."
+ },
+ {
+  "id": "p2u01-038",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Euler and Hamilton",
+  "q": "Which statements are true for connected graphs?\n\n- **A.** All degrees even: there is an Euler circuit\n- **B.** Exactly two odd degrees: there is an Euler path\n- **C.** A Hamilton circuit uses every edge once\n- **D.** K₅ has both an Euler and a Hamilton circuit",
+  "options": [
+   "B only",
+   "A, B and D only",
+   "A, C and D only",
+   "A only"
+  ],
+  "answer": "B",
+  "why": "Hamilton visits every **vertex** once. Euler uses every **edge** once."
+ },
+ {
+  "id": "p2u01-039",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Planar limit",
+  "q": "What is the largest number of edges of a simple planar graph with 7 vertices?",
+  "options": [
+   "12",
+   "21",
+   "14",
+   "15"
+  ],
+  "answer": "D",
+  "why": "3V − 6 = 15."
+ },
+ {
+  "id": "p2u01-040",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Bipartite",
+  "q": "Which graph is bipartite?",
+  "options": [
+   "A cycle with 5 vertices",
+   "K₄",
+   "A cycle with 8 vertices",
+   "K₃"
+  ],
+  "answer": "C",
+  "why": "A graph is bipartite exactly when it has no cycle of odd length."
+ },
+ {
+  "id": "p2u01-041",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Prefix code",
+  "q": "Which set of codewords is a prefix code?",
+  "options": [
+   "{1, 10, 00}",
+   "{0, 01, 11}",
+   "{0, 10, 110, 111}",
+   "{00, 0, 11}"
+  ],
+  "answer": "C",
+  "why": "No codeword may begin another. In the other sets, 0 begins 01, 1 begins 10 and 0 begins 00.\n\n"
+ },
+ {
+  "id": "p2u01-042",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "label": "Cut-set",
+  "q": "In a connected graph, the number of edges common to a cut-set and a circuit is always",
+  "options": [
+   "Odd",
+   "At least two",
+   "Exactly one",
+   "Even"
+  ],
+  "answer": "D",
+  "why": "A circuit that crosses from one side to the other must come back, so it crosses an even number of times. The number may be zero.\n\n"
+ },
+ {
+  "id": "p2u01-061",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "A connected planar graph has 12 vertices and 20 edges. The number of regions is",
+  "options": [
+   "12",
+   "8",
+   "10",
+   "9"
+  ],
+  "answer": "C",
+  "why": "F = 2 - 12 + 20 = 10, including the outer region.",
+  "test": true
+ },
+ {
+  "id": "p2u01-062",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "A connected graph has an Euler path but no Euler circuit when the number of odd-degree vertices is",
+  "options": [
+   "4",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": "D",
+  "why": "With 0 there is a circuit. One is impossible because the number of odd vertices is even.",
+  "test": true
+ },
+ {
+  "id": "p2u01-072",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "Match the condition with the graph.<br>\nI. All degrees even and connected, II. No odd cycle, III. Connected with n-1 edges, IV. Contains a subdivision of K₅<br>\na. Tree, b. Non-planar, c. Eulerian, d. Bipartite",
+  "options": [
+   "I-d, II-c, III-a, IV-b",
+   "I-c, II-a, III-d, IV-b",
+   "I-c, II-d, III-a, IV-b",
+   "I-c, II-d, III-b, IV-a"
+  ],
+  "answer": "C",
+  "why": "These are the standard characterisations of the four classes.",
+  "test": true
+ },
+ {
+  "id": "p2u01-078",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "The chromatic number of a cycle with 7 vertices is",
+  "options": [
+   "7",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": "D",
+  "why": "Odd cycles need three colours. Two suffice only for even cycles.",
+  "test": true
+ },
+ {
+  "id": "p2u01-083",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "In a simple graph with 10 vertices, each of degree 3, the number of edges is",
+  "options": [
+   "45",
+   "13",
+   "30",
+   "15"
+  ],
+  "answer": "D",
+  "why": "10×3/2 = 15. Forgetting to halve gives 30.",
+  "test": true
+ },
+ {
+  "id": "p2u01-085",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "The chromatic number of the complete bipartite graph K₃,₄ is",
+  "options": [
+   "7",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": "C",
+  "why": "One colour for each side.",
+  "test": true
+ },
+ {
+  "id": "p2u01-093",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "A simple connected planar graph with 8 vertices has at most how many edges?",
+  "options": [
+   "24",
+   "28",
+   "18",
+   "21"
+  ],
+  "answer": "C",
+  "why": "3V-6 = 18. The value 28 is for the complete graph.",
+  "test": true
+ },
+ {
+  "id": "p2u01-095",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "How many labelled spanning trees does K₅ have?",
+  "options": [
+   "120",
+   "25",
+   "125",
+   "10"
+  ],
+  "answer": "C",
+  "why": "5³ = 125 by Cayley's formula.",
+  "test": true
+ },
+ {
+  "id": "p2u01-108",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "A connected planar graph has 10 vertices and 15 edges. How many regions does it make, counting the outer one?",
+  "options": [
+   "27",
+   "7",
+   "5",
+   "6"
+  ],
+  "answer": "B",
+  "why": "V − E + F = 2, so F = 2 − 10 + 15 = 7.",
+  "test": true
+ },
+ {
+  "id": "p2u01-109",
+  "topic": "paper-2/unit-01/06-graph-theory",
+  "q": "Match each graph with its chromatic number.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Complete graph K₆ | **I** | 3 |\n| **B** | Cycle with 7 vertices | **II** | 6 |\n| **C** | Tree with 9 vertices | **III** | 2 |\n| **D** | Wheel: a hub joined to a cycle of 5 | **IV** | 4 |",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "C",
+  "why": "An odd cycle needs 3 colours. The hub of the wheel touches all of them, so it needs a fourth.",
+  "test": true
+ },
+ {
+  "id": "p2u01-043",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "label": "Dual",
+  "q": "What is the dual of x · (y + 1)?",
+  "options": [
+   "x + (y · 0)",
+   "x′ + (y′ · 0)",
+   "x + (y + 1)",
+   "x · (y · 0)"
+  ],
+  "answer": "A",
+  "why": "Change · and +, and change 0 and 1. The letters stay as they are."
+ },
+ {
+  "id": "p2u01-044",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "label": "Number of functions",
+  "q": "How many Boolean functions of 2 variables are there?",
+  "options": [
+   "256",
+   "16",
+   "4",
+   "8"
+  ],
+  "answer": "B",
+  "why": "There are 4 rows, each with 0 or 1: 2⁴."
+ },
+ {
+  "id": "p2u01-045",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "label": "Canonical form",
+  "q": "In the full sum of products, how many minterms has f(x, y, z) = x + y′z?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "2"
+  ],
+  "answer": "A",
+  "why": "x covers 4 rows. y′z adds 001, because 101 is already covered."
+ },
+ {
+  "id": "p2u01-046",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "label": "Complete sets",
+  "q": "Which sets are functionally complete on their own?\n\n- **A.** {NAND}\n- **B.** {NOR}\n- **C.** {AND, NOT}\n- **D.** {AND, OR}",
+  "options": [
+   "B and C only",
+   "All of them",
+   "A, B and C only",
+   "A, B and D only"
+  ],
+  "answer": "C",
+  "why": "Without some kind of NOT, the constant 0 on all inputs can never give 1."
+ },
+ {
+  "id": "p2u01-067",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "q": "Which set of divisors, ordered by divisibility, is a Boolean algebra?",
+  "options": [
+   "Divisors of 18",
+   "Divisors of 30",
+   "Divisors of 12",
+   "Divisors of 16"
+  ],
+  "answer": "B",
+  "why": "30 = 2×3×5 is square-free. The others contain a repeated prime, so some elements have no complement.",
+  "test": true
+ },
+ {
+  "id": "p2u01-068",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "q": "The number of Boolean functions of 3 variables is",
+  "options": [
+   "64",
+   "16",
+   "256",
+   "8"
+  ],
+  "answer": "C",
+  "why": "2^(2³) = 256. The value 8 is the number of minterms.",
+  "test": true
+ },
+ {
+  "id": "p2u01-089",
+  "topic": "paper-2/unit-01/07-boolean-algebra",
+  "q": "The complement of the Boolean expression A + BC is",
+  "options": [
+   "A'B'C'",
+   "A' + B'C'",
+   "A'(B' + C')",
+   "A'(B + C)"
+  ],
+  "answer": "C",
+  "why": "By De Morgan: A'·(BC)' = A'(B'+C').",
+  "test": true
+ },
+ {
+  "id": "p2u01-047",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Graph method",
+  "q": "Maximise 5x + 4y with x + y ≤ 6, 2x + y ≤ 8 and x, y ≥ 0. What is the largest value?",
+  "options": [
+   "20",
+   "30",
+   "24",
+   "26"
+  ],
+  "answer": "D",
+  "why": "Corners: (0, 6) 24, (4, 0) 20, (2, 4) 26."
+ },
+ {
+  "id": "p2u01-048",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "PERT time",
+  "q": "The optimistic, likely and pessimistic times are 4, 7 and 16 days. What is the expected time?",
+  "options": [
+   "9 days",
+   "10 days",
+   "8 days",
+   "7 days"
+  ],
+  "answer": "C",
+  "why": "(4 + 4 × 7 + 16)/6 = 48/6 = 8."
+ },
+ {
+  "id": "p2u01-049",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Methods",
+  "q": "Match each problem with its usual method.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Assignment | **I** | Simplex method |\n| **B** | First solution of a transportation problem | **II** | Vogel's method |\n| **C** | Whole-number solution | **III** | Hungarian method |\n| **D** | Linear problem with many variables | **IV** | Branch and bound |",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-IV, B-II, C-I, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "D",
+  "why": "The MODI method then improves the first transportation solution."
+ },
+ {
+  "id": "p2u01-050",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Critical path",
+  "q": "A (3 days) comes first. B (5) and C (2) follow A. D (4) follows B and C. How long does the project take, and what is the slack of C?",
+  "options": [
+   "12 days, 3 days",
+   "12 days, 2 days",
+   "9 days, 3 days",
+   "14 days, 0 days"
+  ],
+  "answer": "A",
+  "why": "A–B–D takes 3 + 5 + 4 = 12. C needs 2 days in a gap of 5."
+ },
+ {
+  "id": "p2u01-051",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Dual simplex",
+  "q": "In the dual simplex method, which choice is made first at each step?",
+  "options": [
+   "The entering variable, from the largest right side",
+   "An artificial variable to be removed",
+   "The leaving variable, from the most negative right side",
+   "The entering variable, from the smallest ratio of right sides"
+  ],
+  "answer": "C",
+  "why": "Dual simplex starts from an infeasible table that already meets the optimality test. The leaving row is chosen first and the entering column by a ratio test.\n\n"
+ },
+ {
+  "id": "p2u01-052",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Sensitivity analysis",
+  "q": "At the optimum of a linear program, a resource constraint has slack 7. Its shadow price is",
+  "options": [
+   "1/7",
+   "1",
+   "0",
+   "7"
+  ],
+  "answer": "C",
+  "why": "One more unit of a resource that is not fully used adds nothing to the objective. This is complementary slackness.\n\n"
+ },
+ {
+  "id": "p2u01-053",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Crashing a project",
+  "q": "A project has one critical path. Two of its activities can be shortened: P at ₹300 a day and Q at ₹200 a day (Q by up to 3 days). Indirect cost is ₹250 a day. No other path becomes critical. If the project is shortened by 2 days at the least cost, total cost",
+  "options": [
+   "Falls by ₹100",
+   "Falls by ₹500",
+   "Rises by ₹100",
+   "Rises by ₹400"
+  ],
+  "answer": "A",
+  "why": "Shorten the cheaper activity Q: extra direct cost 2 × 200 = ₹400. Indirect cost saved 2 × 250 = ₹500. Net saving ₹100.\n\n"
+ },
+ {
+  "id": "p2u01-054",
+  "topic": "paper-2/unit-01/08-optimization",
+  "label": "Resource levelling",
+  "q": "Resource levelling in a project network mainly works by",
+  "options": [
+   "Shifting non-critical activities within their float",
+   "Shortening every critical activity",
+   "Raising the number of workers each day",
+   "Removing dummy activities"
+  ],
+  "answer": "A",
+  "why": "Moving activities that have float smooths the daily demand without changing the project time.\n\n"
+ },
+ {
+  "id": "p2u01-069",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "A basic non-degenerate solution of a transportation problem with 4 sources and 5 destinations has",
+  "options": [
+   "7 allocations",
+   "9 allocations",
+   "20 allocations",
+   "8 allocations"
+  ],
+  "answer": "D",
+  "why": "m+n-1 = 8. The value 20 is the number of cells.",
+  "test": true
+ },
+ {
+  "id": "p2u01-070",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "For an activity, optimistic, most likely and pessimistic times are 3, 6 and 15 days. The expected time and variance are",
+  "options": [
+   "6 and 12",
+   "7 and 4",
+   "7 and 2",
+   "8 and 4"
+  ],
+  "answer": "B",
+  "why": "(3+24+15)/6 = 7 and (12/6)² = 4. The value 2 is the standard deviation, and 8 is the simple mean.",
+  "test": true
+ },
+ {
+  "id": "p2u01-071",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "If a primal linear program is unbounded, its dual is",
+  "options": [
+   "Unbounded",
+   "Optimal with the same value",
+   "Infeasible",
+   "Degenerate but optimal"
+  ],
+  "answer": "C",
+  "why": "By weak duality any feasible dual solution would bound the primal, so none can exist.",
+  "test": true
+ },
+ {
+  "id": "p2u01-077",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "In a CPM network, an activity has earliest start 6, latest start 9 and duration 4. Its total float is",
+  "options": [
+   "7",
+   "3",
+   "0",
+   "4"
+  ],
+  "answer": "B",
+  "why": "Total float = LS - ES = 3. The activity is therefore not critical.",
+  "test": true
+ },
+ {
+  "id": "p2u01-087",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "The maximum of Z = 2x + 3y subject to x + y ≤ 4, x + 3y ≤ 6, x, y ≥ 0 is",
+  "options": [
+   "9",
+   "8",
+   "12",
+   "6"
+  ],
+  "answer": "A",
+  "why": "Corners: (4,0) 8; (3,1) 9; (0,2) 6.",
+  "test": true
+ },
+ {
+  "id": "p2u01-088",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "In the assignment problem, the Hungarian method stops when the minimum number of lines covering all zeros equals",
+  "options": [
+   "One",
+   "The number of zeros",
+   "Twice the order of the matrix",
+   "The order of the matrix"
+  ],
+  "answer": "D",
+  "why": "Then n independent zeros exist and give the optimum.",
+  "test": true
+ },
+ {
+  "id": "p2u01-097",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "The dual of a maximisation LP with 3 constraints and 5 variables has",
+  "options": [
+   "8 constraints and 8 variables",
+   "3 constraints and 5 variables",
+   "5 constraints and 5 variables",
+   "5 constraints and 3 variables"
+  ],
+  "answer": "D",
+  "why": "Constraints and variables are exchanged.",
+  "test": true
+ },
+ {
+  "id": "p2u01-098",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "Path durations in a project network are 18, 22 and 20 days. The critical path length is",
+  "options": [
+   "22",
+   "60",
+   "20",
+   "18"
+  ],
+  "answer": "A",
+  "why": "The longest path determines the earliest completion.",
+  "test": true
+ },
+ {
+  "id": "p2u01-110",
+  "topic": "paper-2/unit-01/08-optimization",
+  "q": "Minimise 4x + 3y with x + y ≥ 5, x + 2y ≥ 8 and x, y ≥ 0. What is the smallest value?",
+  "options": [
+   "32",
+   "12",
+   "17",
+   "15"
+  ],
+  "answer": "D",
+  "why": "Corners: (0, 5) gives 15, (2, 3) gives 17 and (8, 0) gives 32. (0, 4) gives 12 but breaks x + y ≥ 5.",
+  "test": true
+ }
+]

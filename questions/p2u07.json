@@ -1,0 +1,1525 @@
+[
+ {
+  "id": "p2u07-001",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "label": "Row-major address",
+  "q": "int A[20][30] starts at address 500 and an int has 4 bytes. Where is A[3][5] in row-major order?",
+  "options": [
+   "952",
+   "760",
+   "880",
+   "595"
+  ],
+  "answer": "C",
+  "why": "500 + 4 × (3 × 30 + 5) = 500 + 380."
+ },
+ {
+  "id": "p2u07-002",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "label": "Stack output",
+  "q": "1, 2, 3, 4 are pushed in this order, and pops are allowed at any time. Which output is **impossible**?",
+  "options": [
+   "4 1 2 3",
+   "3 2 4 1",
+   "1 2 3 4",
+   "2 1 4 3"
+  ],
+  "answer": "A",
+  "why": "When 4 comes out first, 3 lies on top, so 3 would have to follow."
+ },
+ {
+  "id": "p2u07-003",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "label": "Uses",
+  "q": "Match each structure with a use.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Stack | **I** | Calls of functions |\n| **B** | Queue | **II** | Jobs of a printer |\n| **C** | Priority queue | **III** | Checking a palindrome from both ends |\n| **D** | Deque | **IV** | Patients in an emergency room |",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "answer": "D",
+  "why": "A priority queue is usually built as a heap."
+ },
+ {
+  "id": "p2u07-004",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "label": "Linked lists",
+  "q": "Which take constant time?\n\n- **A.** Inserting at the head of a list\n- **B.** Finding the k-th item\n- **C.** Deleting the item after a given node\n- **D.** Finding the largest item in an unordered list",
+  "options": [
+   "B and C only",
+   "A and C only",
+   "A and D only",
+   "All of them"
+  ],
+  "answer": "B",
+  "why": "The other two must walk along the list."
+ },
+ {
+  "id": "p2u07-057",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "The postfix form of (A + B) \\* C - D / E is",
+  "options": [
+   "A B + C \\* D E / -",
+   "A B + C D \\* E / -",
+   "A B C \\* + D E / -",
+   "A B + C \\* D E - /"
+  ],
+  "answer": "A",
+  "why": "Bracket first, then \\*, then /, and the subtraction last. A B C \\* + would multiply B by C first.",
+  "test": true
+ },
+ {
+  "id": "p2u07-081",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "A stack receives 1, 2, 3 in that order, with pops allowed at any time. Which output is impossible?",
+  "options": [
+   "1, 2, 3",
+   "3, 1, 2",
+   "3, 2, 1",
+   "2, 1, 3"
+  ],
+  "answer": "B",
+  "why": "When 3 is popped first, 2 is above 1, so 1 cannot come before 2.",
+  "test": true
+ },
+ {
+  "id": "p2u07-082",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "The value of the postfix expression 5 3 2 \\* + 4 - is",
+  "options": [
+   "7",
+   "12",
+   "1",
+   "11"
+  ],
+  "answer": "A",
+  "why": "3×2 = 6; 5+6 = 11; 11-4 = 7.",
+  "test": true
+ },
+ {
+  "id": "p2u07-092",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "A queue is implemented with two stacks. The amortised cost of a dequeue is",
+  "options": [
+   "O(log n)",
+   "O(n²)",
+   "O(n)",
+   "O(1)"
+  ],
+  "answer": "D",
+  "why": "Each element is moved between stacks at most once.",
+  "test": true
+ },
+ {
+  "id": "p2u07-100",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "A circular queue uses an array with places 0 to 7. The first item is at place 6 and the last item at place 3. How many items are in it?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": "A",
+  "why": "Places 6, 7, 0, 1, 2, 3 are used. By formula: (3 − 6 + 8) mod 8 + 1 = 6.",
+  "test": true
+ },
+ {
+  "id": "p2u07-101",
+  "topic": "paper-2/unit-07/01-arrays-stacks-queues-linked-lists",
+  "q": "What is the postfix form of A \\* (B + C) − D / E?",
+  "options": [
+   "A B \\* C + D E / −",
+   "A B C + \\* D E / −",
+   "A B C + \\* D − E /",
+   "A B C \\* + D E / −"
+  ],
+  "answer": "B",
+  "why": "First B C +, then multiply by A. D E / comes before the final minus.",
+  "test": true
+ },
+ {
+  "id": "p2u07-005",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Nodes from height",
+  "q": "The height of a tree with only a root is 0. What is the largest number of nodes in a binary tree of height 4?",
+  "options": [
+   "16",
+   "15",
+   "32",
+   "31"
+  ],
+  "answer": "D",
+  "why": "1 + 2 + 4 + 8 + 16 = 2⁵ − 1 = 31."
+ },
+ {
+  "id": "p2u07-006",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Smallest AVL tree",
+  "q": "The height of one node is 0. What is the smallest number of nodes in an AVL tree of height 4?",
+  "options": [
+   "31",
+   "12",
+   "7",
+   "20"
+  ],
+  "answer": "B",
+  "why": "N(h) = N(h − 1) + N(h − 2) + 1: 1, 2, 4, 7, 12."
+ },
+ {
+  "id": "p2u07-007",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Rebuild from two orders",
+  "q": "Inorder is D B E A C F and preorder is A B D E C F. What is postorder?",
+  "options": [
+   "D E B C F A",
+   "E D B F C A",
+   "D E B F C A",
+   "D B E F C A"
+  ],
+  "answer": "C",
+  "why": "A is the root. Left part D B E has root B. Right part C F has root C with F on its right. Postorder: D E B, F C, A."
+ },
+ {
+  "id": "p2u07-008",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Search tree shapes",
+  "q": "How many different binary search trees can store the keys 1, 2, 3, 4?",
+  "options": [
+   "14",
+   "5",
+   "16",
+   "24"
+  ],
+  "answer": "A",
+  "why": "C(8, 4)/5 = 70/5 = 14."
+ },
+ {
+  "id": "p2u07-009",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Heap array",
+  "q": "A max-heap is stored as [50, 30, 40, 10, 20, 35]. After the largest item is removed, what is the array?",
+  "options": [
+   "[40, 30, 20, 10, 35]",
+   "[40, 35, 30, 10, 20]",
+   "[40, 30, 35, 10, 20]",
+   "[35, 30, 40, 10, 20]"
+  ],
+  "answer": "C",
+  "why": "Put the last item, 35, at the top. Its larger child is 40, so they swap. 35 has no larger child now."
+ },
+ {
+  "id": "p2u07-010",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "B-trees",
+  "q": "Which statements are true for a B-tree of order m (at most m children)?\n\n- **A.** All leaves are on the same level\n- **B.** A node has at most m − 1 keys\n- **C.** The root must be at least half full\n- **D.** A split can raise the height by 1",
+  "options": [
+   "A, B and C only",
+   "B and D only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "The root is the exception: it may have only two children, or even one key."
+ },
+ {
+  "id": "p2u07-011",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Rotations",
+  "q": "A new key makes an AVL node unbalanced. Match the place of the new key with the repair.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Left of the left child | **I** | Left, then right rotation |\n| **B** | Right of the right child | **II** | One right rotation |\n| **C** | Right of the left child | **III** | Right, then left rotation |\n| **D** | Left of the right child | **IV** | One left rotation |",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "A",
+  "why": "Straight cases need one rotation. Zig-zag cases need two."
+ },
+ {
+  "id": "p2u07-012",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "Sorted input",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** Searching an ordinary binary search tree can take O(n) time.\n- **Reason R:** Keys inserted in rising order give a tree that is a single long chain.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The chain has height n − 1, and that is why the search can be slow."
+ },
+ {
+  "id": "p2u07-013",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "B-star tree",
+  "q": "Apart from the root, the nodes of a B\\* tree are kept at least about",
+  "options": [
+   "Completely full",
+   "Three quarters full",
+   "Half full",
+   "Two thirds full"
+  ],
+  "answer": "D",
+  "why": "A full node first shares keys with a sibling. Two full nodes are then split into three.\n\n"
+ },
+ {
+  "id": "p2u07-014",
+  "topic": "paper-2/unit-07/02-trees",
+  "label": "B-tree",
+  "q": "What is the largest number of keys in a B-tree of order 4 (at most 4 children) and height 2, with the root at height 0?",
+  "options": [
+   "255",
+   "21",
+   "64",
+   "63"
+  ],
+  "answer": "D",
+  "why": "There are 1 + 4 + 16 = 21 nodes with 3 keys each. That is also 4³ − 1.\n\n"
+ },
+ {
+  "id": "p2u07-058",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "A binary tree has 25 leaves. How many nodes have exactly two children?",
+  "options": [
+   "24",
+   "26",
+   "25",
+   "50"
+  ],
+  "answer": "A",
+  "why": "Leaves = two-child nodes + 1, regardless of the number of one-child nodes.",
+  "test": true
+ },
+ {
+  "id": "p2u07-059",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "Preorder is P Q S T R and inorder is S Q T P R. The postorder is",
+  "options": [
+   "S T R Q P",
+   "S T Q R P",
+   "T S Q R P",
+   "S Q T R P"
+  ],
+  "answer": "B",
+  "why": "Root P; left subtree has Q with children S and T; right is R.",
+  "test": true
+ },
+ {
+  "id": "p2u07-060",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "The minimum number of nodes in an AVL tree of height 4 (a single node has height 0) is",
+  "options": [
+   "20",
+   "12",
+   "15",
+   "7"
+  ],
+  "answer": "B",
+  "why": "N(4) = N(3)+N(2)+1 = 7+4+1 = 12. The value 20 is for height 5.",
+  "test": true
+ },
+ {
+  "id": "p2u07-061",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "Building a heap from an unsorted array of n elements by the bottom-up method takes",
+  "options": [
+   "Θ(log n)",
+   "Θ(n)",
+   "Θ(n²)",
+   "Θ(n log n)"
+  ],
+  "answer": "B",
+  "why": "Most nodes are near the leaves and move little. Repeated insertion can take n log n.",
+  "test": true
+ },
+ {
+  "id": "p2u07-070",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "The number of distinct binary search trees with 5 keys is",
+  "options": [
+   "14",
+   "42",
+   "120",
+   "32"
+  ],
+  "answer": "B",
+  "why": "Catalan number C₅ = 42. C₄ = 14.",
+  "test": true
+ },
+ {
+  "id": "p2u07-083",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "The maximum number of nodes in a binary tree with 5 levels is",
+  "options": [
+   "32",
+   "16",
+   "63",
+   "31"
+  ],
+  "answer": "D",
+  "why": "2⁵-1. The value 16 is the number on the last level.",
+  "test": true
+ },
+ {
+  "id": "p2u07-084",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "The array [9, 7, 8, 3, 2, 5] represents a max-heap. After deleting the maximum, the root is",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "5"
+  ],
+  "answer": "A",
+  "why": "5 moves to the root and is exchanged with the larger child, 8.",
+  "test": true
+ },
+ {
+  "id": "p2u07-093",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "The inorder traversal of a binary search tree gives keys in",
+  "options": [
+   "Ascending order",
+   "Level order",
+   "Descending order",
+   "Insertion order"
+  ],
+  "answer": "A",
+  "why": "Left subtree, root, right subtree.",
+  "test": true
+ },
+ {
+  "id": "p2u07-102",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "A B-tree has order 5 (at most 5 children for a node) and three levels. What is the largest number of keys it can hold?",
+  "options": [
+   "120",
+   "125",
+   "124",
+   "64"
+  ],
+  "answer": "C",
+  "why": "1 + 5 + 25 = 31 nodes with 4 keys each: 124.",
+  "test": true
+ },
+ {
+  "id": "p2u07-103",
+  "topic": "paper-2/unit-07/02-trees",
+  "q": "Four letters occur 10, 15, 30 and 45 times. How many bits has the whole text in Huffman code?",
+  "options": [
+   "100",
+   "200",
+   "155",
+   "180"
+  ],
+  "answer": "D",
+  "why": "Join 10 + 15 = 25, 25 + 30 = 55, 55 + 45 = 100. The sum of the joined values is 25 + 55 + 100 = 180.",
+  "test": true
+ },
+ {
+  "id": "p2u07-015",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "label": "Adjacency matrix",
+  "q": "An undirected graph has 100 vertices and 200 edges. How many entries has its adjacency matrix, and how many nodes have its adjacency lists?",
+  "options": [
+   "400 and 10,000",
+   "10,000 and 400",
+   "10,000 and 200",
+   "200 and 400"
+  ],
+  "answer": "B",
+  "why": "100 × 100, and each edge appears in two lists. Lists are better for thin graphs."
+ },
+ {
+  "id": "p2u07-016",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "label": "Quadratic probing",
+  "q": "A table has 10 places, h(k) = k mod 10, and quadratic probing adds 1, 4, 9 … Keys 23, 43, 13 are inserted. Where does 13 go?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "4"
+  ],
+  "answer": "B",
+  "why": "3 is taken by 23, 4 by 43. Then 3 + 4 = 7 is free."
+ },
+ {
+  "id": "p2u07-017",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "label": "Load factor",
+  "q": "30 keys are in a table with chaining and 12 places. What is the load factor?",
+  "options": [
+   "18",
+   "42",
+   "2.5",
+   "0.4"
+  ],
+  "answer": "C",
+  "why": "30/12. With chaining it may be larger than 1; with open addressing it may not."
+ },
+ {
+  "id": "p2u07-018",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "label": "Union-find",
+  "q": "Which are true?\n\n- **A.** Union by rank keeps the trees low\n- **B.** Path compression makes later searches quicker\n- **C.** Two items are in the same set if their depths are equal\n- **D.** Kruskal's method uses it to find loops",
+  "options": [
+   "A, B and D only",
+   "B, C and D only",
+   "A and D only",
+   "A and B only"
+  ],
+  "answer": "A",
+  "why": "Two items are in the same set if they have the same **root**."
+ },
+ {
+  "id": "p2u07-063",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "q": "Keys 12, 22, 32 and 15 are inserted in this order into a table of size 10 with h(k) = k mod 10 and linear probing. Where is 15 stored?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": "C",
+  "why": "12, 22 and 32 occupy 2, 3 and 4. Slot 5 is free, so 15 goes to its home slot.",
+  "test": true
+ },
+ {
+  "id": "p2u07-094",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "q": "An open-address hash table has load factor 0.75. Under uniform hashing, the expected probes in an unsuccessful search are at most",
+  "options": [
+   "4",
+   "0.75",
+   "3",
+   "1.33"
+  ],
+  "answer": "A",
+  "why": "1/(1-0.75) = 4.",
+  "test": true
+ },
+ {
+  "id": "p2u07-104",
+  "topic": "paper-2/unit-07/03-graphs-and-hashing",
+  "q": "A table has 7 places and h(k) = k mod 7. The keys 15, 22, 8, 2 are inserted in this order with linear probing. Where does 2 go?",
+  "options": [
+   "Place 5",
+   "Place 3",
+   "Place 2",
+   "Place 4"
+  ],
+  "answer": "D",
+  "why": "15 goes to 1. 22 wants 1 and gets 2. 8 wants 1 and gets 3. 2 wants 2, finds 2 and 3 full, and gets 4.",
+  "test": true
+ },
+ {
+  "id": "p2u07-019",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "label": "Loops",
+  "q": "for (i = 1; i &lt;= n; i = i \\* 2) for (j = 0; j &lt; n; j++) work(); How often does work() run?",
+  "options": [
+   "About log n times",
+   "About 2n times",
+   "About n² times",
+   "About n log n times"
+  ],
+  "answer": "D",
+  "why": "The outer loop doubles i, so it runs log n times. The inner loop always runs n times."
+ },
+ {
+  "id": "p2u07-020",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "label": "Master theorem",
+  "q": "T(n) = 8T(n/2) + n². The solution is",
+  "options": [
+   "Θ(n² log n)",
+   "Θ(n⁸)",
+   "Θ(n²)",
+   "Θ(n³)"
+  ],
+  "answer": "D",
+  "why": "n to the power log₂ 8 is n³, which is larger than n²."
+ },
+ {
+  "id": "p2u07-021",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "label": "Notation",
+  "q": "Which are true?\n\n- **A.** 3n + 5 is O(n)\n- **B.** n is O(n²)\n- **C.** n² is O(n)\n- **D.** 5n² + n is Θ(n²)",
+  "options": [
+   "A and D only",
+   "A and B only",
+   "A, B and D only",
+   "A only"
+  ],
+  "answer": "C",
+  "why": "O gives an upper limit, and the limit need not be close."
+ },
+ {
+  "id": "p2u07-022",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "label": "Subtract and conquer",
+  "q": "T(n) = T(n − 1) + n with T(1) = 1. What is T(10)?",
+  "options": [
+   "55",
+   "100",
+   "45",
+   "20"
+  ],
+  "answer": "A",
+  "why": "1 + 2 + … + 10 = 55, in general n(n + 1)/2."
+ },
+ {
+  "id": "p2u07-079",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "q": "Arrange from smaller to larger growth.<br>\nA. n log n, B. √n, C. n², D. log n, E. n",
+  "options": [
+   "D, E, B, A, C",
+   "D, B, E, A, C",
+   "D, B, A, E, C",
+   "B, D, E, A, C"
+  ],
+  "answer": "B",
+  "why": "log n < √n < n < n log n < n².",
+  "test": true
+ },
+ {
+  "id": "p2u07-080",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "q": "The solution of T(n) = T(n/2) + n is",
+  "options": [
+   "Θ(log n)",
+   "Θ(n)",
+   "Θ(n²)",
+   "Θ(n log n)"
+  ],
+  "answer": "B",
+  "why": "n + n/2 + n/4 + ... < 2n.",
+  "test": true
+ },
+ {
+  "id": "p2u07-090",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "q": "Which recurrence describes the worst case of quicksort?",
+  "options": [
+   "T(n) = T(n/2) + 1",
+   "T(n) = 2T(n/2) + n",
+   "T(n) = T(n - 1) + n",
+   "T(n) = 2T(n/2) + 1"
+  ],
+  "answer": "C",
+  "why": "One side is empty at every step, giving n².",
+  "test": true
+ },
+ {
+  "id": "p2u07-105",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "q": "Order these from slowest to fastest growth.\n\n- **A.** n²\n- **B.** log n\n- **C.** n log n\n- **D.** √n\n- **E.** 2ⁿ",
+  "options": [
+   "B, D, E, C, A",
+   "D, E, C, B, A",
+   "B, D, C, A, E",
+   "A, C, D, B, E"
+  ],
+  "answer": "C",
+  "why": "For very large n any power of n beats a logarithm, and 2ⁿ beats every power.",
+  "test": true
+ },
+ {
+  "id": "p2u07-106",
+  "topic": "paper-2/unit-07/04-performance-analysis",
+  "q": "What is the solution of T(n) = 4T(n/2) + n²?",
+  "options": [
+   "Θ(n² log n)",
+   "Θ(n³)",
+   "Θ(n log n)",
+   "Θ(n²)"
+  ],
+  "answer": "A",
+  "why": "n to the power log₂ 4 is n², the same as the extra work. So every level costs n², and there are log n levels.",
+  "test": true
+ },
+ {
+  "id": "p2u07-023",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "label": "Binary search",
+  "q": "How many comparisons with items does binary search need at most in a sorted list of 1000 items?",
+  "options": [
+   "500",
+   "10",
+   "100",
+   "9"
+  ],
+  "answer": "B",
+  "why": "2⁹ = 512 is too small, and 2¹⁰ = 1024 is enough."
+ },
+ {
+  "id": "p2u07-024",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "label": "Bubble sort",
+  "q": "How many swaps does bubble sort make for 5, 1, 4, 2?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": "A",
+  "why": "It equals the number of pairs in the wrong order: (5,1), (5,4), (5,2), (4,2)."
+ },
+ {
+  "id": "p2u07-025",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "label": "Costs",
+  "q": "Match each method with its worst case.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Merge sort | **I** | O(n log n), extra memory |\n| **B** | Heap sort | **II** | O(n log n), in place |\n| **C** | Quick sort | **III** | O(n + k), only for small whole numbers |\n| **D** | Counting sort | **IV** | O(n²), but quick on average |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-IV, B-II, C-I, D-III",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "answer": "B",
+  "why": "k is the size of the range of numbers."
+ },
+ {
+  "id": "p2u07-026",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "label": "Partition",
+  "q": "Quick sort takes the **last** item as pivot. Which list is a bad case?",
+  "options": [
+   "A list whose last item is the middle value",
+   "A list of two items",
+   "An already sorted list",
+   "A list in random order"
+  ],
+  "answer": "C",
+  "why": "Each step then splits off only one item."
+ },
+ {
+  "id": "p2u07-062",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "q": "Which sorting algorithms are stable in their usual implementations?",
+  "options": [
+   "Selection sort and merge sort",
+   "Heapsort and insertion sort",
+   "Quicksort and heapsort",
+   "Merge sort and insertion sort"
+  ],
+  "answer": "D",
+  "why": "Quicksort, heapsort and the usual selection sort can exchange equal keys across others.",
+  "test": true
+ },
+ {
+  "id": "p2u07-074",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "q": "The minimum number of comparisons that any comparison sort needs in the worst case for 5 elements is at least",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "10"
+  ],
+  "answer": "B",
+  "why": "⌈log₂ 120⌉ = 7. The value 10 is n(n-1)/2.",
+  "test": true
+ },
+ {
+  "id": "p2u07-085",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "q": "Which sort does the fewest swaps in the worst case among these?",
+  "options": [
+   "Cocktail sort",
+   "Insertion sort by exchanges",
+   "Bubble sort",
+   "Selection sort"
+  ],
+  "answer": "D",
+  "why": "It needs at most n-1 swaps; the others can need O(n²).",
+  "test": true
+ },
+ {
+  "id": "p2u07-091",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "q": "The number of comparisons to find both maximum and minimum of 100 elements by the pair method is",
+  "options": [
+   "148",
+   "198",
+   "99",
+   "150"
+  ],
+  "answer": "A",
+  "why": "3·100/2 - 2 = 148. Two separate scans need 198.",
+  "test": true
+ },
+ {
+  "id": "p2u07-108",
+  "topic": "paper-2/unit-07/05-searching-and-sorting",
+  "q": "Which statements are true?\n\n- **A.** Merge sort can be made stable\n- **B.** Quick sort can need time of order n²\n- **C.** Heap sort needs a second array of size n\n- **D.** Counting sort works by comparing keys",
+  "options": [
+   "B only",
+   "A and C only",
+   "A and B only",
+   "B and C only"
+  ],
+  "answer": "C",
+  "why": "Heap sort works in place. Counting sort uses the keys as positions, so the n log n limit does not hold for it.",
+  "test": true
+ },
+ {
+  "id": "p2u07-027",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "label": "Fractional knapsack",
+  "q": "The capacity is 10 kg. Items (value, weight): (60, 5), (40, 4), (30, 6). What is the best value if parts are allowed?",
+  "options": [
+   "130",
+   "100",
+   "90",
+   "105"
+  ],
+  "answer": "D",
+  "why": "Values for 1 kg: 12, 10, 5. Take 5 kg + 4 kg + 1 kg: 60 + 40 + 5."
+ },
+ {
+  "id": "p2u07-028",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "label": "0/1 knapsack",
+  "q": "The capacity is 7 kg. Items (value, weight): (10, 3), (13, 4), (18, 6). What is the best value if items cannot be cut?",
+  "options": [
+   "28",
+   "23",
+   "18",
+   "31"
+  ],
+  "answer": "B",
+  "why": "3 kg + 4 kg fit exactly: 10 + 13 = 23."
+ },
+ {
+  "id": "p2u07-029",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "label": "Longest common subsequence",
+  "q": "How long is the longest common subsequence of STONE and LONGEST?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": "C",
+  "why": "ONE occurs in both, with gaps in LONGEST."
+ },
+ {
+  "id": "p2u07-030",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "label": "Dynamic programming",
+  "q": "When does dynamic programming fit?\n\n- **A.** The best answer is built from best smaller answers\n- **B.** The same smaller problems come up again and again\n- **C.** Each smaller problem occurs only once\n- **D.** Answers can be kept in a table",
+  "options": [
+   "D only",
+   "A, C and D only",
+   "All of them",
+   "A, B and D only"
+  ],
+  "answer": "D",
+  "why": "If the smaller problems are all different, plain divide and conquer is enough."
+ },
+ {
+  "id": "p2u07-055",
+  "q": "The solution of T(n) = 2T(n/2) + n log n is",
+  "options": [
+   "Θ(n log² n)",
+   "Θ(n log n)",
+   "Θ(n²)",
+   "Θ(n)"
+  ],
+  "answer": "A",
+  "why": "f(n) = n^(log₂2) × log n, so one extra log factor appears.",
+  "topic": "paper-2/unit-07/06-design-techniques"
+ },
+ {
+  "id": "p2u07-056",
+  "q": "Which function grows fastest?",
+  "options": [
+   "n¹⁰⁰",
+   "2ⁿ",
+   "(log n)¹⁰⁰",
+   "n!"
+  ],
+  "answer": "D",
+  "why": "Factorial grows faster than any exponential with a fixed base, and exponentials beat polynomials.",
+  "topic": "paper-2/unit-07/06-design-techniques"
+ },
+ {
+  "id": "p2u07-065",
+  "q": "Match the algorithm with the design technique.<br>\nI. Floyd-Warshall, II. Kruskal, III. Strassen, IV. N-queens<br>\na. Greedy, b. Backtracking, c. Dynamic programming, d. Divide and conquer",
+  "options": [
+   "I-a, II-c, III-d, IV-b",
+   "I-c, II-a, III-d, IV-b",
+   "I-c, II-a, III-b, IV-d",
+   "I-d, II-a, III-c, IV-b"
+  ],
+  "answer": "B",
+  "why": "These are the standard classifications.",
+  "topic": "paper-2/unit-07/06-design-techniques"
+ },
+ {
+  "id": "p2u07-069",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "Matrices of size 5×10, 10×3, 3×12 are multiplied. The least number of scalar multiplications is",
+  "options": [
+   "150",
+   "960",
+   "510",
+   "330"
+  ],
+  "answer": "D",
+  "why": "(A₁A₂)A₃: 5·10·3 + 5·3·12 = 150+180 = 330. The other order costs 360+600 = 960.",
+  "test": true
+ },
+ {
+  "id": "p2u07-071",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "A symbol set has frequencies 5, 10, 15, 20. The total weighted length of a Huffman code is",
+  "options": [
+   "95",
+   "50",
+   "100",
+   "80"
+  ],
+  "answer": "A",
+  "why": "Merges: 15, 30, 50; the sum is 95. A 2-bit fixed code needs 100.",
+  "test": true
+ },
+ {
+  "id": "p2u07-089",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "The length of the longest common subsequence of \"AGCAT\" and \"GAC\" is",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": "D",
+  "why": "For example \"GA\" or \"AC\". \"GAC\" itself is not a subsequence of AGCAT.",
+  "test": true
+ },
+ {
+  "id": "p2u07-095",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "Which technique solves the matrix chain multiplication problem optimally?",
+  "options": [
+   "Dynamic programming",
+   "Greedy choice of the smallest matrix",
+   "Hashing",
+   "Binary search"
+  ],
+  "answer": "A",
+  "why": "Subproblems overlap and have optimal substructure.",
+  "test": true
+ },
+ {
+  "id": "p2u07-096",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "Items (value, weight): (10, 5), (40, 4), (30, 6), (50, 3). With capacity 10, the best 0/1 knapsack value is",
+  "options": [
+   "100",
+   "90",
+   "80",
+   "120"
+  ],
+  "answer": "B",
+  "why": "The items of 40 and 50 weigh 7 and give 90. Other fitting pairs give 80 or less, and no three items fit: the lightest three weigh 12.",
+  "test": true
+ },
+ {
+  "id": "p2u07-107",
+  "topic": "paper-2/unit-07/06-design-techniques",
+  "q": "Match each problem with the usual method.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Merge sort | **I** | Greedy |\n| **B** | Huffman code | **II** | Divide and conquer |\n| **C** | Longest common subsequence | **III** | Dynamic programming |\n| **D** | N queens | **IV** | Backtracking |",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "Dynamic programming keeps the answers of smaller problems that are needed again.",
+  "test": true
+ },
+ {
+  "id": "p2u07-031",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Dijkstra",
+  "q": "Roads: S–A 4, S–B 1, B–A 2, A–C 5, B–C 8. What is the shortest distance from S to C?",
+  "options": [
+   "8",
+   "9",
+   "7",
+   "10"
+  ],
+  "answer": "A",
+  "why": "S–B–A–C = 1 + 2 + 5 = 8. S–B–C is 9 and S–A–C is 9."
+ },
+ {
+  "id": "p2u07-032",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Spanning tree",
+  "q": "Edges: AB 3, AC 1, BC 2, BD 6, CD 5. What is the weight of the minimum spanning tree?",
+  "options": [
+   "8",
+   "11",
+   "9",
+   "6"
+  ],
+  "answer": "A",
+  "why": "Kruskal: AC 1, BC 2, skip AB (it closes a loop), CD 5. Total 8."
+ },
+ {
+  "id": "p2u07-033",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Which method",
+  "q": "A graph has some **negative** edges but no negative loop. Which method finds the shortest paths from one start?",
+  "options": [
+   "Breadth-first search",
+   "Dijkstra",
+   "Bellman-Ford",
+   "Prim"
+  ],
+  "answer": "C",
+  "why": "Dijkstra fixes a distance too early when a later edge can be negative."
+ },
+ {
+  "id": "p2u07-034",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Structures",
+  "q": "Match each method with its helper.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Breadth-first search | **I** | Queue |\n| **B** | Depth-first search | **II** | Disjoint sets (union-find) |\n| **C** | Kruskal | **III** | Priority queue |\n| **D** | Dijkstra | **IV** | Stack |",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": "D",
+  "why": "The helper decides which node or edge comes next."
+ },
+ {
+  "id": "p2u07-035",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Running times",
+  "q": "Match each method with its time for V nodes and E edges.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Breadth-first search | **I** | O(E log E) |\n| **B** | Bellman-Ford | **II** | O(VE) |\n| **C** | Floyd-Warshall | **III** | O(V + E) |\n| **D** | Kruskal | **IV** | O(V³) |",
+  "options": [
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": "B",
+  "why": "In Kruskal's method the sorting of the edges takes most of the time."
+ },
+ {
+  "id": "p2u07-036",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Topological order",
+  "q": "Which statements are true?\n\n- **A.** Only a directed graph without loops has a topological order\n- **B.** It can be found with depth-first search\n- **C.** It is always unique\n- **D.** It takes O(V + E) time",
+  "options": [
+   "A and B only",
+   "A, B and D only",
+   "A and D only",
+   "A, C and D only"
+  ],
+  "answer": "B",
+  "why": "If two nodes do not depend on each other, either may come first."
+ },
+ {
+  "id": "p2u07-037",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Kruskal",
+  "q": "Put the steps in order.\n\n- **A.** Sort the edges by weight\n- **B.** Keep it if it closes no loop\n- **C.** Take the lightest edge not yet looked at\n- **D.** Stop when V − 1 edges are kept",
+  "options": [
+   "A, B, D, C",
+   "A, D, B, C",
+   "A, C, B, D",
+   "A, D, C, B"
+  ],
+  "answer": "C",
+  "why": "Taking and testing edges repeats until the tree is complete."
+ },
+ {
+  "id": "p2u07-038",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "label": "Unique tree",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** If all edge weights are different, there is only one minimum spanning tree.\n- **Reason R:** Kruskal and Prim always choose the edges in the same order.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "C",
+  "why": "A is a known fact. Kruskal takes the lightest edge anywhere and Prim the lightest edge that leaves its tree, so the orders usually differ."
+ },
+ {
+  "id": "p2u07-064",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "Which algorithm can detect a negative-weight cycle reachable from the source?",
+  "options": [
+   "Prim",
+   "Bellman-Ford",
+   "Kruskal",
+   "Dijkstra"
+  ],
+  "answer": "B",
+  "why": "If an edge can still be relaxed after V-1 passes, a negative cycle exists. Prim and Kruskal find spanning trees.",
+  "test": true
+ },
+ {
+  "id": "p2u07-072",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "In a DFS of a directed graph, a cycle exists if and only if there is",
+  "options": [
+   "A back edge",
+   "A cross edge",
+   "A forward edge",
+   "A tree edge"
+  ],
+  "answer": "A",
+  "why": "A back edge goes to an ancestor, closing a cycle. Cross and forward edges occur in DAGs too.",
+  "test": true
+ },
+ {
+  "id": "p2u07-075",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "Which statements are correct?<br>\nI. BFS finds shortest paths in unweighted graphs.<br>\nII. Adding the same positive constant to every edge never changes the minimum spanning tree.<br>\nIII. Adding the same positive constant to every edge never changes the shortest paths.",
+  "options": [
+   "I, II and III",
+   "I and III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "answer": "C",
+  "why": "Each spanning tree has the same number of edges, but paths do not, so paths with many edges are penalised more.",
+  "test": true
+ },
+ {
+  "id": "p2u07-086",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "Dijkstra's algorithm may fail when the graph has",
+  "options": [
+   "Directed edges",
+   "Cycles with positive weights",
+   "More than one shortest path",
+   "Negative edge weights"
+  ],
+  "answer": "D",
+  "why": "It finalises a vertex too early if a later negative edge gives a better path.",
+  "test": true
+ },
+ {
+  "id": "p2u07-087",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "The edges of a graph are AB 4, AC 1, BC 2, BD 5, CD 8. The weight of its minimum spanning tree is",
+  "options": [
+   "7",
+   "8",
+   "12",
+   "10"
+  ],
+  "answer": "B",
+  "why": "AC 1, BC 2, BD 5 = 8. AB would form a cycle.",
+  "test": true
+ },
+ {
+  "id": "p2u07-097",
+  "topic": "paper-2/unit-07/07-graph-algorithms",
+  "q": "A directed acyclic graph always has",
+  "options": [
+   "A back edge in DFS",
+   "A Hamiltonian cycle",
+   "At least one topological ordering",
+   "Exactly one topological ordering"
+  ],
+  "answer": "C",
+  "why": "There may be many. A back edge would mean a cycle.",
+  "test": true
+ },
+ {
+  "id": "p2u07-039",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "label": "Classes",
+  "q": "Match each class with its meaning.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | P | **I** | A given answer is checked in polynomial time |\n| **B** | NP | **II** | Solved in polynomial time |\n| **C** | NP-hard | **III** | In NP and NP-hard |\n| **D** | NP-complete | **IV** | At least as hard as every problem in NP |",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-IV, D-I",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "answer": "A",
+  "why": "The halting problem is NP-hard but not in NP."
+ },
+ {
+  "id": "p2u07-040",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "label": "Which is easy?",
+  "q": "Which problem has a known polynomial method?",
+  "options": [
+   "Longest simple path",
+   "Travelling salesman (decision)",
+   "3-colouring of a graph",
+   "Shortest path between two towns"
+  ],
+  "answer": "D",
+  "why": "The other three are NP-complete."
+ },
+ {
+  "id": "p2u07-041",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "label": "Reductions",
+  "q": "A can be reduced to B in polynomial time. Which follow?\n\n- **A.** If B is in P, then A is in P\n- **B.** If A is in P, then B is in P\n- **C.** If A is NP-hard, then B is NP-hard\n- **D.** B can always be reduced to A",
+  "options": [
+   "C only",
+   "A and B only",
+   "A and C only",
+   "A, B and C only"
+  ],
+  "answer": "C",
+  "why": "The reduction shows that B is **at least as hard** as A."
+ },
+ {
+  "id": "p2u07-042",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "label": "Vertex cover",
+  "q": "A graph has 12 vertices and its largest independent set has 7. How large is its smallest vertex cover?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "12"
+  ],
+  "answer": "B",
+  "why": "The rest of an independent set is a vertex cover: 12 − 7."
+ },
+ {
+  "id": "p2u07-043",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "label": "Lower bound by reduction",
+  "q": "Comparison-based convex hull (points listed in order) needs Ω(n log n) time because",
+  "options": [
+   "Every point must be compared with every other",
+   "It can be reduced to sorting in linear time",
+   "It is NP-hard",
+   "Sorting can be reduced to it in linear time"
+  ],
+  "answer": "D",
+  "why": "Placing each number x at (x, x²) gives a hull whose order sorts the numbers. A reduction in the other direction would give only an upper bound.\n\n"
+ },
+ {
+  "id": "p2u07-066",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "**Assertion (A):** The 0/1 knapsack algorithm of time O(nW) does not prove that P = NP.<br>\n**Reason (R):** W can be exponential in the number of bits used to write it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "The time is pseudo-polynomial because W is a number's value, not its length.",
+  "test": true
+ },
+ {
+  "id": "p2u07-067",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "**Assertion (A):** Every NP-hard problem belongs to NP.<br>\n**Reason (R):** Every NP-complete problem is NP-hard.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A",
+   "Both A and R are true, but R is not the correct explanation of A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "D",
+  "why": "The halting problem is NP-hard but not in NP. R is part of the definition of NP-complete.",
+  "test": true
+ },
+ {
+  "id": "p2u07-068",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "Problem A reduces to problem B in polynomial time, and A is NP-hard. Then",
+  "options": [
+   "B is in P",
+   "B is in NP",
+   "B is NP-hard",
+   "A is in P"
+  ],
+  "answer": "C",
+  "why": "B is at least as hard as A. Membership in NP does not follow.",
+  "test": true
+ },
+ {
+  "id": "p2u07-077",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "A graph has 40 vertices and a vertex cover of minimum size 15. Its maximum independent set has size",
+  "options": [
+   "15",
+   "40",
+   "25",
+   "24"
+  ],
+  "answer": "C",
+  "why": "The complement of a minimum vertex cover is a maximum independent set: 40-15 = 25.",
+  "test": true
+ },
+ {
+  "id": "p2u07-088",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "Which problem has a known polynomial-time algorithm?",
+  "options": [
+   "2-SAT",
+   "Vertex cover",
+   "Hamiltonian cycle",
+   "3-SAT"
+  ],
+  "answer": "A",
+  "why": "2-SAT is solved with strongly connected components. The other three are NP-complete.",
+  "test": true
+ },
+ {
+  "id": "p2u07-098",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "If a polynomial-time algorithm is found for one NP-complete problem, then",
+  "options": [
+   "P = NP",
+   "Only that problem is in P",
+   "The halting problem is decidable",
+   "P ≠ NP"
+  ],
+  "answer": "A",
+  "why": "All problems in NP reduce to it.",
+  "test": true
+ },
+ {
+  "id": "p2u07-109",
+  "topic": "paper-2/unit-07/08-complexity-theory",
+  "q": "Read the assertion and the reason, then choose.\n\n- **Assertion A:** If one NP-complete problem has a polynomial-time method, then P = NP.\n- **Reason R:** Every problem in NP can be changed into any NP-complete problem in polynomial time.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true"
+  ],
+  "answer": "A",
+  "why": "A quick method for one of them would therefore solve all problems in NP quickly.",
+  "test": true
+ },
+ {
+  "id": "p2u07-044",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Euclid",
+  "q": "What is the greatest common divisor of 252 and 198?",
+  "options": [
+   "36",
+   "6",
+   "9",
+   "18"
+  ],
+  "answer": "D",
+  "why": "252 = 198 + 54, 198 = 3 × 54 + 36, 54 = 36 + 18, 36 = 2 × 18."
+ },
+ {
+  "id": "p2u07-045",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "String matching",
+  "q": "Match each method with its idea.\n\n| | List I | | List II |\n|---|---|---|---|\n| **A** | Naive | **I** | Uses a table of the pattern's own beginnings |\n| **B** | Rabin-Karp | **II** | Compares hash values first |\n| **C** | KMP | **III** | Compares from the right and jumps |\n| **D** | Boyer-Moore | **IV** | Tries every place |",
+  "options": [
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": "A",
+  "why": "KMP needs O(n + m) even in the worst case."
+ },
+ {
+  "id": "p2u07-046",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Random methods",
+  "q": "A method always gives the right answer, but its running time depends on chance. It is a",
+  "options": [
+   "Monte Carlo method",
+   "greedy method",
+   "Las Vegas method",
+   "parallel method"
+  ],
+  "answer": "C",
+  "why": "A Monte Carlo method has a fixed time but may be wrong with a small chance."
+ },
+ {
+  "id": "p2u07-047",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Speed-up",
+  "q": "A parallel method on 8 processors is 6 times as quick as the best serial one. What is its efficiency?",
+  "options": [
+   "48%",
+   "75%",
+   "60%",
+   "133%"
+  ],
+  "answer": "B",
+  "why": "6/8 = 0.75."
+ },
+ {
+  "id": "p2u07-048",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Number theory",
+  "q": "The multiplicative inverse of 11 modulo 26 is",
+  "options": [
+   "21",
+   "19",
+   "15",
+   "7"
+  ],
+  "answer": "B",
+  "why": "11 × 19 = 209 = 8 × 26 + 1.\n\n"
+ },
+ {
+  "id": "p2u07-049",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Fermat's theorem",
+  "q": "The value of 3¹⁰⁰ mod 7 is",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "A",
+  "why": "3⁶ ≡ 1 (mod 7) and 100 = 6 × 16 + 4. So the value is 3⁴ = 81 ≡ 4.\n\n"
+ },
+ {
+  "id": "p2u07-050",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Chinese remainder theorem",
+  "q": "The smallest positive x with x ≡ 2 (mod 3), x ≡ 1 (mod 4) and x ≡ 2 (mod 5) is",
+  "options": [
+   "5",
+   "29",
+   "17",
+   "57"
+  ],
+  "answer": "C",
+  "why": "17 leaves remainders 2, 1 and 2. The solution is unique modulo 60.\n\n"
+ },
+ {
+  "id": "p2u07-051",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Fast Fourier transform",
+  "q": "Two polynomials of degree n in coefficient form can be multiplied through the FFT in",
+  "options": [
+   "Θ(n²)",
+   "Θ(n)",
+   "Θ(n log n)",
+   "Θ(n² log n)"
+  ],
+  "answer": "C",
+  "why": "Two transforms, a pointwise product in Θ(n) and one inverse transform. The simple method takes Θ(n²).\n\n"
+ },
+ {
+  "id": "p2u07-052",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Horner's rule",
+  "q": "How many multiplications does Horner's rule use for a general polynomial of degree 8?",
+  "options": [
+   "8",
+   "7",
+   "15",
+   "36"
+  ],
+  "answer": "A",
+  "why": "Each step multiplies by x once and adds the next coefficient, so degree n needs n multiplications.\n\n"
+ },
+ {
+  "id": "p2u07-053",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Approximation algorithm",
+  "q": "The usual algorithm for vertex cover picks an uncovered edge and adds both ends. If the smallest cover has 12 vertices, the guaranteed limit on the size of its result is",
+  "options": [
+   "144 vertices",
+   "24 vertices",
+   "12 vertices",
+   "18 vertices"
+  ],
+  "answer": "B",
+  "why": "The picked edges share no vertex, and any cover needs one end of each. So the result is at most twice the optimum.\n\n"
+ },
+ {
+  "id": "p2u07-054",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "label": "Parallel algorithms",
+  "q": "An algorithm has work W = 1000 and depth D = 20. The bound that Brent's theorem gives for its time on 50 processors is",
+  "options": [
+   "1000",
+   "50",
+   "20",
+   "40"
+  ],
+  "answer": "D",
+  "why": "T ≤ W/p + D = 1000/50 + 20 = 40.\n\n"
+ },
+ {
+  "id": "p2u07-073",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "q": "The worst-case time of the KMP algorithm for text length n and pattern length m is",
+  "options": [
+   "O(n log m)",
+   "O(nm)",
+   "O(n + m)",
+   "O(m²)"
+  ],
+  "answer": "C",
+  "why": "The failure function avoids moving back in the text. O(nm) is for naive matching.",
+  "test": true
+ },
+ {
+  "id": "p2u07-076",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "q": "A randomised algorithm that always gives the correct answer but has a random running time is",
+  "options": [
+   "Approximation",
+   "Monte Carlo",
+   "Las Vegas",
+   "Online"
+  ],
+  "answer": "C",
+  "why": "Monte Carlo algorithms may be wrong with small probability.",
+  "test": true
+ },
+ {
+  "id": "p2u07-078",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "q": "A program takes 80 s on 1 processor and 16 s on 8 processors. The efficiency is",
+  "options": [
+   "0.2",
+   "5",
+   "0.625",
+   "1.6"
+  ],
+  "answer": "C",
+  "why": "Speedup 80/16 = 5; 5/8 = 0.625.",
+  "test": true
+ },
+ {
+  "id": "p2u07-099",
+  "topic": "paper-2/unit-07/09-advanced-algorithms",
+  "q": "Rabin-Karp string matching uses",
+  "options": [
+   "A suffix tree",
+   "A failure function",
+   "Edit distance",
+   "A rolling hash"
+  ],
+  "answer": "D",
+  "why": "The failure function is used in KMP.",
+  "test": true
+ }
+]
