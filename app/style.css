@@ -203,3 +203,4 @@ footer { border-top: 1px solid var(--line); padding-block: 24px 34px; color: var
 .md li input[type=checkbox] { display: none; }
 .lift > .sheet:last-child, .lift .scene2 > .sheet { margin-bottom: 44px; }
 .deck .scene2 > .sheet { margin-bottom: 18px; } #deck > .sheet { margin-bottom: 50px; }
+.facts { margin-top: 18px; font-size: .95rem; } .facts:last-child { margin-bottom: 40px; }

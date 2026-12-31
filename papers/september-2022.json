@@ -3,7 +3,7 @@
  "kind": "session",
  "year": 2022,
  "minutes": 118,
- "real": "I found no official PDF for this session. The numbers follow the Physics Wallah previous-year PDF, 1 to 100.",
+ "real": "I found no official PDF for this session. The numbers follow the Physics Wallah previous-year PDF, 1 to 100. Q76 and Q81 are left out, because they could not be read in that copy.",
  "items": ["p2u10-023", "p2u01-027", "p2u02-129", "p2u02-147", "p2u02-077", "p2u02-001", "p2u02-024", "p2u05-046", "p2u02-127", "p2u01-051", "p2u01-001", "p2u08-021", "p2u08-017", "p2u08-009", "p2u08-008", "p2u08-022", "p2u03-048", "p2u09-041", "p2u03-015", "p2u03-017", "p2u03-030", "p2u05-015", "p2u05-062", "p2u03-039", "p2u06-004", "p2u06-014", "p2u06-044", "p2u06-041", "p2u06-013", "p2u06-028", "p2u04-010", "p2u04-009", "p2u04-011", "p2u04-012", "p2u04-006", "p2u09-019", "p2u09-026", "p2u09-018", "p2u09-021", "p2u09-023", "p2u06-036", "p2u06-008", "p2u06-030", "p2u06-018", "p2u09-039", "p2u09-030", "p2u09-024", "p2u09-031", "p2u09-013", "p2u02-116", "p2u09-036", "p2u07-019", "p2u07-020", "p2u07-010", "p2u07-013", "p2u07-030", "p2u07-018", "p2u07-007", "p2u07-011", "p2u02-088", "p2u04-027", "p2u04-021", "p2u05-040", "p2u05-051", "p2u08-036", "p2u08-032", "p2u08-057", "p2u06-010", "p2u08-018", "p2u10-007", "p2u01-002", "p2u01-029", "p2u07-036", "p2u01-016", "p2u04-050", "p2u06-023", "p2u08-028", "p2u10-022", "p2u02-149", "p2u09-045", "p2u09-032", "p2u09-017", "p2u07-033", "p2u07-053", "p2u07-054", "p2u04-033", "p2u04-005", "p2u06-024", "p2u08-045", "p2u08-020", "p2u01-044", "p2u06-016", "p2u01-006", "p2u03-012", "p2u05-001", "p2u03-016", "p2u10-016", "p2u02-106"],
  "about": [
   [1, "/content/paper-2/unit-10/03-knowledge-representation.md#handling-uncertainty", "Handling uncertainty"],

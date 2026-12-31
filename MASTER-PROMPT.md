@@ -47,6 +47,10 @@ TOPIC FILE (parts in this order, as "##" headings; every "###" is one section)
                 line with --- between two cards.
 Leave out a part only if it would be empty.
 
+TOPIC FACTS (content/topic-facts.json)
+  The syllabus lines that a topic covers, a short note, and what each official
+  paper asked about it. They stand under the cards of the topic.
+
 QUESTIONS (questions/p2u07.json = Paper 2, unit 7)
   {"id": "p2u07-101", "topic": "paper-2/unit-07/05-searching-and-sorting",
    "label": "Binary search", "q": "...", "options": ["...","...","...","..."],

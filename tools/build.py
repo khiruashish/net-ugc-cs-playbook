@@ -117,6 +117,12 @@ def check(where, text):
         elif a and a not in anchors.get(path, ()): bad.append(f'{where}: no such heading: {u}')
 for f in pages: check(f, read(f))
 for q in bank.values(): check(q['id'], ' '.join([q['q'], q['why'], q.get('passage', ''), *q['options']]))
+facts = json.loads(read('content/topic-facts.json'))
+for k, v in facts.items():
+    if not os.path.exists(f'content/{k}.md'): bad.append(f'topic-facts.json: no topic {k}')
+    check('topic-facts.json', v.get('syllabus', '') + v.get('note', ''))
+    for p in v.get('official', {}):
+        if not os.path.exists(f'content/papers/{p}.md'): bad.append(f'topic-facts.json: no page for {p}')
 for f in glob.glob('papers/*.json'): P = json.loads(read(f)); check(f, P.get('real', '') + P.get('note', ''))
 
 if bad:

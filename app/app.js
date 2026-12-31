@@ -175,15 +175,26 @@
   }
   const recallOf = text => text.split('\n---\n').map(x => x.trim()).filter(Boolean).map(x => { const i = x.indexOf('\n\n'); return { q: x.slice(0, i).replace(/^\*\*([\s\S]*)\*\*$/, '$1'), a: x.slice(i + 2) }; });
 
+  // Under every topic: its syllabus lines and the real questions on it.
+  function about(t, f, A) {
+    const by = {}; Object.values(A).forEach(x => Object.entries(x).forEach(([p, n]) => (by[p] = by[p] || []).push(...n)));
+    const off = f.official || {}, rows = INDEX.papers.filter(p => by[p.id] && !off[p.id]).sort((a, b) => b.year - a.year);
+    const count = rows.reduce((s, p) => s + by[p.id].length, 0) + Object.values(off).flat().length;
+    const list = rows.length ? `<h3>Sessions</h3><p>Open a session to see what each question was about.</p><div class="scroll"><table><thead><tr><th>Session</th><th>Question numbers</th></tr></thead><tbody>${rows.map(p => `<tr><td><a href="#/exam/${p.id}">${esc(p.title)}</a></td><td>${by[p.id].sort((a, b) => a - b).join(', ')}</td></tr>`).join('')}</tbody></table></div>` : '';
+    const nice = s => s[0].toUpperCase() + s.slice(1).replace(/-(\d{4})-paper-/, ' $1, Paper ');
+    const real = Object.entries(off).map(([p, l]) => `<h3><a href="#/read/papers/${p}">${nice(p)}</a></h3><p>Official paper, with explained answers.</p><ul>${l.map(([n, d]) => `<li>Q${n}: ${mdi(d)}</li>`).join('')}</ul>`).join('');
+    return `${f.syllabus || f.note ? `<div class="md facts">${f.syllabus ? `<p><strong>Syllabus covered:</strong> ${mdi(f.syllabus)}</p>` : ''}${f.note ? `<p>${mdi(f.note)}</p>` : ''}</div>` : ''}${count ? `<details class="md facts"><summary>Past papers: ${plural(count, 'question')} on this topic</summary>${list}${real}</details>` : ''}`;
+  }
+
   async function topic(t, part, at) {
     const u = UNIT[t.path.slice(0, 15)], me2 = ++turn, ps = parts(t);
-    const [text, asked] = await Promise.all([get('content/' + t.path + '.md', 'text'), get('data/asked.json')]); if (me2 !== turn) return;
+    const [text, asked, facts] = await Promise.all([get('content/' + t.path + '.md', 'text'), get('data/asked.json'), get('content/topic-facts.json')]); if (me2 !== turn) return;
     const secs = Object.fromEntries(sections(text, '##').map(s => [s.title, s.body]));
     if (at) { const p = PARTS.find(p => secs[p] && sections(secs[p], '###').some(s => slug(s.title) === at)); if (p) part = p; }
     part = ps.find(p => p.toLowerCase() === String(part || '').toLowerCase()) || ps.find(p => !seen(t, p)) || ps[0];
     me.last = { path: t.path }; keep('last');
     const k = ps.indexOf(part), k2 = u.topics.indexOf(t), after = u.topics[k2 + 1];
-    show(`<div class="head topic" style="${paint(u.unit)}"><div class="slim"><p class="crumb"><a href="#/${u.path}">Unit ${u.unit}: ${esc(u.title)}</a></p><h1>${esc(t.title)}</h1><nav class="parts" aria-label="Parts of this topic">${ps.map(p => `<a href="#/${t.path}/${p.toLowerCase()}" class="${p === part ? 'on' : ''} ${seen(t, p) ? 'ok' : ''}" ${p === part ? 'aria-current="page"' : ''}>${p}</a>`).join('')}</nav></div></div><div class="deck stage" style="${paint(u.unit)}"><div class="slim" id="deck"></div></div>`, t.title);
+    show(`<div class="head topic" style="${paint(u.unit)}"><div class="slim"><p class="crumb"><a href="#/${u.path}">Unit ${u.unit}: ${esc(u.title)}</a></p><h1>${esc(t.title)}</h1><nav class="parts" aria-label="Parts of this topic">${ps.map(p => `<a href="#/${t.path}/${p.toLowerCase()}" class="${p === part ? 'on' : ''} ${seen(t, p) ? 'ok' : ''}" ${p === part ? 'aria-current="page"' : ''}>${p}</a>`).join('')}</nav></div></div><div class="deck stage" style="${paint(u.unit)}"><div class="slim" id="deck"></div><div class="slim">${about(t, facts[t.path] || {}, asked[t.path] || {})}</div></div>`, t.title);
     const strip = $('.parts'), on = $('.on', strip); strip.scrollLeft = on.offsetLeft - strip.offsetLeft - 60;
     const box = $('#deck'), goTo = p => location.hash = `#/${t.path}/${p.toLowerCase()}`;
     const o = { end: () => { mark(t, part); $('.parts .on').classList.add('ok'); }, back: k ? () => goTo(ps[k - 1]) : null, leave: () => k < ps.length - 1 ? goTo(ps[k + 1]) : location.hash = after ? '#/' + after.path : '#/' + u.path, after: k < ps.length - 1 ? 'Go to ' + ps[k + 1] : after ? 'Next topic' : 'Back to the unit', anchor: at };
